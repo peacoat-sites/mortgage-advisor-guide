@@ -47,5 +47,20 @@
       "buy"
     ],
     "desc": "Compare the true cost of renting versus buying in your situation."
+  },
+  {
+    "label": "Document Checklist",
+    "url": "/mortgage-document-checklist/",
+    "icon": "📋",
+    "match": [
+      "underwriting",
+      "pre-approval",
+      "preapproval",
+      "documents",
+      "application",
+      "qualify",
+      "income"
+    ],
+    "desc": "The paperwork lenders ask for, in one list, with a free printable PDF."
   }
 ]
