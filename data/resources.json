@@ -1,0 +1,149 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "Explore interest rates (CFPB)",
+   "url": "https://www.consumerfinance.gov/owning-a-home/explore-rates/",
+   "note": "See typical rates for your credit score, state and loan type.",
+   "match": [
+    "rate",
+    "fed",
+    "refinanc",
+    "arm",
+    "fixed",
+    "apr"
+   ],
+   "default": true
+  },
+  {
+   "name": "Loan Estimate explainer (CFPB)",
+   "url": "https://www.consumerfinance.gov/owning-a-home/loan-estimate/",
+   "note": "Line-by-line guide to the form lenders must give you, for comparing offers.",
+   "match": [
+    "lender",
+    "closing cost",
+    "compare",
+    "estimate",
+    "fees",
+    "shop",
+    "cost"
+   ],
+   "default": true
+  },
+  {
+   "name": "Closing Disclosure explainer (CFPB)",
+   "url": "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/",
+   "note": "Check your final loan terms and costs before closing day.",
+   "match": [
+    "closing",
+    "close",
+    "final"
+   ]
+  },
+  {
+   "name": "Find a HUD-approved housing counselor (CFPB)",
+   "url": "https://www.consumerfinance.gov/find-a-housing-counselor/",
+   "note": "Free or low-cost advice on buying, refinancing or avoiding foreclosure.",
+   "match": [
+    "first time",
+    "buyer",
+    "hardship",
+    "foreclos",
+    "counsel",
+    "behind",
+    "getting started"
+   ],
+   "default": true
+  },
+  {
+   "name": "Help for struggling homeowners (CFPB)",
+   "url": "https://www.consumerfinance.gov/housing/",
+   "note": "Options if you are behind on payments or facing foreclosure.",
+   "match": [
+    "hardship",
+    "forbearance",
+    "behind",
+    "foreclos",
+    "missed payment",
+    "modification"
+   ]
+  },
+  {
+   "name": "FHA mortgage limits lookup (HUD)",
+   "url": "https://entp.hud.gov/idapp/html/hicostlook.cfm",
+   "note": "Look up the maximum FHA loan amount in your county.",
+   "match": [
+    "fha"
+   ]
+  },
+  {
+   "name": "Conforming loan limits (FHFA)",
+   "url": "https://www.fhfa.gov/data/conforming-loan-limit",
+   "note": "Official county loan limits for Fannie Mae and Freddie Mac loans.",
+   "match": [
+    "conforming",
+    "jumbo",
+    "loan limit",
+    "fannie",
+    "freddie"
+   ]
+  },
+  {
+   "name": "VA home loans",
+   "url": "https://www.va.gov/housing-assistance/home-loans/",
+   "note": "Eligibility and how to request your VA Certificate of Eligibility.",
+   "match": [
+    "va loan",
+    "va home",
+    "veteran",
+    "military"
+   ]
+  },
+  {
+   "name": "USDA loan eligibility map",
+   "url": "https://eligibility.sc.egov.usda.gov/eligibility/welcomeAction.do",
+   "note": "Check whether an address qualifies for a USDA rural home loan.",
+   "match": [
+    "usda",
+    "rural"
+   ]
+  },
+  {
+   "name": "AnnualCreditReport.com",
+   "url": "https://www.annualcreditreport.com/",
+   "note": "Free credit reports from all three bureaus, the only official site.",
+   "match": [
+    "credit",
+    "score",
+    "qualif",
+    "requirement",
+    "underwriting",
+    "approv",
+    "preapprov",
+    "pre approv"
+   ]
+  },
+  {
+   "name": "IRS Publication 936: home mortgage interest",
+   "url": "https://www.irs.gov/publications/p936",
+   "note": "Official rules for deducting mortgage interest and points.",
+   "match": [
+    "deduct",
+    "tax",
+    "interest",
+    "points"
+   ]
+  },
+  {
+   "name": "Private mortgage insurance explained (CFPB)",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-private-mortgage-insurance-en-122/",
+   "note": "When PMI is required and how to get it removed.",
+   "match": [
+    "pmi",
+    "mortgage insurance",
+    "down payment"
+   ]
+  }
+ ]
+}
