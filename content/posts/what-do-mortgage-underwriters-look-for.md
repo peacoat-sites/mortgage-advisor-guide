@@ -30,7 +30,7 @@ You're probably sitting somewhere right now with a loan application half-filled 
 
 Here's what I tell people when they ask me that: the underwriter's job is not to approve you. Their job is to decide whether the loan makes sense as a financial risk. That's a subtle but real difference, and once you understand it, a lot of the process stops feeling mysterious and starts feeling manageable.
 
-I spent years sitting on that side of the desk, reviewing files, asking for more documents, approving some and declining others. The thing I saw over and over was that people weren't denied because they were "bad borrowers." They were denied because their file told a confusing story. My job was to read that story. Yours is to make sure it's a clear one.
+Loan files get denied not because applicants are "bad borrowers," but because their files tell a confusing story. A lender's job is to read that story. Your job is to make sure it's a clear one.
 
 ## The Four Things That Actually Drive the Decision
 

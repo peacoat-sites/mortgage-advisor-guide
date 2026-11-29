@@ -26,8 +26,7 @@ faqs:
   - q: "Will I owe interest on the deferred amount?"
     a: "Under most federal programs (Fannie, Freddie, FHA, VA, USDA), no. The deferred balance is non-interest-bearing. This is one of the genuine advantages of formal deferral over other repayment structures. Confirm this specifically with your servicer because not every private-label or portfolio loan follows these same rules."
 ---
-
-Roughly 8.2 million Americans used mortgage deferral during the pandemic period alone, according to the Consumer Financial Protection Bureau, and a surprising number of them didn't fully understand what they'd agreed to until the bill came due. That gap, between what servicers explain and what borrowers actually hear, is what I spent years watching from the underwriting side. So let's fix it.
+Roughly 8.2 million Americans used mortgage deferral during the pandemic period alone, according to the Consumer Financial Protection Bureau, and a surprising number of them didn't fully understand what they'd agreed to until the bill came due. That gap, between what servicers explain and what borrowers actually hear, is a real problem. So let's fix it.
 
 Deferral isn't forgiveness. It isn't even a payment plan, not exactly. It's the mortgage version of moving a box into the attic: the stuff doesn't disappear, it just stops being in your way for now. Your servicer takes the payments you missed, bundles them up, and attaches them to the back end of your loan as a non-interest-bearing balloon. You owe them in full when you sell, refinance, or reach your final payment. Some programs add them as a lump sum due at maturity. Others tack on a separate junior lien. The mechanics vary by loan type, and that variation matters enormously.
 

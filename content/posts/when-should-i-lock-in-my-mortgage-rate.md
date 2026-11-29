@@ -29,7 +29,7 @@ Most borrowers ask the wrong question. They spend hours watching rate trackers a
 
 Those are very different questions. The first one is unanswerable. The second one you can actually work with.
 
-I spent sixteen years reading rate sheets, talking to secondary market desks, and watching borrowers make expensive decisions based on vague advice from loan officers who had every incentive to get the file moving. Here's what I actually know about rate locks, and what most articles on this topic quietly skip over.
+Here's what rate locks actually are, and what most articles on this topic quietly skip over.
 
 ## What a Rate Lock Actually Is (And What It Isn't)
 

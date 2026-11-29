@@ -25,7 +25,7 @@ author_title: "First-Time Buyers"
 author_bio: "Maria Santos is the byline used at Mortgage Advisor Guide for articles on first-time buyer programs and the steps of a purchase. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people think a credit score below 620 means the door's closed. You apply, get rejected, and wait years to try again. I believed that too, starting out. Then I spent sixteen years watching people with scores in the 500s close on homes while folks with 680s got turned away. The score matters, sure. But the full picture is messier, and far more hopeful, than most loan officers bother explaining.
+Most people think a credit score below 620 means the door's closed. You apply, get rejected, and wait years to try again. The score matters, sure. But the full picture is messier, and far more hopeful, than most loan officers bother explaining. People with scores in the 500s have closed on homes while applicants with 680s got turned away. What lenders see goes beyond the three-digit number.
 
 ## What "Bad Credit" Actually Means to a Lender
 

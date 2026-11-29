@@ -46,7 +46,7 @@ During construction, you typically make interest-only payments on what's been dr
 
 ## One-Time Close vs. Two-Time Close: The Real Comparison
 
-I spent years watching borrowers choose the two-loan route without realizing they were paying twice for the same service. Here's where the numbers land.
+The two-loan route often means paying twice for the same service. Here's where the numbers land.
 
 | Feature | One-Time Close | Two-Time Close |
 |---|---|---|

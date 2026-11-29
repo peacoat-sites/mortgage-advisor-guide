@@ -37,7 +37,7 @@ Under the CARES Act framework (still the standard model servicers follow), a pro
 
 Servicers can add a comment code to your tradeline. Something like "affected by natural disaster" or "forbearance plan." That notation doesn't directly lower your score. But it sits in your file like a flag, and every lender who pulls your credit sees it. Automated underwriting systems don't always penalize it. Human underwriters do.
 
-I spent years reviewing files on the back end of loan approvals. When I saw a forbearance notation on a mortgage tradeline, my next question was always: why? What happened in that borrower's financial life, and is it resolved? A clean payment history before and after the forbearance helped. Vague explanations from borrowers who couldn't document the recovery hurt them badly.
+When reviewing a mortgage tradeline with a forbearance notation, the key question is: why? What happened in the borrower's financial life, and is it resolved? A clean payment history before and after the forbearance helps the case. Vague explanations from borrowers who cannot document the recovery hurt their application badly.
 
 The score itself may survive forbearance intact. The file tells a different story.
 

@@ -29,7 +29,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Most borrowers have never heard of a partial claim until they're already in trouble. That's a problem.
 
-I spent years on the underwriting side watching homeowners in default get steered toward options that weren't necessarily the best fit for their situation, partly because partial claims are genuinely confusing, and partly because some loan officers don't fully understand them either. So let me walk you through what this product actually is, what the fine print looks like, and when it makes sense versus when it doesn't.
+Homeowners in default sometimes get steered toward options that aren't necessarily the best fit for their situation, partly because partial claims are genuinely confusing, and partly because some loan officers don't fully understand them either. Here's what this product actually is, what the fine print looks like, and when it makes sense versus when it doesn't.
 
 ---
 
