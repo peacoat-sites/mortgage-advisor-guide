@@ -4,7 +4,7 @@ slug: "property-tax-by-state"
 date: 2026-07-19
 author: "Ethan Chen"
 author_slug: "ethan-chen"
-author_title: "Housing Market Analyst"
+author_title: "Housing Market"
 description: "Effective property tax rate for all 50 states plus DC, with the annual bill on a $400,000 home computed for each, so you can compare the real cost of owning across state lines."
 categories: ["Cost Factors"]
 featured_depth: true

@@ -4,7 +4,7 @@ slug: "mortgage-denial-rates-by-state"
 date: 2026-11-30
 author: "Ethan Chen"
 author_slug: "ethan-chen"
-author_title: "Housing Market Analyst"
+author_title: "Housing Market"
 description: "How often lenders deny home purchase, refinance and home improvement loans in every state, calculated from 2025 federal HMDA data and updated each year."
 categories: ["Cost Factors"]
 featured_depth: true

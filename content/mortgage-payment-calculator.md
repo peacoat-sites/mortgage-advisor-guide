@@ -6,7 +6,7 @@ date: 2026-05-21
 layout: "page"
 author: "Maria Santos"
 author_slug: "maria-santos"
-author_title: "First-Time Buyer Coach"
+author_title: "First-Time Buyers"
 ---
 ## Mortgage Payment Calculator
 
