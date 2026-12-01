@@ -60,7 +60,7 @@ New construction breaks all the standard advice. If you're buying a home that wo
 
 ## The Market Timing Trap
 
-A borrower I counseled a few years back decided not to lock in early March because he was certain rates were about to fall. He'd read several articles saying the Fed was likely to cut. He floated for three weeks. By the time he closed, his rate had moved up 0.375%. On a 30-year fixed at $350,000, that added roughly $80 a month to his payment. Over the life of the loan, that's over $28,000 in extra interest, not accounting for any potential refinancing down the road.
+Picture a borrower who decides not to lock in early March because he is certain rates are about to fall. He has read several articles saying the Fed is likely to cut, so he floats for three weeks. By closing, his rate has moved up 0.375%. As a hypothetical example, on a 30-year fixed loan of $350,000, that increase would add roughly $80 a month to the payment. Over the life of the loan, that comes to over $28,000 in extra interest, not accounting for any potential refinancing down the road. Before you float, ask yourself what you would do if the rate moved against you by that much, and whether your budget could absorb it.
 
 He wasn't foolish. He was doing exactly what smart, financially literate people do: confusing Fed policy predictions with mortgage rate behavior.
 
@@ -78,7 +78,7 @@ My general rule for purchase borrowers: lock as soon as you're in contract and y
 
 ## What Nobody Tells You About the Lock Confirmation
 
-Once you lock, get the lock confirmation in writing. Same day. A verbal lock from a loan officer means nothing. You want a document that states your rate, your points, the lock expiration date, and the loan program it applies to. Check all of it. I've seen lock confirmations come through with the wrong program or the wrong term, and those errors cost borrowers money when the mistake wasn't caught until underwriting.
+Once you lock, get the lock confirmation in writing. Same day. A verbal lock from a loan officer means nothing. You want a document that states your rate, your points, the lock expiration date, and the loan program it applies to. Check all of it. Confirmations can come through with the wrong program or the wrong term, and those errors cost borrowers money when the mistake isn't caught until underwriting. Compare each line against what you agreed to, and if anything is off, ask for a corrected confirmation right away.
 
 Also: if your loan officer mentions "we'll just lock it closer to closing," ask exactly what that means in writing. Some lenders have an internal float policy where they "soft lock" the file and formally lock with the secondary market later. That's the lender's risk management, not yours, but you need to understand when your rate is actually protected.
 

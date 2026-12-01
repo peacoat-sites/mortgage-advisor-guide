@@ -87,7 +87,7 @@ The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) sets the conf
 
 That last scenario is something I want to emphasize. Build delays are normal. Supply chains are still inconsistent in many regions. A one-time close loan's locked rate doesn't expire the way a standard mortgage rate lock does during construction. That's not marketing language. It's a genuine structural advantage.
 
-## Things I'd Tell You to Watch Out For
+## Things to Watch Out For
 
 One-time close loans once carried higher interest rates than two-time close loans, and that reputation was earned. But the gap has narrowed, and competitive pricing on OTC products is available from multiple lender types. Shop at least three lenders who specifically offer this product, not three generic mortgage lenders, because not all loan officers have closed many of these and the ones who haven't can cost you time and errors.
 

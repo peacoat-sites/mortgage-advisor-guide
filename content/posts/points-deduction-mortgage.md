@@ -52,7 +52,7 @@ Here's where most explainers lose people. The deductibility of points depends he
 
 That math matters. Say you paid $4,000 in points on a 30-year refinance. You'd deduct roughly $133 per year. Not nothing, but a far cry from a $4,000 deduction.
 
-There is one exception worth knowing: if you sell the home or refinance again before the loan is paid off, you can deduct any remaining unamortized points in that year. A lot of people miss this. I had a client who refinanced in 2019, then refinanced again in 2022 (to chase lower rates), and hadn't claimed the leftover points from the first refi. That was a real cost.
+There is one exception worth knowing: if you sell the home or refinance again before the loan is paid off, you can deduct any remaining unamortized points in that year. A lot of people miss this. Say you refinanced in 2019, then refinanced again in 2022 to chase a lower rate. The points from the first refi would not be fully deducted by then, and the leftover balance becomes deductible in 2022, the year the first loan was paid off. Pull out your old closing documents and check whether you ever claimed it. If you didn't, ask a tax professional whether an amended return makes sense.
 
 **The seller-paid points twist:** This one surprises almost everyone. If the seller paid points on your behalf as part of the deal (it happens more than people think in buyer's markets), you can still deduct those points as if you paid them yourself. You just reduce your cost basis in the home by the same amount. Freddie Mac's home buyer resources mention this in their closing cost guides, and it's genuinely underused.
 

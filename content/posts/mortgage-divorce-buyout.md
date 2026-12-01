@@ -36,7 +36,7 @@ So let me give you the real story.
 
 A mortgage divorce buyout is when one spouse buys out the other's share of the home equity so they can keep the house. Simple concept. Complicated execution.
 
-Here's the part that trips almost everyone up: keeping the house is not the same as keeping the mortgage. If your name is on the loan together, both of you are legally responsible for that debt. Your divorce decree does not change that. I cannot stress this enough. I had a borrower, James, who thought he was off the hook because the settlement said his wife would take over the mortgage payments. Three years later, her payments were late and it was tanking his credit too. The lender doesn't care what your divorce agreement says.
+Here's the part that trips almost everyone up: keeping the house is not the same as keeping the mortgage. If your name is on the loan together, both of you are legally responsible for that debt. Your divorce decree does not change that. Say a settlement states that one spouse will take over the mortgage payments, and the other spouse leaves the loan untouched. If the spouse who kept the house pays late, those late payments can still be reported on both borrowers' credit, and the lender can still pursue both. The lender is not a party to your divorce agreement, so it doesn't care what that agreement says. Until the loan is refinanced or otherwise released in writing by the lender, check the mortgage statement and credit reports to see whose name is still on the debt.
 
 So a proper buyout means two things happen: you refinance into a new loan in just your name (removing your ex from the mortgage), and you pay them their share of the equity in the process. One transaction, two outcomes.
 

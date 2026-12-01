@@ -33,7 +33,7 @@ The headline provision bans "large institutional investors," defined as entities
 
 You might be wondering: how big a deal is this really? The honest answer is complicated. Nationally, larger institutional investors owning 1,000 or more homes hold roughly 500,000 properties, which sounds enormous until you realize that's about 0.34% of total U.S. housing stock. If you're buying in Cleveland or Denver, the ban may not change your immediate experience much at all.
 
-But here's what I tell people who ask me this: the national average hides the local reality. In markets like Jacksonville, Florida, institutional investors have controlled over 20% of single-family rentals. That concentration matters. When a single category of buyer controls that much of a local market, they affect pricing power, rental rates, and how quickly inventory turns over. The ban addresses something real, even if the effects will be uneven across geography.
+The national average hides the local reality, so check your own market rather than relying on the headline figure. In markets like Jacksonville, Florida, institutional investors have controlled over 20% of single-family rentals. That concentration matters. When a single category of buyer controls that much of a local market, they affect pricing power, rental rates, and how quickly inventory turns over. The ban addresses something real, even if the effects will be uneven across geography.
 
 One thing that got quietly dropped during the reconciliation process also matters here. The Senate version had included a seven-year resale requirement for build-to-rent properties, which would have prevented institutional operators from flipping rentals quickly after the law passed. That provision didn't survive. The Bipartisan Policy Center's breakdown of the final bill notes this was one of the key sticking points that stalled reconciliation for weeks. Without it, existing inventory held by large investors stays locked up in rental use for now, which means the ban is a forward-looking measure, not an immediate supply injection.
 
@@ -47,7 +47,7 @@ The law does try to address supply through other provisions, which I'll get to i
 
 ## The Less-Discussed Provisions That Could Actually Move the Needle
 
-Here's what I tell people who read past the investor ban headline: the supply-side provisions in this bill could matter more over the long run.
+Look past the investor ban headline, because the supply-side provisions in this bill could matter more over the long run.
 
 The law streamlines NEPA environmental reviews for housing construction. NEPA reviews have been one of the most consistent friction points in getting new residential projects built, particularly in higher-density or infill development contexts. Faster environmental review doesn't guarantee more homes get built, but it does lower one of the structural costs and delays that developers cite constantly.
 

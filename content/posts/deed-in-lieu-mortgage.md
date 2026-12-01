@@ -62,7 +62,7 @@ You're underwater on the home. You've exhausted forbearance. A [loan modificatio
 
 In that scenario, a deed in lieu can actually be cleaner and faster than foreclosure, and in many cases the credit impact is slightly less severe than a completed foreclosure. Slightly. Both events are major derogatory marks. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) acknowledges that a deed in lieu, like a foreclosure, can remain on your credit report for seven years. The difference in credit score impact is real but modest, maybe 20 to 40 points depending on your overall profile. What it does give you is more control over the timeline.
 
-One thing I've noticed over the years: borrowers who go the deed in lieu route, when it's genuinely the right tool, tend to feel better about the process afterward. Not good. But better. There's something psychologically different about choosing to end it on your own terms versus having the bank foreclose.
+A deed in lieu also changes how the process feels, even though it is still a loss. You choose the timing, negotiate the terms, and set a move-out date, instead of waiting on a foreclosure calendar the lender controls. That control can matter when you are deciding between options. If you are weighing the two, write down what each path would cost you in credit impact, taxes, and timeline, then compare the lists with a HUD-approved housing counselor.
 
 ---
 
@@ -90,7 +90,7 @@ Deficiency waivers are not automatic. This cannot be overstated. In many states,
 
 The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) has guidelines for loans backed by Fannie Mae and Freddie Mac that offer more structured deed in lieu programs with defined timelines and deficiency policies. If your loan is conventional and backed by either of those agencies, you have more predictability in the process than you might think. It's worth checking whose guidelines govern your loan.
 
-Also: your mortgage may have a due-on-sale clause (virtually all do), but that's irrelevant here since you're transferring to the lender, not selling to a third party. I mention this only because borrowers sometimes worry about it. Don't.
+Also: your mortgage may have a due-on-sale clause (virtually all do), but it does not get in the way here. That clause restricts selling or transferring the property to a third party without the lender's consent, and a deed in lieu transfers the property to the lender itself. You do not need to worry about it, though the written agreement should still spell out the terms of the transfer.
 
 One more thing that surprises people: if you're married, both spouses typically need to sign the deed regardless of whose name is on the mortgage. The title controls, not just the loan docs.
 

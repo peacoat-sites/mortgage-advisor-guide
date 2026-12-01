@@ -51,7 +51,7 @@ Three levers explain almost every gap between the state figure and your actual b
 
 Property tax is the cost buyers most often underestimate and lenders most often escrow, which means a high-tax state raises your monthly payment before you have furnished a single room. When you are weighing a relocation or choosing between metro areas, treat the effective rate as a permanent line item, not a footnote, the same way you would treat the interest rate. The [mortgage tax benefits guide](/mortgage-tax-benefits/) covers the partial federal offset (the SALT deduction, capped and only useful if you itemize), and the first-time homebuyer programs guide covers assistance that can ease the upfront side.
 
-Rates shift as jurisdictions reassess and adjust levies, usually in small annual steps. I refresh this table against the latest Census and Tax Foundation releases, and the note above the table carries the data year.
+Rates shift as jurisdictions reassess and adjust levies, usually in small annual steps. This table draws on the latest Census and Tax Foundation releases, and the note above the table carries the data year. Before you rely on any figure, check your own county assessor's site for the current local rate, since that is the number your bill will actually use.
 
 ## Sources
 

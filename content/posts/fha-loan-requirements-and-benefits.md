@@ -18,7 +18,7 @@ faqs:
  - q: "Can I refinance out of an FHA loan later?"
    a: "Yes, and for many borrowers this is actually part of the strategy. Once you've built enough equity (typically 20% or more), you can refinance into a conventional loan and eliminate the ongoing MIP. How long that takes depends on your home's appreciation and how much of the principal you've paid down. Run the numbers on a break-even timeline before assuming the refi will definitely make sense."
  - q: "Are FHA interest rates lower than conventional rates?"
-   a: "Not necessarily. In my experience, the rate difference between FHA and conventional loans is often small, sometimes as little as 0.125% to 0.25%. The bigger cost difference comes from the mortgage insurance structure. A borrower who qualifies for both should compare the total monthly payment and total interest paid over their expected ownership period, not just the stated interest rate."
+   a: "Not necessarily. The interest rate gap between FHA and conventional loans is often small, and in some cases FHA rates come in slightly lower. The bigger cost difference comes from the mortgage insurance structure, since FHA charges a 1.75% upfront premium plus an annual premium that may last for the life of the loan. A borrower who qualifies for both should ask each lender for a Loan Estimate and compare the total monthly payment and total cost over their expected ownership period, not just the stated interest rate."
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

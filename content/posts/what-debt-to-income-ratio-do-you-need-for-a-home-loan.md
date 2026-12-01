@@ -79,7 +79,7 @@ Here's the step-by-step to run this number yourself before a lender does.
 
 **Step 2: Pull your current monthly debt obligations.** Head to AnnualCreditReport.com, grab your credit report, and list every minimum monthly payment. Be honest. Include the car payment, [student loan minimums](/mortgage-with-student-loans/) (even on income-driven repayment, lenders use 1% of the balance if the payment is $0), credit card minimums, and any other installment or revolving debt.
 
-**Step 3: Estimate your new housing payment.** A mortgage calculator gets you close, but remember to include taxes and insurance. Most calculators show only principal and interest. Property taxes vary wildly by location. In parts of Texas, property taxes can add $500-$800/month to a mortgage on a $400,000 home. Ignoring this is one of the biggest budgeting mistakes I saw from first-time buyers.
+**Step 3: Estimate your new housing payment.** A mortgage calculator gets you close, but remember to include taxes and insurance. Most calculators show only principal and interest. Property taxes vary wildly by location. In parts of Texas, property taxes can add $500-$800/month to a mortgage on a $400,000 home. Leaving taxes and insurance out is one of the biggest budgeting mistakes first-time buyers make, and it can push your real DTI several points above what you calculated. Ask a lender or check the county assessor's records for the actual tax rate on any home you are considering.
 
 **Step 4: Run the math.** (Monthly debts + estimated housing payment) / gross monthly income = your back-end DTI.
 
@@ -116,7 +116,7 @@ If you're unclear how to position your file or want someone to walk through your
 
 ---
 
-The honest truth about DTI is that it's more flexible than most people expect and more important than most borrowers realize. That combination means it's misunderstood both ways. People with high DTI give up too early. People with moderate DTI don't optimize aggressively enough before applying. Run your numbers, understand which loan type fits your situation, and show up knowing what a lender will see before they see it. Every approved loan I processed had one thing in common: a prepared borrower. That preparation almost always started with the DTI calculation.
+The honest truth about DTI is that it's more flexible than most people expect and more important than most borrowers realize. That combination means it's misunderstood both ways. People with high DTI give up too early. People with moderate DTI don't optimize aggressively enough before applying. Run your numbers, understand which loan type fits your situation, and show up knowing what a lender will see before they see it. Borrowers who arrive prepared have fewer surprises during underwriting, and that preparation should start with the DTI calculation.
 
 ## Sources & References
 

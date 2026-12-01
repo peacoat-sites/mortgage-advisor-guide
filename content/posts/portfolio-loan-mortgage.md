@@ -53,7 +53,7 @@ Portfolio loans are for everyone the conventional market spits out. That's a spe
 - People with a recent credit event (bankruptcy, foreclosure, short sale) who can't wait out the standard seasoning periods
 - Borrowers with significant assets but irregular or hard-to-document income, like retirees living off investments
 
-I've underwritten files for every single one of these scenarios. The self-employed borrower is the most common by a wide margin.
+Each of these scenarios is a recognized use case for portfolio lending. Self-employed borrowers are usually the largest group, because their tax returns often understate their cash flow. If you fit one of these categories, ask lenders up front which documentation they accept for your situation, such as bank statements, asset records, or a letter from your CPA, so you don't spend time on a lender that can't work with your file.
 
 ## What You're Giving Up
 

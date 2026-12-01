@@ -35,7 +35,7 @@ A modification changes the actual contract. That might mean a lower interest rat
 
 What it is not: it's not forgiveness. Your debt doesn't disappear. You'll still owe what you owe. The goal is to restructure that debt so you can actually pay it.
 
-Here's something I always tell people: do not confuse what a lender *can* do with what they'll automatically offer. Servicers have investor guidelines, internal policies, and waterfall requirements that determine which modification type you qualify for. You need to understand the landscape before you pick up the phone.
+Do not confuse what a lender *can* do with what they'll automatically offer. Servicers have investor guidelines, internal policies, and waterfall requirements that determine which modification type you qualify for. Before you pick up the phone, find out who owns your loan and which programs apply to it, and ask the servicer to review you for every option you might qualify for, not just the first one they mention.
 
 ## The Main Types of Loan Modifications Available
 

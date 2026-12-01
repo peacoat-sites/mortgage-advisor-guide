@@ -36,11 +36,11 @@ The gap between what borrowers are told and what actually happens is where a lot
 
 Underwriting is the part where a human being (or an automated system that a human then reviews) decides whether you're a risk worth taking. They're checking your income, your assets, your credit, the property's appraisal, the title work, and whether the whole package meets whatever loan program guidelines apply. It's not a vibe check. There are checklists, guidelines from entities like the [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/), and investor overlays on top of those.
 
-The part most borrowers don't realize: underwriting isn't a single decision. It's often a back-and-forth. You get a conditional approval (which means "yes, but we need these 14 things first"), you gather the documents, your loan officer resubmits, the underwriter reviews again, issues maybe four more conditions, rinse, repeat. What surprised me was how often a loan that technically could close in a week ends up taking three because of one small document that nobody flagged upfront.
+The part most borrowers don't realize: underwriting isn't a single decision. It's often a back-and-forth. You get a conditional approval (which means "yes, but we need these 14 things first"), you gather the documents, your loan officer resubmits, the underwriter reviews again, issues maybe four more conditions, rinse, repeat. A loan that technically could close in a week can easily take three because of one small document that nobody flagged upfront. Ask your loan officer for the full list of likely conditions on day one, and check each one against your file before anything is submitted.
 
 ## The timeline, by loan type
 
-As of July 2026, here's a realistic breakdown of how long underwriting takes across different loan scenarios, based on industry data and my own experience watching hundreds of files move through the pipeline:
+As of July 2026, here's a realistic breakdown of how long underwriting takes across different loan scenarios, based on industry data:
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Average underwriting time (business days) by loan type</div><div class="sc-row"><span class="sc-label">Conventional Purchase</span><span class="sc-track"><span class="sc-bar" style="width:53%"></span></span><span class="sc-val">8 days</span></div><div class="sc-row"><span class="sc-label">FHA Purchase</span><span class="sc-track"><span class="sc-bar" style="width:73%"></span></span><span class="sc-val">11 days</span></div><div class="sc-row"><span class="sc-label">VA Purchase</span><span class="sc-track"><span class="sc-bar" style="width:87%"></span></span><span class="sc-val">13 days</span></div><div class="sc-row"><span class="sc-label">Conventional Refi</span><span class="sc-track"><span class="sc-bar" style="width:40%"></span></span><span class="sc-val">6 days</span></div><div class="sc-row"><span class="sc-label">FHA Streamline Refi</span><span class="sc-track"><span class="sc-bar" style="width:47%"></span></span><span class="sc-val">7 days</span></div><div class="sc-row"><span class="sc-label">Jumbo Purchase</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">15 days</span></div><div class="sc-src">Source: ICE Mortgage Technology Origination Insight Report 2026</div></div>
 
@@ -60,7 +60,7 @@ That USDA number is not a typo. There's a second approval layer from the agency 
 
 A common source of delay is what the industry calls a "stacked condition." An underwriter issues a conditional approval, the borrower responds to those conditions, and then the underwriter reviews and issues additional conditions based on the new documents. Each document answered one question and raised two more.
 
-Here's what actually delays underwriting, ranked roughly by how often I saw them:
+Here's what actually delays underwriting, ranked roughly by how often it comes up:
 
 **1. Gaps in income documentation.** Self-employed borrowers especially. If you're a freelancer or own a business, you're going to need two years of tax returns, a year-to-date P&L, sometimes 12 months of business bank statements, and potentially a CPA letter. Missing any piece means a new round of conditions.
 
@@ -88,13 +88,13 @@ Result: 18 business days in underwriting, and the closing date had to be pushed 
 
 ## What you can actually do to speed this up
 
-I get this question constantly. Here's the honest version: you can't control how fast the underwriter works, but you can control how clean your file is when it gets there.
+Borrowers ask this all the time: can you speed it up? Here's the honest version: you can't control how fast the underwriter works, but you can control how clean your file is when it gets there.
 
 Respond to document requests the same day. Every 24-hour delay on your end is potentially a day added to the cycle. Keep your bank accounts boring during the process (no large transfers, no sudden deposits). Don't open new credit cards or finance a car. Don't change jobs.
 
 Also: if you're self-employed or have anything complicated about your finances, talk to a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) before you even apply. They can help you see your own file the way an underwriter will see it, which is a genuinely different perspective.
 
-One more thing that took me a while to learn from the borrower side: ask your loan officer specifically "Has the underwriter reviewed my file yet, or is it still in queue?" There's a difference between "in underwriting" (sitting in a stack) and "with the underwriter" (actively being reviewed). Loan officers sometimes conflate these, and knowing which phase you're in changes how you should think about timing.
+One more question worth asking your loan officer: "Has the underwriter reviewed my file yet, or is it still in queue?" There's a difference between "in underwriting" (sitting in a stack) and "with the underwriter" (actively being reviewed). Loan officers sometimes conflate these, and knowing which phase you're in changes how you should think about timing.
 
 If you want to dig deeper into how lenders evaluate risk and what you can do to strengthen your application before you get into this process, a resource like [The Mortgage Encyclopedia](https://www.amazon.com/s?k=mortgage+encyclopedia+home+buying&tag=contentportfo-20) (note: that link may earn the site a small commission) can help you get oriented before you're already in the middle of it.
 

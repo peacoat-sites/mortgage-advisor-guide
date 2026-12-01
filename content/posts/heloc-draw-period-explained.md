@@ -44,7 +44,7 @@ A HELOC has two phases. The draw period comes first, typically lasting 10 years,
 
 The draw period feels generous. Most lenders only require interest payments during it, which is exactly where borrowers get into trouble.
 
-If you pull $80,000 from your HELOC at 8.5% and make only interest payments, you're paying roughly $567 a month and touching zero of the principal. You feel fine. Then year 10 arrives and the remaining balance resets into a fully amortizing repayment schedule, and that same $80,000 now generates a payment closer to $990 a month over 15 years. That jump is called payment shock, and I saw it derail more than a few refinances when borrowers suddenly couldn't qualify for other financing because their new HELOC payment had wrecked their debt-to-income ratio.
+If you pull $80,000 from your HELOC at 8.5% and make only interest payments, you're paying roughly $567 a month and touching zero of the principal. You feel fine. Then year 10 arrives and the remaining balance resets into a fully amortizing repayment schedule, and that same $80,000 now generates a payment closer to $990 a month over 15 years. That jump is called payment shock, and it can cause real problems beyond the budget. A higher HELOC payment raises your debt-to-income ratio, which can make it harder to qualify for a refinance or other financing right when you need it. Before the draw period ends, calculate the fully amortizing payment on your current balance and check how it changes your debt-to-income ratio.
 
 The draw period isn't a grace period. It's a postponement.
 
@@ -82,7 +82,7 @@ If you're approaching the end of your draw period and haven't thought through th
 
 Here's the contrarian take I'll stand behind: making only interest payments during the draw period is almost always the wrong strategy, and most financial articles let you off the hook too easily on this.
 
-Yes, the minimum payment is interest-only. No, that doesn't mean you should make only the minimum. The borrowers I watched handle HELOCs well were the ones who treated the draw period like a short-term loan, not a revolving credit facility. They borrowed with a specific purpose, made regular principal payments throughout, and had a clear plan for when the draw period ended. The ones who treated it like a second checking account, pulling cash for vacations, cars, and convenience expenses, were the ones calling me five years later trying to figure out how to refinance out of the mess.
+Yes, the minimum payment is interest-only. No, that doesn't mean you should make only the minimum. Treat the draw period like a short-term loan, not a revolving credit facility. Borrow with a specific purpose, make regular principal payments throughout, and set a clear plan for when the draw period ends. Using the line like a second checking account, pulling cash for vacations, cars, and convenience expenses, is how borrowers end up years later with a large balance and a hard refinance. A simple test before each draw: can you name what the money is for and how you will pay it back before the draw period ends?
 
 If you want a structured way to think through HELOC strategy before you sign, [Freddie Mac's home buyer resources](https://myhome.freddiemac.com/) include plain-language explainers on equity products that don't require a finance background to follow. And if you're the type who thinks better with a workbook in hand, home equity planning guides on Amazon (note: this site may earn a commission) can help you map out draw-versus-repayment scenarios before you commit.
 

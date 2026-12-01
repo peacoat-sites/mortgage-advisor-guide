@@ -35,7 +35,7 @@ Here's the honest part though: before the Iran conflict started, the 30-year fix
 
 This is the part I want you to pay attention to, because it's easy to feel relieved by a good week and miss what's actually happening underneath. May 2026 CPI came in at 4.2% year-over-year, the fastest pace since 2023. The energy index alone was up 23.5% year-over-year. Even with a ceasefire, those numbers don't disappear overnight. Energy prices embedded in the supply chain for months don't deflate the moment a deal gets signed. U.S. News reported that while the agreement offers hope for lower rates, economists aren't expecting a dramatic or immediate drop.
 
-Here's what I tell people when they're trying to read these signals: geopolitical relief can create a short window, but it doesn't reset the underlying inflation math. The Federal Reserve responds to data, not headlines. And the data right now is still hot.
+Here's how to read these signals: geopolitical relief can create a short window, but it doesn't reset the underlying inflation math. The Federal Reserve responds to data, not headlines. And the data right now is still hot. Before treating a one-week dip as a trend, check whether the next CPI report and the 10-year Treasury yield are also moving in the right direction.
 
 ## What the Fed Is Actually Signaling
 

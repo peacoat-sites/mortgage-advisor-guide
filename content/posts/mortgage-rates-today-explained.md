@@ -43,7 +43,7 @@ The rate you're quoted is also not a universal number. It's personalized. A borr
 
 ## The Real Forces Driving Rates Right Now
 
-Mortgage rates don't come out of thin air, and they're not set by the Federal Reserve, which is one of the most persistent misconceptions I hear. The Fed controls the federal funds rate, which is an overnight lending rate between banks. It influences mortgage rates indirectly, mostly through its effect on inflation expectations and bond markets, but the connection isn't direct.
+Mortgage rates don't come out of thin air, and they're not set by the Federal Reserve, which is one of the most persistent misconceptions among borrowers. The Fed controls the federal funds rate, which is an overnight lending rate between banks. It influences mortgage rates indirectly, mostly through its effect on inflation expectations and bond markets, but the connection isn't direct. A practical check: when the Fed changes its rate, don't assume your quote will move by the same amount. Mortgage rates can even fall before a Fed cut or hold steady after one, because markets often price in the expected move ahead of time.
 
 Mortgage rates, especially for 30-year fixed loans, track most closely with the **10-year U.S. Treasury yield**. When investors feel nervous about economic growth and pile into the safety of Treasury bonds, bond prices rise and yields fall. Mortgage rates tend to follow. When the economy looks strong and investors move money out of bonds into riskier assets like stocks, yields rise. So do mortgage rates. That's why you'll see rates spike after a strong jobs report or a higher-than-expected inflation print.
 

@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Most people who walk into an investment property purchase think it works like buying a primary home. It doesn't. The mortgage is a different product, with different rules, and the gap between what a loan officer tells you upfront and what the underwriter actually requires can feel like a wall you didn't see coming.
 
-I've sat across from a lot of borrowers who did everything right on their primary home loan, then were genuinely blindsided by what it takes to finance a rental property. So let me walk you through what you actually need to know before you start making offers.
+Plenty of borrowers do everything right on a primary home loan, then get blindsided by what it takes to finance a rental property. The differences show up in the down payment, the interest rate, the reserve requirements, and how income is counted. Here is what you need to know before you start making offers.
 
 ## Why Investment Property Loans Are Harder to Get (And More Expensive)
 

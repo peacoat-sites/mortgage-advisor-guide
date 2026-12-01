@@ -107,7 +107,7 @@ FHA loan limits are set by HUD but pegged to the conforming limit. For 2026, HUD
 - **December (expected):** HUD announces 2027 FHA limits.
 - **January 1, 2027:** the new conforming limits apply to loans Fannie Mae and Freddie Mac acquire in 2027.
 
-*County counts, year-over-year changes and the examples on this page are our own calculations from FHFA's published county files and announcements.*
+*County counts, year-over-year changes and the examples on this page are calculations based on FHFA's published county files and announcements. To verify your own county, check the figure in FHFA's county list against the number your lender quotes.*
 
 ## Sources
 

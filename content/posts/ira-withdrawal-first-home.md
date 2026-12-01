@@ -45,7 +45,7 @@ I'll be direct: $10,000 is not a down payment in most U.S. housing markets right
 
 So the IRA exemption is usually one piece of a larger funding strategy, not the whole plan. Borrowers who treat it as a silver bullet often come up short and start asking about taking more from their IRA above the $10,000 limit. That's where things get expensive: anything above $10,000 gets hit with both the 10% penalty and income tax on a traditional IRA.
 
-There's also the retirement math to consider, and I say this as someone who spent years approving loans without pushing back on this question enough. Money pulled from an IRA at 32 doesn't just cost you $10,000. It costs you the compounded growth on that $10,000 over 30+ years. Depending on your assumed return, that could represent $70,000 to $100,000 in retirement value. That's the real price of the withdrawal, and nobody at the closing table is going to mention it.
+There's also the retirement math to consider, and it's easy to skip. Money pulled from an IRA at 32 doesn't just cost you $10,000. It costs you the compounded growth on that $10,000 over 30+ years. Depending on your assumed return, that could represent $70,000 to $100,000 in retirement value. That's the real price of the withdrawal, and nobody at the closing table is going to mention it. Before you commit, run the numbers yourself with a compound growth calculator using a conservative return, and ask whether down payment assistance or another source could cover the gap instead.
 
 [Freddie Mac's homebuyer resources](https://myhome.freddiemac.com/) actually walk through several alternative down payment sources worth reviewing before you commit to an IRA withdrawal, including down payment assistance programs that exist in nearly every state.
 

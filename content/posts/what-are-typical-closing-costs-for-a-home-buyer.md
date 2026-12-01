@@ -61,7 +61,7 @@ Transfer taxes deserve special mention because they can be enormous and are almo
 
 ## The Prepaids: Not Fees, But Still Cash Out of Pocket
 
-This is where I see the most confusion. Prepaid items aren't really "costs" in the traditional sense. You'd owe them eventually anyway. But they're due at closing, which means they feel like costs because they drain the same bank account.
+Prepaids are where buyers get the most confused. Prepaid items aren't really "costs" in the traditional sense. You'd owe them eventually anyway. But they're due at closing, which means they feel like costs because they drain the same bank account. When you read a Loan Estimate, separate the lines into two groups: fees you pay for a service, and prepaids you are paying early. Then confirm your cash-to-close figure includes both.
 
 Prepaids typically include:
 

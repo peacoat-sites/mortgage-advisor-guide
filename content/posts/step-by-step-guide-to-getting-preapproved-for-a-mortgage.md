@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most preapproval guides tell you to "gather your documents and contact a lender." That's about as useful as telling someone to "buy low, sell high." What they skip is the sequence, the friction points, and the three or four places where borrowers quietly torpedo their own applications before they've even found a house.
 
-Sixteen years of [underwriting](/mortgage-underwriting-process/) taught me exactly where that happens. Let's actually fix it.
+Most of that damage happens in a few predictable places, and each one is avoidable once you know where to look. This guide walks through them in order, starting with how [underwriting](/mortgage-underwriting-process/) will read your file. Let's actually fix it.
 
 ## Before You Talk to a Single Lender
 

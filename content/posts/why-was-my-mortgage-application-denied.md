@@ -28,7 +28,7 @@ faqs:
 
 Denial letters are written to confuse you. That's not an accident.
 
-After years of sitting on the other side of the desk, reviewing applications and writing those letters myself, I can tell you that the language lenders use ("insufficient credit depth," "adverse credit history," "unverifiable income") is not designed to help you fix the problem. It's designed to satisfy a legal disclosure requirement at minimum cost and effort. The good news: once you know what those phrases actually mean, denial is almost always fixable.
+The language lenders use ("insufficient credit depth," "adverse credit history," "unverifiable income") is not designed to help you fix the problem. It's designed to satisfy a legal disclosure requirement at minimum cost and effort. The good news: once you know what those phrases actually mean, denial is almost always fixable. Treat each phrase as a prompt to ask the lender which specific item on your file triggered it.
 
 Let me walk you through what's really going on.
 
@@ -92,7 +92,7 @@ If the issue is your DTI, make a plan to reduce it before the next application. 
 
 Scenario: First-time buyer denied for FHA loan because home had unpermitted garage conversion flagged during appraisal → switched to conventional loan (which has less restrictive property condition requirements) with a different lender → approved at same purchase price → closed 45 days after original denial with no changes to personal finances.
 
-One thing I got wrong for years: I assumed getting pre-approved meant you were safe. I watched borrowers get pre-approved and then denied during underwriting because their financial situation changed between pre-approval and closing (new car loan, job change, large cash deposit they couldn't source). Pre-approval is conditional. The underwriter has the final word.
+Don't assume getting pre-approved means you're safe. Borrowers get pre-approved and then denied during underwriting because their financial situation changed between pre-approval and closing: a new car loan, a job change, or a large cash deposit they couldn't source. Pre-approval is conditional. The underwriter has the final word. Until closing, avoid new debt, keep your job situation stable if you can, and keep records of the source of any large deposit.
 
 ## When to Try Again and When to Wait
 

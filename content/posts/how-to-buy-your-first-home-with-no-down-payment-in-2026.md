@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Zero down sounds like a trick. It isn't, but it does come with trade-offs that most articles either bury in paragraph fourteen or skip entirely. Let's fix that.
 
-Buying a home without a down payment in 2026 is genuinely possible for a meaningful slice of buyers. The programs exist, they're real, and some of them are surprisingly well-funded. What I saw repeatedly during my underwriting years was borrowers who qualified for zero-down options but their loan officer never mentioned them, sometimes because the officer wasn't approved to originate that product, sometimes out of sheer laziness. So you need to know what to ask for.
+Buying a home without a down payment in 2026 is genuinely possible for a meaningful slice of buyers. The programs exist, they're real, and some of them are surprisingly well-funded. A common problem is that borrowers qualify for zero-down options but never hear about them, sometimes because the loan officer isn't approved to originate that product, sometimes because the officer simply defaults to the loans they sell most often. So you need to know what to ask for. Ask every lender which zero-down and down payment assistance programs they are approved to offer, and if the answer is none, talk to a lender who is.
 
 Here's what the cheerful "no money down!" articles don't tell you: skipping the down payment almost always costs you more over time. Higher monthly payments, mandatory insurance, sometimes a higher interest rate. That's not a reason to avoid these programs, for many buyers it's still the right call, but you should know exactly what you're trading.
 

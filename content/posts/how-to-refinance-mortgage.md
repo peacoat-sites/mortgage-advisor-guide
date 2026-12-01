@@ -107,7 +107,7 @@ At closing, you'll sign a stack of documents. For a refinance on your primary re
 | Tax implications | Minimal | Interest deductibility may be limited |
 | Best for | Savers, long-term owners | Home improvement, debt consolidation |
 
-A cash-out refinance is powerful, but it turns equity into debt. I've seen clients use it brilliantly to fund a renovation that added more value to the home than the loan increase. I've also seen clients cash out to pay off credit cards, then run the cards back up within two years, leaving them worse off with a larger mortgage balance and the same consumer debt. The tool is neutral. The discipline behind it is what matters.
+A cash-out refinance is powerful, but it turns equity into debt. It works well when the money funds a renovation that adds more value to the home than the loan increase. It works badly when the money pays off credit cards and the cards get run back up. Then you end up with a larger mortgage balance and the same consumer debt. Before you cash out, ask two questions: will this spending raise the home's value or your income, and what will stop the old debt from coming back? If you pay off cards, consider closing or freezing them, or setting a firm spending limit. The tool is neutral. The discipline behind it is what matters.
 
 ## When Refinancing Makes Sense (and When It Doesn't)
 

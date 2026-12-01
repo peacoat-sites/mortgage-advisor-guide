@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 A common mistake is not exploring all options before taking out a home equity loan. Someone who needs additional funds later may not realize they could have structured their initial loan differently, potentially avoiding a second application, additional closing costs, and another waiting period.
 
-That question has stuck with me. Because the difference between a HELOC and a home equity loan isn't just a product feature buried in a brochure. It's a decision that affects how much flexibility you have, how much risk you're carrying, and sometimes thousands of dollars in interest over the life of the borrowing. Loan officers don't always slow down to explain it properly, partly because they're paid to close loans, not to make sure you picked the right one.
+The choice between a HELOC and a home equity loan isn't just a product feature buried in a brochure. It's a decision that affects how much flexibility you have, how much risk you're carrying, and sometimes thousands of dollars in interest over the life of the borrowing. Loan officers don't always slow down to explain it properly, partly because they're paid to close loans, not to make sure you picked the right one. Ask any lender directly which product they would pick for your situation and why, and compare the answer against your own plan.
 
 So let's fix that.
 
@@ -60,7 +60,7 @@ That's the structural difference. Now here's where it actually matters.
 
 Home equity loans come with fixed rates, which feels safer. In most rate environments, it is. You know your payment on day one, and it doesn't change whether the Fed raises rates three times or cuts them twice. For budgeting purposes, that's genuinely valuable.
 
-HELOCs are almost always variable, tied to the prime rate, which moves with Federal Reserve policy. When the Fed held rates near zero from 2020 through early 2022, HELOC borrowers were paying very little. When the Fed raised rates 525 basis points between March 2022 and July 2023, those same borrowers watched their monthly interest costs jump significantly. I've heard from people whose HELOC payments effectively doubled in under two years. Not a hypothetical. It happened.
+HELOCs are almost always variable, tied to the prime rate, which moves with Federal Reserve policy. When the Fed held rates near zero from 2020 through early 2022, HELOC borrowers were paying very little. When the Fed raised rates 525 basis points between March 2022 and July 2023, those same borrowers watched their monthly interest costs jump significantly. For example, say you carry a $50,000 balance at 4% interest only, which is about $167 a month. If the rate rises by 5 points to 9%, the interest-only payment becomes $375 a month, more than double. Rate risk on a variable line is real, so test your budget against a much higher rate before you borrow.
 
 Here's what most people don't realize: many HELOCs have rate caps. Both periodic (how much the rate can jump in a single year) and lifetime (the maximum the rate can ever reach above the starting rate). Before you sign anything, get those caps in writing. A HELOC with a 2% annual cap and a 6% lifetime cap behaves very differently from one with no meaningful limits. Read the note. Actually read it.
 
@@ -100,7 +100,7 @@ One thing I'll say clearly: do not let a lender pull your credit multiple times 
 
 ## The Decision, Simplified
 
-Here's how I actually frame this for borrowers who ask me:
+Here's a simple way to frame the decision:
 
 If you need a specific dollar amount, want a fixed payment, and value predictability over flexibility: home equity loan.
 

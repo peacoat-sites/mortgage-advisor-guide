@@ -46,7 +46,7 @@ If anyone makes you feel that you don't have time to think, you have all the tim
 
 You get a quote for 6.5%. You come to closing and the paperwork says 7.1%. The loan officer shrugs and says something shifted, or your credit tier came back slightly different, or the lock period expired. Maybe one of those things is even true.
 
-But watch for a pattern of small changes that each seem explainable individually. This is called "bait and switch," and it's one of the most common predatory tactics I saw during my time working near the subprime corridor. Each change is small enough that walking away feels irrational. Together, they add up to a meaningfully worse loan.
+But watch for a pattern of small changes that each seem explainable individually. This is called "bait and switch," and it's one of the most common predatory tactics. Each change is small enough that walking away feels irrational. Together, they add up to a meaningfully worse loan. Keep your original Loan Estimate in front of you at every stage, and treat each new number as a reason to stop and ask what changed and why, in writing.
 
 The federal Truth in Lending Act requires a Loan Estimate within three business days of your application, and a Closing Disclosure at least three business days before closing. Those aren't formalities. Compare them line by line. If the origination charges, the interest rate, or the loan terms shifted between those two documents without a documented change in your application (you switched from a 30-year to a 15-year, say, or your appraised value came in low), ask for a written explanation. If the answer is vague, that's your answer.
 
@@ -66,7 +66,7 @@ The research here is genuinely mixed on which of these products is "always" pred
 
 I'll be honest about something the industry doesn't like to say directly: predatory lending is not randomly distributed. It concentrates in communities of color, in elderly homeowners with significant equity, and in borrowers who've had past credit problems and feel like they don't have options.
 
-The equity-rich elderly borrower is especially vulnerable to a specific flavor of this. A lender or broker identifies a homeowner with a paid-off or nearly paid-off home, proposes a cash-out refinance or a home equity loan with a high rate and unfavorable terms, and the borrower, who may not have a financial advisor or adult children involved in the decision, signs. I watched this happen. It's not abstract to me.
+The equity-rich elderly borrower is especially vulnerable to a specific flavor of this. A lender or broker identifies a homeowner with a paid-off or nearly paid-off home, proposes a cash-out refinance or a home equity loan with a high rate and unfavorable terms, and the borrower, who may not have a financial advisor or adult children involved in the decision, signs. The risk is real because the borrower is often alone at the table. If you or a parent is in this position, ask a trusted person to review the paperwork before anything is signed, and ask why the loan is needed at all if the home is already paid off.
 
 If you're in that situation, or helping a parent who is, [HUD-approved housing counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) offer free guidance specifically designed for this. They have no stake in what you sign.
 

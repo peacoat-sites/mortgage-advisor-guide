@@ -44,7 +44,7 @@ But here's where it gets messier. To claim that deduction, you have to itemize (
 
 If your mortgage interest, state and local taxes (capped at $40,400), charitable contributions, and other deductible items don't add up past those thresholds, the mortgage interest deduction gives you exactly nothing extra. You'd take the standard deduction anyway.
 
-A borrower named Marcus, a reader who emailed me after buying a $325,000 home in suburban Columbus, Ohio, was furious when he realized this. He'd planned his budget around a $2,200 tax refund "from the mortgage interest." His accountant told him in February that he and his wife would take the $30,000 standard deduction because their itemized total came to $22,400. The deduction he'd been counting on didn't apply to a single dollar.
+Here is how this plays out for a hypothetical couple. Say they buy a $325,000 home in suburban Columbus, Ohio, and plan their budget around a $2,200 tax refund "from the mortgage interest." At tax time, their itemized total comes to $22,400, which is below the $30,000 standard deduction for married couples filing jointly. They take the standard deduction, and the mortgage interest deduction does not change their tax bill by a single dollar. Before you count on a refund, add up your likely mortgage interest, state and local taxes, and charitable gifts, then compare the total to the standard deduction.
 
 ## The $750,000 Cap and Who It Hits
 
@@ -68,7 +68,7 @@ Let's be specific. Here's what actually drives someone into "yes, this deduction
 
 The California and New York cases benefit partly because their high state income taxes (which are themselves deductible, up to the $40,400 SALT cap) push their itemized deductions over the standard deduction threshold. The mortgage interest then actually gets counted. It's the combination of high state taxes plus high mortgage interest that makes the deduction meaningful.
 
-I've run this math with probably a few dozen people informally over the years. The consistent pattern: if you're in the Sun Belt, you probably don't benefit. If you're in a high-tax coastal state with a jumbo loan, you probably do.
+The pattern is consistent. If you live in a lower-tax region such as the Sun Belt, you probably don't benefit, because your itemized total rarely beats the standard deduction. If you live in a high-tax coastal state and have a jumbo loan, you probably do. To check where you land, add your first-year mortgage interest to your state and local taxes (up to the $40,400 cap) and charitable gifts, then compare that sum to the standard deduction.
 
 ## The Refinance Wrinkle
 

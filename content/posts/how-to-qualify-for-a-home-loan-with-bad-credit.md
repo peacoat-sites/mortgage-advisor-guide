@@ -100,7 +100,7 @@ FHA loans require both an upfront mortgage insurance premium (currently 1.75% of
 
 Higher interest rates are also likely if your score is below 640. The FHFA's loan-level price adjustments mean lenders charge more for riskier loans. You may not see these costs as a separate line item, but they're built into your rate. A borrower at 750 and a borrower at 580 might get very different rates on the same loan product.
 
-This doesn't mean don't do it. What surprised me early on was how many clients used a more expensive loan to get into a home, built equity, cleaned up their credit, and refinanced into much better terms within three to four years. The house appreciated, the credit improved, and the strategy worked. It requires a plan though, not just hope.
+This doesn't mean don't do it. Many borrowers use a more expensive loan to get into a home, build equity, clean up their credit, and refinance into better terms a few years later. That path only works if the plan is written down before closing. Pick a target score, such as 680 or higher, and a date to review your options. Check that your loan has no prepayment penalty. Ask a lender what your equity and score would need to be to refinance, and keep making every payment on time in the meantime. Appreciation is never guaranteed, so the plan should still work if the home's value stays flat.
 
 Get an amortization calculator and model out what that higher rate actually costs you per month and over time. A mortgage calculator makes this concrete fast. [Here's a search for mortgage calculators and home-buying guides](https://www.amazon.com/s?k=mortgage+calculator+home+buying+guide&tag=contentportfo-20) if you want a physical reference you can write in. (Commission disclosure applies.)
 

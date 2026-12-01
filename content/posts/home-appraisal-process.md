@@ -93,7 +93,7 @@ As of August 2026, appraisal fees and timelines vary significantly by property t
 
 A few notes on that table. Rural properties cost more because the appraiser has to travel further and often has fewer comps to work with. Desktop appraisals (no physical visit, uses public records and sometimes a third-party inspector) have become more common since lenders loosened requirements, but they're not available for every loan type or property. FHA and VA appraisals have additional requirements on top of market value, which is why they take slightly longer and cost a bit more.
 
-## One Thing I Got Wrong for Years
+## One Thing Buyers Commonly Get Wrong
 
 A common misconception is that the appraiser's job is to confirm the purchase price. The appraiser's job is to give an independent opinion of market value, full stop. If that opinion is lower than the contract price, that's information, not a failure. An appraisal protecting you from overpaying is the system working correctly, even when it doesn't feel that way. An appraisal protecting you from overpaying is the system working correctly, even when it doesn't feel that way.
 

@@ -18,7 +18,7 @@ faqs:
   - q: "Can I use a USDA loan to buy a house in the suburbs?"
     a: "Possibly, yes. USDA 'rural' eligibility isn't strictly farmland. Many smaller towns and suburban-fringe areas qualify. The only definitive answer comes from running the specific property address through USDA's official eligibility tool, since maps get updated and word-of-mouth is often wrong."
   - q: "What credit score do I need for a USDA loan?"
-    a: "Most lenders want at least 640 for automated underwriting. Below that, manual underwriting is required, which is slower but not impossible. I've seen approvals in the high 500s with strong compensating factors like significant reserves or low debt load."
+    a: "Most lenders want at least 640 for automated underwriting. Below that, manual underwriting is required, which is slower but not impossible. Lenders may still approve a lower score when the file shows strong compensating factors, such as significant cash reserves or a low debt load, so ask a USDA-approved lender what their minimum score is for manually underwritten files before you rule yourself out."
   - q: "How is USDA different from FHA for a first-time buyer?"
     a: "The biggest practical difference is the down payment: USDA requires zero, FHA requires 3.5%. USDA also typically carries lower annual mortgage insurance costs. The trade-off is that USDA has property location requirements and household income caps; FHA has neither."
   - q: "Can I refinance out of a USDA loan later?"
@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Most coverage of USDA loans focuses on two things: "zero down payment" and "rural areas." That's accurate the way a weather forecast that says "partly cloudy" is accurate. Technically true, almost useless without context.
 
-Here's what actually matters: the USDA Rural Development Single Family Housing Guaranteed Loan Program is one of the most underutilized loan products in the country, and it's being skipped by borrowers who almost certainly qualify. I've reviewed files where buyers paid PMI on an FHA loan for years when a USDA loan would have saved them real money from day one. That's not their fault. Most loan officers don't specialize in USDA, so they don't push it.
+Here's what actually matters: the USDA Rural Development Single Family Housing Guaranteed Loan Program is one of the most underutilized loan products in the country, and it's being skipped by borrowers who almost certainly qualify. A common pattern is a buyer who ends up with an FHA loan and pays mortgage insurance for years when a USDA loan would have cost less from day one. That's not the buyer's fault. Most loan officers don't specialize in USDA, so they don't push it. Ask any lender you talk to whether they are USDA-approved, and ask for a USDA versus FHA cost comparison on the same home before you commit.
 
 Let me fix that.
 

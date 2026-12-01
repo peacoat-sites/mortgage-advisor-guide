@@ -94,7 +94,7 @@ Then there's loan size. The 2026 conforming loan limit is $832,750 for single-fa
 
 A borrower with a 780 score, 25% down, and a loan at 75% of the conforming limit is going to see rates well inside the lower bound of whatever forecast range you read. A borrower with a 690 score and 5% down will be near the top, or above it.
 
-Rates will do what rates do. What you can actually control is your credit profile, your down payment, how you shop lenders, and whether you're buying a house that makes financial sense at *today's* terms. Focus there. The forecast is a guide, not a guarantee, and the borrowers I've seen fare best are the ones who stopped waiting for permission from the rate market and started making decisions based on their own numbers.
+Rates will do what rates do. What you can actually control is your credit profile, your down payment, how you shop lenders, and whether you're buying a house that makes financial sense at *today's* terms. Focus there. The forecast is a guide, not a guarantee, so skip waiting for permission from the rate market. Base the decision on your own numbers: check that the payment fits your budget at today's rate, and run the same math at a rate one point higher to see whether it still holds up.
 
 ## Sources & References
 

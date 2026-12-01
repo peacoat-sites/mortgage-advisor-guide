@@ -67,7 +67,7 @@ The industry has four main lanes, and each has real trade-offs.
 
 ## How to Compare Lenders Without Getting Overwhelmed
 
-The right way to shop for a mortgage is to get Loan Estimates from at least three lenders within a 45-day window. Credit bureaus treat multiple mortgage inquiries within that window as a single hard pull, so your credit score won't be penalized for shopping around. This is one of those things the [Federal Housing Finance Agency](https://www.fhfa.gov/) actively encourages, and it's advice I gave every borrower I worked with: do not stop at one quote.
+The right way to shop for a mortgage is to get Loan Estimates from at least three lenders within a 45-day window. Credit bureaus treat multiple mortgage inquiries within that window as a single hard pull, so your credit score won't be penalized for shopping around. This is one of those things the [Federal Housing Finance Agency](https://www.fhfa.gov/) actively encourages, and the rule is simple: do not stop at one quote. Ask each lender for a Loan Estimate on the same day, for the same loan type and term, so the numbers line up.
 
 When you receive Loan Estimates, compare them on these specific line items:
 
@@ -101,7 +101,7 @@ The range of loan programs available to first-time buyers has expanded considera
 
 ## Red Flags to Watch For When Evaluating Lenders
 
-Not every lender with a polished website and good Trustpilot reviews is the right fit. After sixteen years in underwriting, here are the patterns I've learned to watch for.
+Not every lender with a polished website and good Trustpilot reviews is the right fit. Reviews and branding tell you little about how a lender handles fees, timelines, and first-time buyer questions, so here are the patterns to watch for.
 
 **Vague fee disclosure early in the process.** A reputable lender should be able to give you a good-faith estimate of closing costs before you formally apply. If they dodge that question or tell you "it depends" without explaining on what, that's a problem.
 

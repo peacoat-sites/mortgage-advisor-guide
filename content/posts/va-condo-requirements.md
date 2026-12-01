@@ -26,7 +26,7 @@ faqs:
     a: "Not necessarily. Approvals can lapse, and project circumstances change. Always verify current approval status on the VA's official condo search tool before assuming a project is eligible, even if someone tells you it was approved in the past."
 ---
 
-Forty-three days. That's how long I watched a veteran client of mine wait for a condo approval that should have taken a week, because nobody told him upfront that his dream unit was in a complex that had never been VA-approved. He had already locked his rate. The frustration in his voice when I had to explain what was happening is something I think about every time someone asks me about VA loans and condos.
+Forty-three days is how long a VA condo approval can drag on when nobody checks the project's status upfront. Picture a veteran who finds a dream unit and locks a rate, then learns the complex was never VA-approved. What should have been a one-week step turns into a long wait while the rate lock clock runs. That is the situation to avoid, and it is why this question comes up every time VA loans and condos are discussed.
 
 VA condo rules aren't unfair. They exist to protect buyers from purchasing into associations with financial problems or shady governing documents. But they are genuinely more complicated than buying a single-family home with a VA loan, and most buyers find out about that complexity at exactly the wrong moment. Let's get ahead of it.
 
@@ -40,7 +40,7 @@ What most people don't realize is that this approval can expire. A complex might
 
 ## The Approved vs. Unapproved Condo Problem
 
-The VA maintains a searchable database of approved condos. As of July 2026, you can look up any project using the VA's Condo Search tool at the official VA.gov portal. It takes about 90 seconds. Do it before you write an offer. Seriously. I've seen buyers fall in love with a unit, go through inspections, negotiate repairs, and then discover the project is unapproved. At that point, you have three options, and none of them are fun.
+The VA maintains a searchable database of approved condos. As of July 2026, you can look up any project using the VA's Condo Search tool at the official VA.gov portal. It takes about 90 seconds. Do it before you write an offer. Otherwise you can fall in love with a unit, pay for inspections, negotiate repairs, and only then discover the project is unapproved. At that point, you have three options, and none of them are fun.
 
 **Option 1: Walk away.** Lose the time, potentially lose earnest money depending on your contract language.
 
@@ -77,9 +77,9 @@ If you want to buy in an unapproved project and you're committed to using your V
 
 **Step 4: Wait.** Realistically, a smooth approval takes two to four weeks. If the VA has questions or needs revised documents, it stretches. My client's 43-day ordeal happened because the HOA's reserve study was outdated and getting an updated one required hiring an engineer.
 
-One scenario I've walked through with buyers: A reader, Marcus, was buying a $340,000 condo in a mid-size Texas city. The complex had about 80 units, was well-maintained, and had been VA-approved until around 2021, when the approval lapsed due to paperwork the HOA never renewed. Marcus's lender caught this early, the HOA management company was responsive, and the approval came through in 19 days. Marcus closed on time. That's the best-case version.
+Here is a best-case example. Say a buyer, Marcus, is buying a $340,000 condo in a mid-size Texas city. The complex has about 80 units and is well-maintained, and it was VA-approved until around 2021, when the approval lapsed because the HOA never renewed the paperwork. If his lender catches this early and the HOA management company responds quickly, approval could come through in about 19 days, and he could close on time. That is the best-case version.
 
-The worst-case I saw personally: a 120-unit complex in a college town where 38% of units were rented to students. It failed the owner-occupancy requirement and there was nothing to be done without the HOA restructuring its entire rental policy, which they had no incentive to do.
+Here is a worst-case example. Say a 120-unit complex in a college town has 38% of its units rented to students. Since at least 50% of units must be owner-occupied, it fails the owner-occupancy requirement. Nothing can be done unless the HOA restructures its entire rental policy, which it would have little incentive to do.
 
 ## What "VA-Approved" Doesn't Mean
 

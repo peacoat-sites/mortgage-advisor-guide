@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Your loan closes on a Friday. By the following Tuesday, you've already forgotten half the paperwork you signed. Then, three weeks later, you get a letter in the mail from a company you've never heard of, telling you to start sending your mortgage payments to them instead of the lender you spent weeks working with. And your first instinct is: *is this a scam?*
 
-It's not. But I completely understand why it feels that way. Mortgage servicing transfers are one of the most common and least-explained things that happen after you close on a home, and the industry does a genuinely poor job of preparing borrowers for them. I've sat across from people who stopped making payments because they thought the letter was fraudulent, which led to late fees and credit hits that took months to sort out. I've also seen borrowers accidentally double-pay because they sent money to both servicers during a chaotic transition. Both outcomes were preventable with about ten minutes of education.
+It's not. But it's easy to see why it feels that way. Mortgage servicing transfers are one of the most common and least-explained things that happen after you close on a home, and the industry does a genuinely poor job of preparing borrowers for them. Two mistakes follow from that. Some borrowers stop paying because they think the letter is fraudulent, which leads to late fees and credit damage that can take months to fix. Others double-pay by sending money to both servicers during the transition. Both are preventable with about ten minutes of checking: confirm the letter's details against your closing documents, then contact the new servicer using a phone number from its official website, not one printed only in the letter.
 
 So let's fix that.
 
@@ -48,7 +48,7 @@ Here's what the law requires: your current servicer must send you a goodbye noti
 
 There's also a 60-day grace period built in. If you accidentally send a payment to your old servicer within 60 days of the transfer, they cannot report it as late to the credit bureaus. They're required to either forward it to the new servicer or return it to you. This protection matters more than most people realize.
 
-A worked example from my early underwriting years: a borrower's loan transferred on the 5th of the month, and her auto-pay hadn't updated yet. Her payment went to the old servicer on the 15th. Under RESPA, she was protected. The old servicer forwarded the funds. No late mark, no fee. The system, for once, worked as intended.
+Here is a worked example, purely hypothetical. Say your loan transfers on the 5th of the month, and your auto-pay hasn't updated yet. Your payment goes to the old servicer on the 15th. Under RESPA, you're protected. The old servicer must forward the funds or return them, and it cannot report the payment as late. No late mark, no fee. Still, confirm with the new servicer that the payment arrived.
 
 ## What Actually Goes Wrong (And What to Watch For)
 
@@ -70,7 +70,7 @@ The right move, immediately after any transfer, is to download or print your ful
 
 If there's an actual dispute about your account, don't just call. Submit a written Qualified Written Request (QWR) under RESPA. When you send a QWR, your servicer has five business days to acknowledge it and 30 business days to respond with a resolution. Calling logs nothing. A written request creates a paper trail and triggers a legal obligation. Send it via certified mail with return receipt, and keep the green card.
 
-If you feel like you're getting nowhere, a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) can help you understand your rights and, in some cases, help you write a more effective complaint. This service is free. It's underused. I tell everyone to bookmark that HUD page before they ever need it.
+If you feel like you're getting nowhere, a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) can help you understand your rights and, in some cases, help you write a more effective complaint. This service is free. It's underused. Bookmark that HUD page before you ever need it.
 
 ## Sources
 

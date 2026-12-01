@@ -52,7 +52,7 @@ Here's my honest ranking.
 
 Variable rates are obvious. Here's what isn't.
 
-[Draw periods and repayment periods](/heloc-draw-period-explained/) are two completely different things, and the payment shock at the transition catches borrowers off guard more than almost anything else I saw in underwriting. A typical HELOC has a 10-year draw period where you pay interest only. Then the repayment period kicks in, usually 10 to 20 years, and suddenly you're paying principal plus interest on the full outstanding balance. In documented cases, borrowers have seen monthly payments jump from $380 to $1,140 on the same balance, purely from the draw-to-repayment transition. She didn't see it coming. Her loan officer had focused the entire closing conversation on the low initial rate.
+[Draw periods and repayment periods](/heloc-draw-period-explained/) are two completely different things, and the payment shock at the transition catches borrowers off guard more than almost anything else in HELOC borrowing. A typical HELOC has a 10-year draw period where you pay interest only. Then the repayment period kicks in, usually 10 to 20 years, and suddenly you're paying principal plus interest on the full outstanding balance. In documented cases, borrowers have seen monthly payments jump from $380 to $1,140 on the same balance, purely from the draw-to-repayment transition. The risk is highest when the closing conversation centers on the low initial rate and never gets to what the payment becomes later. Ask for the repayment-period payment in writing, not just the introductory one.
 
 Ask your lender for the fully amortized payment at repayment start. Make them show you that number before you sign.
 

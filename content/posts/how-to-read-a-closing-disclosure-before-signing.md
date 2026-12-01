@@ -70,7 +70,7 @@ Pull out your Loan Estimate and go through this line by line. I know that sounds
 
 The fees to be most suspicious of: anything in Section A that's higher than your Loan Estimate. An origination fee, a lender processing fee, an underwriting fee. Those are supposed to be zero-tolerance. If they went up even $1, the lender is technically in violation of TRID rules and you can ask them to fix it.
 
-Worked example: A reader named Marcus emailed me last spring. His lender's underwriting fee on the Loan Estimate was $795. On his Closing Disclosure it was $995. He almost let it go because "it's just $200." I told him to call his loan officer. They corrected it within four hours. $200 isn't nothing.
+Worked example: Say your lender's underwriting fee on the Loan Estimate was $795, and on your Closing Disclosure it shows $995. It is easy to let a $200 difference go because it feels small. Don't. Underwriting is a Section A lender fee, and those are zero tolerance, so the increase should not be there unless a valid change in circumstances was documented. Call your loan officer, point to both line items, and ask for either a corrected Closing Disclosure or a written explanation. $200 isn't nothing.
 
 ## Prepaid Interest: The Number That Confuses Everyone
 
@@ -92,7 +92,7 @@ Compare this number to what your Loan Estimate showed. It should be close. If it
 
 One thing worth knowing: your lender is required to provide the Closing Disclosure at least three business days before closing. If you get it Thursday evening and you're closing Monday morning, the clock starts Friday. That gives you Friday, Saturday (counts as a business day for this purpose), and Sunday. If something looks wrong and you can't reach anyone until Monday morning, that's a real problem. Read it the minute it arrives.
 
-As of July 2026, the standard delivery method is through a secure borrower portal, and most lenders send an email notification when it's available. Check your spam folder. I've heard of borrowers missing the notification because it landed there.
+As of July 2026, the standard delivery method is through a secure borrower portal, and most lenders send an email notification when it's available. Check your spam folder, since automated notifications from a lender's system can end up there. If you have not received anything a few days before your expected closing, call your loan officer and ask exactly when and how the Closing Disclosure was sent, because the three-day review clock depends on it.
 
 ## The Back Pages Matter More Than People Think
 

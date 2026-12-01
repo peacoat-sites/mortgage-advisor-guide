@@ -26,7 +26,7 @@ faqs:
     a: "Often, yes. New buildings may not yet meet the owner-occupancy threshold because units are still being sold. Developers typically offer their own financing or have preferred lenders who can work around the presale requirements, but those lenders aren't always offering the most competitive terms. Worth shopping independently even if the developer points you somewhere specific."
 ---
 
-Buying a condo is not like buying a house. And I don't mean that in the obvious "you share walls" sense. I mean the mortgage process is genuinely different in ways that catch people completely off guard, often at the worst possible moment, like three weeks before closing. I've sat across from borrowers who were pre-approved, had their down payment ready, found a condo they loved, and then watched the deal fall apart because of something called "warrantability." Not their credit. Not their income. The building itself got rejected.
+Buying a condo is not like buying a house. And that is not just about shared walls. The mortgage process is genuinely different in ways that catch people off guard, often at the worst possible moment, like three weeks before closing. A borrower can be pre-approved, have the down payment ready, find a condo they love, and still watch the deal fall apart because of something called "warrantability." Not their credit. Not their income. The building itself gets rejected.
 
 That's the thing nobody tells you upfront. When you buy a condo, you're not just applying for a loan, your lender is also evaluating the entire building. The financial health of the HOA, what percentage of units are owner-occupied, whether there are active lawsuits against the condo association. All of it gets scrutinized. And depending on what they find, your mortgage options can shrink dramatically, or disappear entirely.
 
@@ -49,7 +49,7 @@ The main factors that determine warrantability, as of July 2026:
 | Commercial space | Typically under 35% of the building's square footage | Some lenders allow up to 49% |
 | Insurance coverage | Must include hazard, liability, and flood if applicable | Gaps in coverage can delay or kill approval |
 
-One detail that tripped up a client of mine a few years back: she found a beautiful condo in a mixed-use building in Portland, ground floor retail, condos above. The commercial footprint was 41% of total square footage. Her lender said no. She found another lender who went up to 49%. Loan approved. Same unit, same price, different lender with slightly different internal guidelines. That's how narrow the margins can be.
+One detail that trips up buyers is how much lenders' internal guidelines can differ. Say you find a condo in a mixed-use building, with ground floor retail and condos above, and the commercial space is 41% of total square footage. A lender that caps commercial space at 35% will turn you down. Another lender that allows up to 49% could approve the same unit at the same price. If you get a no over commercial space, ask the lender what their limit is, then apply with one whose guidelines fit the building. That is how narrow the margins can be.
 
 ## Down Payment and Credit: The Numbers You Actually Need
 

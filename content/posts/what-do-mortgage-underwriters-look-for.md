@@ -28,7 +28,7 @@ faqs:
 
 You're probably sitting somewhere right now with a loan application half-filled out, or maybe you just hit "submit" and you're waiting, and you have this background hum of anxiety that you can't quite name. What are they actually looking at in there? Who is this underwriter person, and why does it feel like they hold your entire future in a spreadsheet?
 
-Here's what I tell people when they ask me that: the underwriter's job is not to approve you. Their job is to decide whether the loan makes sense as a financial risk. That's a subtle but real difference, and once you understand it, a lot of the process stops feeling mysterious and starts feeling manageable.
+Here's the key idea to hold onto: the underwriter's job is not to approve you. Their job is to decide whether the loan makes sense as a financial risk. That's a subtle but real difference, and once you understand it, a lot of the process stops feeling mysterious and starts feeling manageable.
 
 Loan files get denied not because applicants are "bad borrowers," but because their files tell a confusing story. A lender's job is to read that story. Your job is to make sure it's a clear one.
 
@@ -96,7 +96,7 @@ Most approvals come with conditions. This is normal. A condition is just a reque
 
 A suspension is different and more serious. It means underwriting can't make a decision because critical information is missing. This is usually fixable, but it adds time.
 
-A denial is what happens when the file doesn't meet the guidelines. If this happens to you, you have the right to a specific reason, and you should ask for it in writing. [HUD-approved housing counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) can actually help you understand denial reasons and figure out a path forward, often at no cost. I send people there all the time and I think it's one of the most underused resources in the process.
+A denial is what happens when the file doesn't meet the guidelines. If this happens to you, you have the right to a specific reason, and you should ask for it in writing. [HUD-approved housing counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) can help you understand denial reasons and figure out a path forward, often at no cost. They are one of the most underused resources in the process, so consider booking a session before you reapply.
 
 ## Sources
 
@@ -108,7 +108,7 @@ A denial is what happens when the file doesn't meet the guidelines. If this happ
 
 ---
 
-If you're preparing to apply, the single most useful thing you can do before you talk to anyone is pull your own credit reports (annualcreditreport.com is free, not the paid kind), gather two years of tax returns and W-2s, and get two months of bank statements together. Walk in with that and you're already ahead of probably half the borrowers I saw come through. The process doesn't have to feel like a black box. Now you know what's inside it.
+If you're preparing to apply, the single most useful thing you can do before you talk to anyone is pull your own credit reports (annualcreditreport.com is free, not the paid kind), gather two years of tax returns and W-2s, and get two months of bank statements together. Walk in with that and you're ahead of many applicants who start with missing paperwork. The process doesn't have to feel like a black box. Now you know what's inside it.
 
 ---
 
