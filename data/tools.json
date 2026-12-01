@@ -66,6 +66,7 @@
   {
     "label": "Mortgage Denial Rates",
     "url": "/mortgage-denial-rates-by-state/",
+    "spotlight": true,
     "icon": "📊",
     "match": [
       "denied",
