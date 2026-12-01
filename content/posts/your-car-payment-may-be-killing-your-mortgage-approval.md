@@ -2,7 +2,7 @@
 title: "Your Car Payment May Be Killing Your Mortgage Approval"
 date: 2026-08-13T16:39:44.492699+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Your car payment might be preventing mortgage approval. Learn how auto loans affect your debt-to-income ratio and what lenders consider when reviewing applicati"
 image: "/img/heroes/32045959.jpg"
 categories: ["trending"]

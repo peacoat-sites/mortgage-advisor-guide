@@ -40,7 +40,7 @@ Here's what you're actually signing up for.
 | Annual maintenance fee | $50-$100 (some lenders) | Varies by lender | May apply even if unused |
 | Available credit | Revolving (repay to reaccess) | Non-revolving | Once repayment begins, credit line typically closes |
 
-A HELOC has two phases. The draw period comes first, typically lasting 10 years, though some lenders offer 5-year or 15-year draws. During this window, you can borrow against your credit line, pay it down, and borrow again, much like a credit card backed by your house. The [repayment period](/heloc-repayment-explained/) follows, usually another 10 to 20 years, and that's when you pay back whatever you actually used.
+A HELOC has two phases. The draw period comes first, typically lasting 10 years, though some lenders offer 5-year or 15-year draws. During this window, you can borrow against your credit line, pay it down, and borrow again, much like a credit card backed by your house. The repayment period follows, usually another 10 to 20 years, and that's when you pay back whatever you actually used.
 
 The draw period feels generous. Most lenders only require interest payments during it, which is exactly where borrowers get into trouble.
 

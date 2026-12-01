@@ -37,7 +37,7 @@ A mortgage rate is the interest a lender charges you to borrow money to buy a ho
 
 The **interest rate** is the base cost of borrowing. The **APR (Annual Percentage Rate)** is the fuller picture. It includes the interest rate *plus* lender fees, origination charges, mortgage points, and certain other costs rolled into a single annualized figure. Two lenders can quote you the same 7.00% rate. One might have an APR of 7.18%. The other might sit at 7.42%. That gap reflects the fees baked into the loan. Always compare APR, not just the rate, when you're shopping.
 
-The [rate you're quoted](/mortgage-rate-lock-explained/) is also not a universal number. It's personalized. A borrower with a 760 credit score, 20% down, a 30-year fixed loan, and a single-family primary residence will get a different rate than someone with a 680 score, 5% down, a condo, and an investment property intent. Every one of those variables shifts the lender's risk calculation, and that shift shows up in the rate.
+The rate you're quoted is also not a universal number. It's personalized. A borrower with a 760 credit score, 20% down, a 30-year fixed loan, and a single-family primary residence will get a different rate than someone with a 680 score, 5% down, a condo, and an investment property intent. Every one of those variables shifts the lender's risk calculation, and that shift shows up in the rate.
 
 ---
 

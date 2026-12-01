@@ -2,7 +2,7 @@
 title: "Break-Even Point on a Refinance: How to Run the Numbers"
 date: 2026-06-25T17:57:30.219220+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Calculate your home loan refinance break even point instantly. See how long until savings offset closing costs and decide if refinancing makes financial sense."
 image: "/img/heroes/7578909.jpg"
 categories: ["Refinancing"]

@@ -2,7 +2,7 @@
 title: "The $200B Mortgage Bond Plan vs. Rising Rates: What Buyers Should Know"
 date: 2026-07-18T16:39:59.453416+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "The $200B mortgage bond plan aims to stabilize housing costs amid rising interest rates. Learn how this initiative impacts home buyers and mortgage affordabilit"
 image: "/img/heroes/11348120.jpg"
 categories: ["trending"]

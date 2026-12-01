@@ -2,7 +2,7 @@
 title: "HELOC Repayment Explained: What to Expect Month to Month"
 date: 2026-06-13T17:04:28.998762+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how HELOC repayment works, including draw and repayment periods, monthly payment calculations, and tips to manage your home equity line of credit effectiv"
 image: "/img/heroes/4792483.jpg"
 categories: ["Home Equity"]

@@ -25,7 +25,7 @@ author_title: "Refinancing"
 author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You're sitting at the [closing](/mortgage-closing-costs-explained/) table, flipping through a stack of documents, and you spot a line item you don't recognize: "PMI premium, $187/month." Nobody mentioned this during your pre-approval call. Your loan officer brushes past it like it's nothing. But over the next seven years? That's more than $15,000 leaving your pocket for a product that protects the lender, not you. That's the reality of private mortgage insurance, and it catches buyers off guard every single day.
+You're sitting at the closing table, flipping through a stack of documents, and you spot a line item you don't recognize: "PMI premium, $187/month." Nobody mentioned this during your pre-approval call. Your loan officer brushes past it like it's nothing. But over the next seven years? That's more than $15,000 leaving your pocket for a product that protects the lender, not you. That's the reality of private mortgage insurance, and it catches buyers off guard every single day.
 
 ## What PMI Actually Is (and Who It Really Protects)
 
@@ -35,7 +35,7 @@ If you default on your loan, the PMI provider reimburses the lender for a portio
 
 So why does PMI exist at all? Lenders see loans with less than 20% down as higher risk. The data backs this up: borrowers with less equity in the game default at higher rates, especially when markets turn and equity evaporates overnight. PMI lets lenders transfer that risk to an insurance company instead of absorbing it themselves. And they pass the cost directly to you.
 
-PMI typically applies to conventional loans. FHA loans have their own version called [mortgage insurance premium (MIP)](/mortgage-insurance-vs-life-insurance/). VA and USDA loans use different fee structures entirely. If you're taking out a conventional loan and putting down less than 20%, you're almost certainly going to carry PMI.
+PMI typically applies to conventional loans. FHA loans have their own version called mortgage insurance premium (MIP). VA and USDA loans use different fee structures entirely. If you're taking out a conventional loan and putting down less than 20%, you're almost certainly going to carry PMI.
 
 ## How Much PMI Costs and What Drives the Price
 

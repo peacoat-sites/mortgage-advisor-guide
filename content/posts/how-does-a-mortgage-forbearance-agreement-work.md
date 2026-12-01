@@ -26,7 +26,7 @@ faqs:
     a: "Possibly, yes. Many lenders require a waiting period after forbearance, often 3 to 12 months of on-time payments after the forbearance exits, before they'll approve a refinance. Some loan programs have stricter requirements. Ask a lender about their specific seasoning requirements before applying."
 ---
 
-Most articles about [mortgage forbearance](/mortgage-forbearance-impact-on-credit/) make it sound like a polite vacation from your loan. You pause, you breathe, you resume. What they skip is the part where you come back from that "vacation" and someone hands you a bill for six months of missed payments all at once.
+Most articles about mortgage forbearance make it sound like a polite vacation from your loan. You pause, you breathe, you resume. What they skip is the part where you come back from that "vacation" and someone hands you a bill for six months of missed payments all at once.
 
 This is what trips up borrowers more than almost anything else. They'd get forbearance approved, feel enormous relief, and then be completely blindsided by the repayment terms on the other side. The process isn't complicated, but the details matter a lot more than most coverage admits.
 

@@ -69,7 +69,7 @@ When you waive the mortgage contingency, you are essentially telling the seller:
 
 Some buyers do this after getting pre-underwritten (which is more thorough than a standard pre-approval), and that's a somewhat more defensible position. A pre-underwriting review means a lender has already verified your income, assets, and credit, and issued a conditional approval before you go under contract. The main risks that remain are property-specific: appraisal issues, title problems, and anything that comes out of inspection.
 
-That said, even a fully pre-underwritten buyer faces risk if the [appraisal comes in low](/low-appraisal-mortgage-options/) and the seller won't renegotiate. The property itself has to support the loan. No amount of personal creditworthiness fixes a property problem.
+That said, even a fully pre-underwritten buyer faces risk if the appraisal comes in low and the seller won't renegotiate. The property itself has to support the loan. No amount of personal creditworthiness fixes a property problem.
 
 For example, a buyer in a Phoenix suburb in early 2025 might waive her mortgage contingency after receiving a thorough pre-underwriting letter from her lender. Her offer is accepted. The appraisal comes in $22,000 below the purchase price. The seller refuses to reduce the price. She had two options: bring an extra $22,000 in cash to closing (which she had saved) or walk and lose her $8,000 earnest deposit. She closed. But that outcome required a significant cash reserve she'd planned as a buffer. Not everyone has that cushion.
 

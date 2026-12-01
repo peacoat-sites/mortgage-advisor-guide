@@ -26,7 +26,7 @@ faqs:
     a: "This is the scenario lenders worry about, which is why builder vetting is strict. Your loan agreement will specify what happens; typically you'd need to find a replacement builder approved by the lender and negotiate how remaining draws are handled. It's messy. Vet your builder thoroughly before you close. Check their license status, get references from recent clients (not the references they hand you, actual recent buyers you find independently), and verify they have adequate general liability and workers' comp coverage."
 ---
 
-Only about 22% of new-home builders are aware that a one-time close [construction loan](/construction-loan-explained/) even exists as an option. That number comes from a National Association of Home Builders survey, and every time I see it, I think about all the people who went the harder, more expensive route simply because nobody told them there was a better one.
+Only about 22% of new-home builders are aware that a one-time close construction loan even exists as an option. That number comes from a National Association of Home Builders survey, and every time I see it, I think about all the people who went the harder, more expensive route simply because nobody told them there was a better one.
 
 If you're reading this, you're probably somewhere between "we want to build instead of buy" and "okay but how does any of this actually work." Maybe you've done some searching and hit walls of jargon. Maybe someone at a bank mentioned a construction loan and then your eyes glazed over. That's fine. That's exactly where most people start.
 

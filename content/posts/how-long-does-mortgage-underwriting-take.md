@@ -84,7 +84,7 @@ Result: Marcus takes 9 days to gather documents. Underwriter reviews, then reque
 
 **Scenario 3:** VA purchase loan, first-time buyer, Certificate of Eligibility (COE) hadn't been pulled before submission. Appraiser flags a peeling paint issue on the exterior (VA requires this be remediated before closing).
 Action: Seller agrees to repair. Appraiser has to re-inspect. VA appraisals have their own scheduling queue.
-Result: 18 business days in underwriting, and the closing date had to be pushed back 12 days. The buyer almost lost the [rate lock](/mortgage-rate-lock-explained/) and had to pay to extend it.
+Result: 18 business days in underwriting, and the closing date had to be pushed back 12 days. The buyer almost lost the rate lock and had to pay to extend it.
 
 ## What you can actually do to speed this up
 

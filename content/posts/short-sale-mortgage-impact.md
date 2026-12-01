@@ -2,7 +2,7 @@
 title: "Short Sale Mortgage Impact: Credit, Waiting Periods and Recovery"
 date: 2026-06-13T17:06:31.967227+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how a short sale affects your mortgage, credit score, and future home buying ability, plus tips to recover and qualify for a new loan sooner."
 image: "/img/heroes/7578894.jpg"
 categories: ["Hardship Options"]

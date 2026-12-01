@@ -25,7 +25,7 @@ author_title: "Credit and Qualifying"
 author_bio: "Susan Taylor is the byline used at Mortgage Advisor Guide for articles on credit scores and mortgage qualification. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Many people believe their [credit score](/credit-score-for-mortgage-approval/) is the primary factor lenders consider. In reality, lenders focus heavily on debt-to-income ratio after a quick review of the credit score. Borrowers with excellent credit can be rejected while those with mediocre scores get approved, depending on DTI. Running the numbers on your DTI before applying for a mortgage is essential.
+Many people believe their credit score is the primary factor lenders consider. In reality, lenders focus heavily on debt-to-income ratio after a quick review of the credit score. Borrowers with excellent credit can be rejected while those with mediocre scores get approved, depending on DTI. Running the numbers on your DTI before applying for a mortgage is essential.
 
 ## What Debt-to-Income Ratio Actually Means (And How Lenders Calculate It)
 

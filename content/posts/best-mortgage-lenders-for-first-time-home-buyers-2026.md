@@ -109,7 +109,7 @@ Not every lender with a polished website and good Trustpilot reviews is the righ
 
 **Downplaying the total cost of PMI.** If you're putting less than 20% down on a conventional loan, you'll pay PMI. That cost should be clearly shown in your Loan Estimate. If a lender is marketing a low rate without prominently disclosing PMI, ask them to add it to your monthly payment breakdown.
 
-**Unfamiliarity with local assistance programs.** If you ask a lender about [down payment assistance](/down-payment-assistance-programs/) in your area and they have no idea what programs exist, that's a signal they may not specialize in first-time buyer transactions. You can lose thousands of dollars in grant money simply by working with the wrong lender.
+**Unfamiliarity with local assistance programs.** If you ask a lender about down payment assistance in your area and they have no idea what programs exist, that's a signal they may not specialize in first-time buyer transactions. You can lose thousands of dollars in grant money simply by working with the wrong lender.
 
 ---
 

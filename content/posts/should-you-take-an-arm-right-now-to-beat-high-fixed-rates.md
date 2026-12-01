@@ -2,7 +2,7 @@
 title: "Should You Take an ARM Right Now to Beat High Fixed Rates?"
 date: 2026-06-15T19:35:24.815141+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Explore whether an adjustable-rate mortgage could save you money today versus locking in a high fixed rate. Learn the risks, benefits, and when an ARM makes sen"
 image: "/img/heroes/7821470.jpg"
 categories: ["trending"]

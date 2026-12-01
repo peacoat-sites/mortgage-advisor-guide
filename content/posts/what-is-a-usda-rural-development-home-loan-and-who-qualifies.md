@@ -58,7 +58,7 @@ This is the part most explainers write badly. Income limits for the Guaranteed p
 
 Important nuance: USDA counts all household income, not just the borrowers on the loan. If your adult child lives with you and earns income, that counts. This often catches borrowers off guard, so be sure to account for all household income when applying.
 
-Credit requirements are more flexible than [conventional loans](/conventional-loan-requirements/). Most lenders want a 640+ credit score for streamlined processing through USDA's automated system. Below that, your file goes to manual underwriting, which adds time and scrutiny but doesn't automatically mean denial. Debt-to-income ratios can stretch to 41% on the back end, sometimes higher with compensating factors.
+Credit requirements are more flexible than conventional loans. Most lenders want a 640+ credit score for streamlined processing through USDA's automated system. Below that, your file goes to manual underwriting, which adds time and scrutiny but doesn't automatically mean denial. Debt-to-income ratios can stretch to 41% on the back end, sometimes higher with compensating factors.
 
 You must also be a U.S. citizen, a qualified noncitizen, or a U.S. national. And the home has to be your primary residence. No investment properties, no second homes.
 

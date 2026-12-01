@@ -26,7 +26,7 @@ A rate buydown is when someone pays money upfront to reduce the interest rate on
 
 The two most common versions are a permanent buydown, where the rate is reduced for the entire loan term, and a temporary buydown, usually structured as a "2-1 buydown." With a 2-1 buydown, your rate starts 2 percentage points below the note rate in year one, drops 1 point below in year two, and then settles at the full note rate from year three onward. If the note rate on a builder's preferred lender loan is 7.28%, you'd pay 5.28% in year one and 6.28% in year two before hitting 7.28% in year three.
 
-Here's why builders prefer this over a price cut: it makes the monthly payment look smaller in year one, which helps buyers qualify and feel comfortable. The builder books the home sale at a higher price. That matters for their comparables and for their lender relationships. A price cut directly reduces what shows up on the settlement statement. A rate buydown is a [closing cost](/mortgage-closing-costs-explained/), not a price reduction. Both cost the builder money, but they're treated very differently on paper.
+Here's why builders prefer this over a price cut: it makes the monthly payment look smaller in year one, which helps buyers qualify and feel comfortable. The builder books the home sale at a higher price. That matters for their comparables and for their lender relationships. A price cut directly reduces what shows up on the settlement statement. A rate buydown is a closing cost, not a price reduction. Both cost the builder money, but they're treated very differently on paper.
 
 ## Running the Real Numbers
 
@@ -45,9 +45,9 @@ The first year looks great on the new home. By year three, you're paying $170 mo
 
 ## The Strings Attached to Builder Incentives
 
-Builders almost always tie their rate buydowns to using their own preferred lender, usually a captive mortgage company they own or have a marketing agreement with. That's not automatically bad, but it limits your ability to shop. The rate they advertise through their preferred lender may carry [origination fees](/mortgage-origination-fee/), higher closing costs, or less favorable terms than you'd get from an independent lender, even after accounting for the buydown.
+Builders almost always tie their rate buydowns to using their own preferred lender, usually a captive mortgage company they own or have a marketing agreement with. That's not automatically bad, but it limits your ability to shop. The rate they advertise through their preferred lender may carry origination fees, higher closing costs, or less favorable terms than you'd get from an independent lender, even after accounting for the buydown.
 
-Get a competing [Loan Estimate](/loan-estimate-mortgage-guide/) from at least one outside lender before signing anything. Under RESPA, builders can require you to get a quote from their preferred lender as a condition of the incentive, but they can't legally force you to use them exclusively. The incentive often disappears the moment you bring in an outside lender, which is a real tradeoff you need to price out explicitly.
+Get a competing Loan Estimate from at least one outside lender before signing anything. Under RESPA, builders can require you to get a quote from their preferred lender as a condition of the incentive, but they can't legally force you to use them exclusively. The incentive often disappears the moment you bring in an outside lender, which is a real tradeoff you need to price out explicitly.
 
 Also read the purchase contract carefully on inspection contingencies and earnest money. Builder contracts lean heavily in the builder's favor. Some include arbitration clauses that limit your ability to sue if something goes wrong. A real estate attorney reviewing the contract before you sign is money well spent.
 

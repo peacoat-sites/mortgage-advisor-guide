@@ -3,7 +3,7 @@ title: "Paying Extra on Your Mortgage: Benefits and How It Works"
 date: 2026-08-12T16:40:33.753866+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn how paying extra on your mortgage reduces interest, builds equity faster, and shortens your loan term. Explore the real financial benefits."
 image: "/img/heroes/7731330.jpg"
 categories: ["Payments"]

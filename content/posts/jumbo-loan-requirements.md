@@ -2,7 +2,7 @@
 title: "What Lenders Really Look For in Jumbo Loan Applications"
 date: 2026-05-29T08:16:52.541877+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Jumbo loan requirements vary by lender but typically include strong credit scores, significant down payments, and detailed financial documentation for approval."
 image: "/img/heroes/7876001.jpg"
 categories: ["Loan Types"]

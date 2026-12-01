@@ -2,7 +2,7 @@
 title: "Fannie Mae Ends Limited Review: What Condo Buyers Must Know Now"
 date: 2026-08-16T16:01:00.547647+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Fannie Mae ends limited review for condos. Learn what this means for condo buyers, financing options, and the impact on your home purchase today."
 image: "/img/heroes/8292895.jpg"
 categories: ["trending"]

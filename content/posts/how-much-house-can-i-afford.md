@@ -2,7 +2,7 @@
 title: "How Much House Can I Afford on My Income"
 date: 2026-05-28T11:32:14.298334+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Find out how much house you can afford based on your income, debt, and down payment. Use our tips and tools to set a realistic homebuying budget today."
 image: "/img/heroes/15409440.jpg"
 categories: ["Getting Started"]

@@ -2,7 +2,7 @@
 title: "Partial Claim Mortgages: How They Work"
 date: 2026-07-05T16:50:06.105440+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "A partial claim mortgage lets homeowners defer missed payments to avoid foreclosure. Learn how it works, who qualifies, and how to apply today."
 image: "/img/heroes/8293742.jpg"
 categories: ["Hardship Options"]

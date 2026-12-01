@@ -2,7 +2,7 @@
 title: "Falling Prices, Rising Offers: The Functioning Market Borrowers Have Been Waiting For"
 date: 2026-07-03T17:07:55.646955+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how falling prices and rising offers are creating the ideal market conditions borrowers need. Learn what this means for your home buying power today."
 image: "/img/heroes/8293753.jpg"
 categories: ["trending"]

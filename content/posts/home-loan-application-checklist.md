@@ -130,11 +130,11 @@ The base checklist applies to almost every loan, but certain loan types add thei
 
 **FHA loans** are popular with first-time buyers, but they have specific requirements around minimum credit scores, down payment amounts, and the condition of the property. You can review the full picture at our guide on [FHA loan requirements and benefits](/fha-loan-requirements-and-benefits/).
 
-**Conventional loans** follow Fannie Mae and Freddie Mac guidelines. For a full breakdown of what those standards look like, our [conventional loan requirements](/conventional-loan-requirements/) guide walks through credit thresholds, debt-to-income limits, and reserve requirements.
+**Conventional loans** follow Fannie Mae and Freddie Mac guidelines. For a full breakdown of what those standards look like, our conventional loan requirements guide walks through credit thresholds, debt-to-income limits, and reserve requirements.
 
 **VA loans** require a Certificate of Eligibility, which you can obtain through the VA or often through your lender directly. You'll also need your discharge paperwork (DD-214).
 
-**Jumbo loans**, which exceed the conforming loan limits set annually by the FHFA, come with more stringent income, asset, and reserve requirements. If you're borrowing above those thresholds, check out our deep dive into [jumbo loan requirements](/jumbo-loan-requirements/).
+**Jumbo loans**, which exceed the conforming loan limits set annually by the FHFA, come with more stringent income, asset, and reserve requirements.
 
 No matter which loan type you're applying for, your debt-to-income ratio is one of the most critical qualifying factors. Understanding how lenders calculate it before you apply will help you avoid surprises. Our article on [debt to income ratio for mortgage](/what-debt-to-income-ratio-do-you-need-for-a-home-loan/) explains exactly how that number works.
 

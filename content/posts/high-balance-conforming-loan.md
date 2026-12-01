@@ -60,7 +60,7 @@ On a $950,000 loan, a 0.25% rate bump costs you roughly $140 to $165 more per mo
 
 Here's where it gets confusing, and loan officers don't always clear it up.
 
-A [jumbo loan](/jumbo-loan-requirements/) exceeds the conforming limit for your county. In a standard market that's anything over $832,750. In a high-cost area it's anything over the local high-cost limit. Jumbo loans don't get sold to Fannie or Freddie. They stay on the lender's books or go to private investors. That means:
+A jumbo loan exceeds the conforming limit for your county. In a standard market that's anything over $832,750. In a high-cost area it's anything over the local high-cost limit. Jumbo loans don't get sold to Fannie or Freddie. They stay on the lender's books or go to private investors. That means:
 
 - Underwriting is stricter (higher reserve requirements, more income paperwork)
 - Rates can be higher than high-balance conforming, or sometimes lower when jumbo investors are hungry

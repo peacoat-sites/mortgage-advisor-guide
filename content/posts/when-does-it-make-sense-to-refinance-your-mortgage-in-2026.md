@@ -2,7 +2,7 @@
 title: "When Does It Make Sense To Refinance Your Mortgage"
 date: 2026-06-04T12:23:15.161987+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Thinking about refinancing in 2026? Learn when it makes financial sense, how to calculate your break-even point, and whether lower rates could save you money."
 image: "/img/heroes/6120207.jpg"
 categories: ["Refinancing"]

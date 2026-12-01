@@ -90,7 +90,7 @@ You've got more options than you might think, though each one has tradeoffs.
 
 **Conventional Loans**
 
-These are the most common and typically offer the best rates for borrowers with strong credit and documented income. [Conventional loan requirements](/conventional-loan-requirements/) generally include a minimum credit score around 620, though you'll get meaningfully better rates at 740 and above. Fannie Mae and Freddie Mac both have guidelines specifically addressing self-employment income calculation. The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) oversees both entities and publishes updated guidelines that lenders follow when underwriting these loans.
+These are the most common and typically offer the best rates for borrowers with strong credit and documented income. Conventional loan requirements generally include a minimum credit score around 620, though you'll get meaningfully better rates at 740 and above. Fannie Mae and Freddie Mac both have guidelines specifically addressing self-employment income calculation. The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) oversees both entities and publishes updated guidelines that lenders follow when underwriting these loans.
 
 **FHA Loans**
 
@@ -102,7 +102,7 @@ These are non-QM (non-qualified mortgage) products offered by specialty lenders.
 
 **Jumbo Loans**
 
-If you're borrowing above the conforming loan limit (which the FHFA adjusts annually), you're in jumbo territory. [Jumbo loan requirements](/jumbo-loan-requirements/) tend to be stricter: higher credit scores, more cash reserves, and often a full 20% down payment. Self-employed jumbo borrowers frequently need 12 to 24 months of reserves on top of their down payment and closing costs.
+If you're borrowing above the conforming loan limit (which the FHFA adjusts annually), you're in jumbo territory. Jumbo loan requirements tend to be stricter: higher credit scores, more cash reserves, and often a full 20% down payment. Self-employed jumbo borrowers frequently need 12 to 24 months of reserves on top of their down payment and closing costs.
 
 ## A Practical Step-by-Step Approach for Self-Employed Borrowers
 
@@ -114,7 +114,7 @@ Add back depreciation and any obvious non-cash deductions to your net income on 
 
 **Step 2: Check your credit.**
 
-Self-employed borrowers often have more complex credit profiles. A score below 700 will limit your options. [Understanding what credit score you need for mortgage approval](/credit-score-for-mortgage-approval/) is foundational.
+Self-employed borrowers often have more complex credit profiles. A score below 700 will limit your options. Understanding what credit score you need for mortgage approval is foundational.
 
 **Step 3: Talk to a CPA before your next tax filing.**
 

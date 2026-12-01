@@ -2,7 +2,7 @@
 title: "Can't Pay Your Mortgage This Month: What to Do First"
 date: 2026-06-08T18:15:54.897566+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Struggling to pay your mortgage this month? Discover urgent steps to take, from contacting your lender to exploring forbearance options and avoiding foreclosure"
 image: "/img/heroes/34975557.jpg"
 categories: ["Hardship Options"]

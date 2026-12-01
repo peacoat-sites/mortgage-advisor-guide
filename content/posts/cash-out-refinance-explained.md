@@ -2,7 +2,7 @@
 title: "How To Tap Your Home Equity With A Cash-Out Refinance"
 date: 2026-05-20T18:29:08.049940+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how cash-out refinancing works, when it makes sense, and its pros and cons. Refinance your mortgage to access home equity and get cash today."
 image: "/img/heroes/7680324.jpg"
 categories: ["Refinancing"]

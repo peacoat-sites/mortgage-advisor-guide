@@ -2,7 +2,7 @@
 title: "First-Time Buyer's Complete Mortgage Approval Guide"
 date: 2026-05-28T19:56:07.176395+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to get a mortgage as a first time buyer. Discover deposit requirements, eligibility tips, and step-by-step guidance to help you secure your first home"
 image: "/img/heroes/8301235.jpg"
 categories: ["Getting Started"]

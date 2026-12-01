@@ -69,7 +69,7 @@ The timeline varies by state, market, and property complexity, but here's how it
 
 5. **Defects are cleared.** If issues are found, the title company works with the seller, their attorney, or any lienholders to resolve them. This might mean paying off a lien, obtaining a lien release, filing a corrective deed, or in complex cases, going through a quiet title lawsuit.
 
-6. **Title insurance is issued.** Once the title is clear, the title company issues a [title insurance](/title-insurance-explained/) policy at closing.
+6. **Title insurance is issued.** Once the title is clear, the title company issues a title insurance policy at closing.
 
 The whole process typically takes one to three weeks for a straightforward property. A complicated history, a rural parcel with older records, or an estate sale can push that timeline out significantly.
 

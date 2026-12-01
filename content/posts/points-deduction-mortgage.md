@@ -28,7 +28,7 @@ faqs:
 
 Most homeowners who paid points on their mortgage have no idea they left money on the table at tax time.
 
-I'm not talking about a rounding error. The IRS allows you to deduct [mortgage points](/mortgage-points-explained/) as prepaid interest, and depending on how many points you paid and your loan size, that deduction can be worth hundreds or even thousands of dollars in actual tax savings. Yet the Consumer Financial Protection Bureau's homebuying research consistently finds that buyers focus almost entirely on their interest rate and monthly payment, often glossing over the closing cost breakdown where points are buried, usually under a label like "loan origination fee" or "discount points." By the time tax season rolls around, they've forgotten they paid them at all.
+I'm not talking about a rounding error. The IRS allows you to deduct mortgage points as prepaid interest, and depending on how many points you paid and your loan size, that deduction can be worth hundreds or even thousands of dollars in actual tax savings. Yet the Consumer Financial Protection Bureau's homebuying research consistently finds that buyers focus almost entirely on their interest rate and monthly payment, often glossing over the closing cost breakdown where points are buried, usually under a label like "loan origination fee" or "discount points." By the time tax season rolls around, they've forgotten they paid them at all.
 
 Borrowers commonly hand over anywhere from $2,000 to $8,000 at closing to buy down their rate. That's real money. It should work for you twice: once by lowering your monthly payment, and again as a tax deduction. This article is about making sure that happens.
 
@@ -38,7 +38,7 @@ Borrowers commonly hand over anywhere from $2,000 to $8,000 at closing to buy do
 
 One mortgage point costs 1% of your loan amount and, in most cases, lowers your interest rate by somewhere around 0.25%, though that's not a fixed rule and lenders vary. So on a $350,000 loan, one point costs $3,500 and might drop your rate from 6.75% to 6.50%. Two points costs $7,000 and might get you to 6.25%.
 
-Points go by a few names: discount points, loan [origination fees](/how-much-are-mortgage-origination-fees-on-a-300k-loan/), loan discount fees. The IRS is specific about this: to be deductible, the fee has to be for the use of money (that's what makes it interest), not for a service like underwriting or document preparation. That distinction matters because lenders don't always label things clearly. Lenders don't always label things clearly on closing disclosures, sometimes bundling "origination charges" in ways that make it difficult to tell what is actually a point and what is a junk fee.
+Points go by a few names: discount points, loan origination fees, loan discount fees. The IRS is specific about this: to be deductible, the fee has to be for the use of money (that's what makes it interest), not for a service like underwriting or document preparation. That distinction matters because lenders don't always label things clearly. Lenders don't always label things clearly on closing disclosures, sometimes bundling "origination charges" in ways that make it difficult to tell what is actually a point and what is a junk fee.
 
 Your Loan Estimate and [Closing Disclosure](/how-to-read-a-closing-disclosure-before-signing/) are the documents to check. Look at Section A on the Closing Disclosure: "Origination Charges." If it says "1% of loan amount" with a dollar figure next to it, that's a point.
 

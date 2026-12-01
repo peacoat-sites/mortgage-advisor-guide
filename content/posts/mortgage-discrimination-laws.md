@@ -2,7 +2,7 @@
 title: "Mortgage Discrimination Laws: Your Legal Protections"
 date: 2026-08-09T16:15:15.382343+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn which federal laws protect borrowers from mortgage discrimination, what constitutes illegal lending practices, and how to file a complaint."
 image: "/img/heroes/8068759.jpg"
 categories: ["Getting Started"]

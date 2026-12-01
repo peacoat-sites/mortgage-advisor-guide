@@ -2,7 +2,7 @@
 title: "Cash-Out Refinance vs Home Equity Loan Compared"
 date: 2026-06-10T18:22:40.282373+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Compare cash out refinance vs home equity loan to find the best way to tap your home equity. Discover rates, costs, pros and cons to make the right choice."
 image: "/img/heroes/7578864.jpg"
 categories: ["Refinancing"]

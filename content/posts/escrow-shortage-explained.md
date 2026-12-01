@@ -47,7 +47,7 @@ Your servicer is required to send you an annual escrow account statement. The do
 
 The "shortage" line tells you how much the account went negative. The "projected escrow payment" section tells you what they estimate you'll need going forward. These are two separate things. You might have a $400 shortage from last year AND a higher monthly payment going forward because next year's taxes and insurance are also projected to be higher.
 
-Don't skip the projected section. Some people [pay off](/how-to-set-up-biweekly-mortgage-payments-to-pay-off-faster/) the shortage and think they're done, then get surprised by a higher monthly payment starting next month.
+Don't skip the projected section. Some people pay off the shortage and think they're done, then get surprised by a higher monthly payment starting next month.
 
 ## Your Two Real Options
 

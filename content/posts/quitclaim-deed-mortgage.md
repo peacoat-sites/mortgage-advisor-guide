@@ -90,7 +90,7 @@ If you've concluded that a quitclaim deed is the right tool and there's a mortga
 
 5. **Record the deed at the county recorder's office.** Each county has its own process, filing fees, and requirements. Many have online portals now. Check your county's official website.
 
-6. **Notify your [title insurance](/title-insurance-explained/) company** if you have an owner's policy. Some policies have clauses about transfers.
+6. **Notify your title insurance company** if you have an owner's policy. Some policies have clauses about transfers.
 
 What can go wrong at step 2: the lender's customer service rep tells you verbally it's fine. That verbal okay means nothing. Push for written confirmation.
 

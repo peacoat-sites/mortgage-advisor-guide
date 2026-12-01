@@ -2,7 +2,7 @@
 title: "Should You Buy Mortgage Points? A Breakdown"
 date: 2026-05-26T07:25:53.768236+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Lower your interest rate by paying mortgage points upfront. Learn how points work, calculate savings, and decide if they're right for your home loan."
 image: "/img/heroes/6963924.jpg"
 categories: ["Cost Factors"]

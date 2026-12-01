@@ -2,7 +2,7 @@
 title: "What Lenders Really Need: Your Complete Income Documentation Guide"
 date: 2026-05-29T12:59:38.032108+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn what mortgage income documentation lenders require, including pay stubs, tax returns, and bank statements, to get approved for a home loan."
 image: "/img/heroes/6928878.jpg"
 categories: ["Qualification"]

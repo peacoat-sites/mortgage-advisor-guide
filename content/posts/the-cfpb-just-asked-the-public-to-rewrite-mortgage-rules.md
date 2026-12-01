@@ -2,7 +2,7 @@
 title: "The CFPB Just Asked the Public to Rewrite Mortgage Rules"
 date: 2026-07-24T17:14:51.499711+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "The CFPB is seeking public input to reshape mortgage regulations. Learn what changes are being proposed and how they could affect borrowers and lenders."
 image: "/img/heroes/34135038.jpg"
 categories: ["trending"]

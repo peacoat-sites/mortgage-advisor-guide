@@ -51,7 +51,7 @@ The 24-month option almost always produces a better number if your income has be
 
 ## The Real Costs
 
-Bank statement loans cost more. That's the honest version of this conversation. You're getting flexibility in exchange for a higher rate and usually a higher [down payment](/gift-funds-for-down-payment-rules/) requirement. Here's a rough comparison so you can see what you're weighing:
+Bank statement loans cost more. That's the honest version of this conversation. You're getting flexibility in exchange for a higher rate and usually a higher down payment requirement. Here's a rough comparison so you can see what you're weighing:
 
 | Feature | Conventional Loan | Bank Statement Loan |
 |---|---|---|

@@ -2,7 +2,7 @@
 title: "How Hard Money Loans Work for Real Estate"
 date: 2026-06-28T16:53:25.040814+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how hard money loans work, who they are for, and when to use one. Discover rates, terms, and key benefits for real estate investors."
 image: "/img/heroes/8470844.jpg"
 categories: ["Loan Types"]

@@ -64,7 +64,7 @@ FHA loans work differently. The mortgage insurance premium (MIP) on FHA loans st
 
 ## Down Payment Assistance Programs: The Money Sitting on the Table
 
-This is the category most borrowers don't know exists. [Down payment assistance (DPA) programs](/down-payment-assistance-programs/) run through federal, state, county, and municipal levels, and many go underused every year simply because borrowers don't ask.
+This is the category most borrowers don't know exists. Down payment assistance (DPA) programs run through federal, state, county, and municipal levels, and many go underused every year simply because borrowers don't ask.
 
 These programs typically take one of three forms:
 

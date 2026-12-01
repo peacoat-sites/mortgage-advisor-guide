@@ -2,7 +2,7 @@
 title: "How Long Does Mortgage Approval Really Take?"
 date: 2026-05-22T14:22:28.257810+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Get approved for your mortgage faster. Learn the typical timeline from application to closing, key milestones, and how to speed up the process."
 image: "/img/heroes/8962683.jpg"
 categories: ["Getting Started"]

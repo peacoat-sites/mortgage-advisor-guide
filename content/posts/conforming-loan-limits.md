@@ -26,7 +26,7 @@ faqs:
     a: "No. Most counties use the baseline ($855,400 for one unit in 2027), but 127 counties and county-equivalents have higher 2027 limits because local home values are high. The highest one-unit limit in the contiguous U.S. is $1,283,100."
 ---
 
-The 2027 conforming loan limit for a one-unit home is **$855,400** in most of the United States, up $22,650 from 2026. In high-cost counties it goes as high as **$1,283,100**. The Federal Housing Finance Agency (FHFA) announced the figures on November 24, 2026, and they apply to loans Fannie Mae and Freddie Mac acquire during 2027. Anything above your county's limit is a [jumbo loan](/jumbo-loan-requirements/).
+The 2027 conforming loan limit for a one-unit home is **$855,400** in most of the United States, up $22,650 from 2026. In high-cost counties it goes as high as **$1,283,100**. The Federal Housing Finance Agency (FHFA) announced the figures on November 24, 2026, and they apply to loans Fannie Mae and Freddie Mac acquire during 2027. Anything above your county's limit is a jumbo loan.
 
 The 2026 limits ($832,750 baseline, $1,249,125 ceiling) still apply to loans the two companies acquire in 2026. If you're closing in December, ask your lender which year's limit your loan will fall under.
 
@@ -81,7 +81,7 @@ Your loan falls into one of three buckets, depending on its size and your county
 
 1. **Standard conforming:** the loan is at or below the baseline ($855,400 for one unit in 2027). This applies everywhere.
 2. **High-balance conforming:** the loan is above the baseline but at or below your county's higher limit. This only exists in high-cost counties. Fannie Mae and Freddie Mac still buy these loans, though pricing can differ from a standard conforming loan. See our guide to [high-balance conforming loans](/high-balance-conforming-loan/).
-3. **Jumbo:** the loan is above your county's limit. Lenders keep these loans or sell them to private investors, so each lender sets its own credit, reserve and down payment rules. See [jumbo loan requirements](/jumbo-loan-requirements/).
+3. **Jumbo:** the loan is above your county's limit. Lenders keep these loans or sell them to private investors, so each lender sets its own credit, reserve and down payment rules.
 
 ## The limit applies to the loan, not the price
 
@@ -95,7 +95,7 @@ What matters is the amount you borrow. Here's how the same $900,000 house lands 
 
 The smallest down payment that keeps you conforming is simply the price minus the limit. On a $900,000 home in a baseline county, that's $67,250 under the 2026 limit and $44,600 under the 2027 limit. The same $873,000 loan would be high-balance conforming in Monterey County, California, where the 2027 limit is $1,006,250.
 
-Conventional loans with less than 20% down usually require private mortgage insurance, so run the full payment before choosing a down payment. Our [mortgage payment calculator](/mortgage-payment-calculator/) and the [conventional loan requirements](/conventional-loan-requirements/) guide cover the rest of the qualification picture.
+Conventional loans with less than 20% down usually require private mortgage insurance, so run the full payment before choosing a down payment. Our [mortgage payment calculator](/mortgage-payment-calculator/) and the conventional loan requirements guide cover the rest of the qualification picture.
 
 ## How conforming limits relate to FHA limits
 

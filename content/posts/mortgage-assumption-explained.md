@@ -2,7 +2,7 @@
 title: "Take Over a Loan: The Mortgage Assumption Guide"
 date: 2026-06-21T17:12:42.078463+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how mortgage assumption works, who qualifies, and how buyers can take over a sellers existing loan to potentially secure a lower interest rate."
 image: "/img/heroes/17682883.jpg"
 categories: ["Loan Types"]

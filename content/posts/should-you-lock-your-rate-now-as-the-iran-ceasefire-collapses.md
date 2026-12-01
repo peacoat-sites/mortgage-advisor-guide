@@ -2,7 +2,7 @@
 title: "Should You Lock Your Rate Now as the Iran Ceasefire Collapses"
 date: 2026-07-09T17:43:58.510957+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how the Iran ceasefire collapse is impacting mortgage rates and whether locking your rate now could protect you from potential market volatility ahead."
 image: "/img/heroes/7821540.jpg"
 categories: ["trending"]

@@ -2,7 +2,7 @@
 title: "Calculate Your Home Equity In 3 Simple Steps"
 date: 2026-06-09T17:50:41.392830+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to calculate your home equity by subtracting your mortgage balance from your home's current value, and discover ways to build and use it wisely."
 image: "/img/heroes/8293779.jpg"
 categories: ["Home Equity"]

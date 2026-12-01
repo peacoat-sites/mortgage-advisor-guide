@@ -59,7 +59,7 @@ Your first step is obtaining your Certificate of Eligibility (COE), which you ca
 
 No down payment is the headline, and it deserves to be. On a $400,000 home, a conventional borrower putting down 5% is coming to the table with $20,000 in cash. A VA borrower can come with zero. That's not a technicality. That's a life-changing difference for the majority of working veterans who are still building assets in their 30s and 40s.
 
-But here's what often gets glossed over: [no private mortgage insurance](/fha-vs-conventional-loan-which-is-better-for-first-time-buyers/). With a conventional loan, if you put down less than 20%, you're paying PMI. On that same $400,000 loan, PMI might run you somewhere in the range of $100 to $200 a month depending on your credit score and lender. That's money going to an insurance company, not toward your equity. VA loans don't have it. Period.
+But here's what often gets glossed over: no private mortgage insurance. With a conventional loan, if you put down less than 20%, you're paying PMI. On that same $400,000 loan, PMI might run you somewhere in the range of $100 to $200 a month depending on your credit score and lender. That's money going to an insurance company, not toward your equity. VA loans don't have it. Period.
 
 The VA also caps what lenders can charge in closing costs and prohibits certain fees entirely. Lenders can't charge you for attorney fees, settlement costs above a 1% origination fee, and a handful of other line items that routinely inflate closing disclosures on conventional loans. That doesn't mean VA loans are free to close, but the consumer protections on fees are real.
 

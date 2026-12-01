@@ -2,7 +2,7 @@
 title: "Can You Give Gift Money For A Down Payment?"
 date: 2026-06-27T16:49:19.749554+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn gift fund rules for down payments including who can donate, how to document gifts, and lender requirements to close on your home successfully."
 image: "/img/heroes/27641070.jpg"
 categories: ["Getting Started"]

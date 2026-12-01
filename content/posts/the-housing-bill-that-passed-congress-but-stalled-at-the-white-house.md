@@ -2,7 +2,7 @@
 title: "The Housing Bill That Passed Congress but Stalled at the White House"
 date: 2026-06-30T17:34:11.706510+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Here is a meta description within the 140-155 character range:
 
 Learn why a landmark housing bill passed by Congress never became law and what its stalling at t"

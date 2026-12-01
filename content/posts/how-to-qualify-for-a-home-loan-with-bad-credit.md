@@ -76,7 +76,7 @@ The research on which compensating factors matter most is genuinely mixed, and i
 
 Don't just apply and hope. Work the variables first.
 
-**Step 1: Get your actual scores.** All three bureaus. Not the "educational" scores from free apps. Pull your [official FICO scores](/credit-score-for-mortgage-approval/), because that's what mortgage lenders use. AnnualCreditReport.com is the legitimate source for free reports. The scores themselves usually cost a small fee, but they're worth it.
+**Step 1: Get your actual scores.** All three bureaus. Not the "educational" scores from free apps. Pull your official FICO scores, because that's what mortgage lenders use. AnnualCreditReport.com is the legitimate source for free reports. The scores themselves usually cost a small fee, but they're worth it.
 
 **Step 2: Dispute errors.** About 25% of credit reports contain errors significant enough to affect a score, according to Federal Trade Commission research. Medical collections with wrong amounts, accounts that aren't yours, duplicate derogatory items. Dispute them. It's free and documented in the Fair Credit Reporting Act. A single successful dispute can move your score meaningfully.
 

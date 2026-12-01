@@ -2,7 +2,7 @@
 title: "RESPA Rules Every Mortgage Lender Must Know"
 date: 2026-07-04T16:45:02.864221+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how RESPA mortgage rules protect homebuyers by regulating disclosures, settlement costs, and kickbacks to ensure fair and transparent home loans."
 image: "/img/heroes/7821513.jpg"
 categories: ["Getting Started"]

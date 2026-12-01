@@ -2,7 +2,7 @@
 title: "Pay Off Your Mortgage Years Faster With Biweekly Payments"
 date: 2026-06-10T18:20:41.056348+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to set up biweekly mortgage payments, save thousands in interest, and pay off your home years earlier with this simple step-by-step guide."
 image: "/img/heroes/760710.jpg"
 categories: ["Payments"]

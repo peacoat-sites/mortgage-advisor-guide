@@ -36,7 +36,7 @@ Here's how this works, what it actually costs, and where people commonly get it 
 
 ## Why Your Lender Is Requiring This
 
-The Flood Disaster Protection Act of 1973 and the National Flood Insurance Reform Act of 1994. Those two laws are the reason your loan officer is telling you that you can't close without a flood policy. If your property sits in what FEMA calls a Special Flood Hazard Area (SFHA), and your loan is federally backed (that means FHA, VA, USDA, or any [conventional loan](/fha-vs-conventional-loan-which-is-better-for-first-time-buyers/) sold to Fannie Mae or Freddie Mac, which is almost all of them), your lender is legally required to verify you have flood insurance. They don't have a choice. If they close your loan without it, they face significant civil penalties.
+The Flood Disaster Protection Act of 1973 and the National Flood Insurance Reform Act of 1994. Those two laws are the reason your loan officer is telling you that you can't close without a flood policy. If your property sits in what FEMA calls a Special Flood Hazard Area (SFHA), and your loan is federally backed (that means FHA, VA, USDA, or any conventional loan sold to Fannie Mae or Freddie Mac, which is almost all of them), your lender is legally required to verify you have flood insurance. They don't have a choice. If they close your loan without it, they face significant civil penalties.
 
 The SFHA designation covers what FEMA calls the "100-year floodplain." This is any area with a 1% or greater annual flood risk. Flood maps show these zones as "Zone A" (no base flood elevation data) or "Zone AE" (detailed data available), and coastal high-risk areas as "Zone V" or "Zone VE." If you're in one of those zones, the requirement kicks in automatically at closing.
 

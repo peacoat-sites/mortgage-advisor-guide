@@ -2,7 +2,7 @@
 title: "Will Mortgage Forbearance Hurt Your Credit Score?"
 date: 2026-06-22T19:01:14.850428+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how mortgage forbearance affects your credit score, what lenders report to bureaus, and steps to protect your credit during financial hardship."
 image: "/img/heroes/7014464.jpg"
 categories: ["Hardship Options"]

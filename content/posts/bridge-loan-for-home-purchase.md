@@ -86,7 +86,7 @@ What can go wrong at each stage: appraisal comes in low (reducing your available
 
 Before committing to a bridge loan, run the numbers on these:
 
-A **HELOC** on your current home (if opened before listing) typically carries rates much closer to the prime rate and has minimal [origination fees](/how-much-are-mortgage-origination-fees-on-a-300k-loan/). The limitation is timing: you need to plan several months ahead.
+A **HELOC** on your current home (if opened before listing) typically carries rates much closer to the prime rate and has minimal origination fees. The limitation is timing: you need to plan several months ahead.
 
 A **contingency offer** (making your purchase contingent on the sale of your current home) is free. Sellers hate them, especially in competitive markets. But if you're in a slower market or working with a motivated seller, it's worth trying before spending $10,000+ on a bridge loan.
 

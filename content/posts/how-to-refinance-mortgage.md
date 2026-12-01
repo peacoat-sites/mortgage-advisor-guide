@@ -51,7 +51,7 @@ This part surprises many borrowers. Refinancing costs money upfront, typically s
 
 Those costs include lender origination fees, a new appraisal, title search and insurance, recording fees, prepaid interest, and possibly discount points if you're buying down your rate. Some lenders offer "no-closing-cost" refinances, but that's marketing speak. Those costs get rolled into the loan balance or absorbed into a higher interest rate. You're still paying them, just differently.
 
-This is why the [break-even point calculation](/break-even-point-calculator-for-refinancing-a-home-loan/) matters so much. It's how many months it takes for your monthly savings to recoup what you paid at closing.
+This is why the break-even point calculation matters so much. It's how many months it takes for your monthly savings to recoup what you paid at closing.
 
 **Simple break-even formula:**
 

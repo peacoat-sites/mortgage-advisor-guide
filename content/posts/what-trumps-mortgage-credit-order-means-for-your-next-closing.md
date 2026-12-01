@@ -2,7 +2,7 @@
 title: "What Trump's Mortgage Credit Order Means for Your Next Closing"
 date: 2026-06-23T17:32:25.112773+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Trump signed an executive order aimed at lowering mortgage costs. Learn what changes to expect at closing, how it affects rates, and what homebuyers should know"
 image: "/img/heroes/8292849.jpg"
 categories: ["trending"]

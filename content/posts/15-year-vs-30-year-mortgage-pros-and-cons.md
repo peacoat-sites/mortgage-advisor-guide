@@ -2,7 +2,7 @@
 title: "15-Year vs 30-Year Mortgages: Which Fits Your Budget"
 date: 2026-06-08T18:17:54.634398+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Comparing 15 vs 30 year mortgages? Discover the key pros and cons of each loan term to find the right option for your budget and financial goals."
 image: "/img/heroes/8815849.jpg"
 categories: ["Loan Types"]

@@ -25,7 +25,7 @@ faqs:
     a: "The title company sends the recorded deed and mortgage to the appropriate county office. Your lender keeps the original Promissory Note. You should receive copies of everything you signed, either physically or electronically. Keep them permanently. You'll need the Closing Disclosure at tax time, and the deed if you ever sell or dispute ownership."
 ---
 
-Closing day is the finish line, but it rarely feels like one. You'll spend most of it sitting at a table, signing papers you've never seen before, while a stranger tells you to "initial here" every 30 seconds. Knowing what's actually happening in that room changes everything. So here's the short version: a [mortgage closing](/mortgage-closing-costs-explained/) is the meeting where you legally transfer ownership and take on the loan. After that, the house is yours.
+Closing day is the finish line, but it rarely feels like one. You'll spend most of it sitting at a table, signing papers you've never seen before, while a stranger tells you to "initial here" every 30 seconds. Knowing what's actually happening in that room changes everything. So here's the short version: a mortgage closing is the meeting where you legally transfer ownership and take on the loan. After that, the house is yours.
 
 The longer version matters because mistakes made at closing are expensive and hard to undo.
 

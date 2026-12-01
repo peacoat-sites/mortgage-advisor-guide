@@ -2,7 +2,7 @@
 title: "First-Time Buyer's Guide: FHA vs Conventional Loans"
 date: 2026-06-05T12:23:26.717894+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Comparing FHA vs conventional loans for first time buyers? Discover key differences in down payments, credit scores, and costs to find your best mortgage option"
 image: "/img/heroes/210617.jpg"
 categories: ["Loan Types"]
