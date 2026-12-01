@@ -1,98 +1,158 @@
-{{/* PMI Removal Tracker — when can you drop private mortgage insurance? */}}
-<div class="pmi-calc">
-<div class="pmi-head">PMI Removal Tracker</div>
-<div class="pmi-body">
-<div class="pmi-grid">
-  <label>Original loan amount ($)<input id="pm-loan" type="number" value="400000" min="0" step="1000" inputmode="numeric"></label>
-  <label>Original home purchase price ($)<input id="pm-price" type="number" value="500000" min="0" step="1000" inputmode="numeric"></label>
-  <label>Current loan balance ($)<input id="pm-bal" type="number" value="370000" min="0" step="1000" inputmode="numeric"></label>
-  <label>Current home value ($)<input id="pm-val" type="number" value="510000" min="0" step="1000" inputmode="numeric"></label>
-  <label>Interest rate (%)<input id="pm-rate" type="number" value="7.0" min="0" max="20" step="0.01" inputmode="decimal"></label>
-  <label>Extra monthly payment ($)<input id="pm-extra" type="number" value="0" min="0" step="50" inputmode="numeric"></label>
+<div class="calc-wrap" id="rvb-calc">
+  <div class="calc-header">Rent vs. Buy Calculator</div>
+  <div class="calc-body">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px">
+      <div>
+        <div style="font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:10px">Renting</div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <label class="calc-label">Monthly Rent ($)
+            <input class="calc-input" id="rvb-rent" type="number" min="0" placeholder="1800">
+          </label>
+          <label class="calc-label">Annual Rent Increase (%)
+            <input class="calc-input" id="rvb-rent-inc" type="number" min="0" step="0.1" value="3">
+          </label>
+          <label class="calc-label">Renter's Insurance ($/mo)
+            <input class="calc-input" id="rvb-rins" type="number" min="0" value="15">
+          </label>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:10px">Buying</div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <label class="calc-label">Home Price ($)
+            <input class="calc-input" id="rvb-price" type="number" min="0" placeholder="350000">
+          </label>
+          <label class="calc-label">Down Payment ($)
+            <input class="calc-input" id="rvb-down" type="number" min="0" placeholder="70000">
+          </label>
+          <label class="calc-label">Mortgage Rate (%)
+            <input class="calc-input" id="rvb-mrate" type="number" min="0" step="0.01" value="7.0">
+          </label>
+          <label class="calc-label">Loan Term
+            <select class="calc-input" id="rvb-term">
+              <option value="30">30 years</option>
+              <option value="20">20 years</option>
+              <option value="15">15 years</option>
+            </select>
+          </label>
+          <label class="calc-label">Property Tax Rate (%/yr)
+            <input class="calc-input" id="rvb-tax" type="number" min="0" step="0.01" value="1.2">
+          </label>
+          <label class="calc-label">HOA ($/mo)
+            <input class="calc-input" id="rvb-hoa" type="number" min="0" value="0">
+          </label>
+          <label class="calc-label">Maintenance (% of value/yr)
+            <input class="calc-input" id="rvb-maint" type="number" min="0" step="0.1" value="1">
+          </label>
+          <label class="calc-label">Home Appreciation (%/yr)
+            <input class="calc-input" id="rvb-appr" type="number" min="0" step="0.1" value="3.5">
+          </label>
+        </div>
+      </div>
+    </div>
+    <label class="calc-label" style="margin-top:16px;max-width:300px">Comparison Period
+      <select class="calc-input" id="rvb-years">
+        <option value="5">5 years</option>
+        <option value="10" selected>10 years</option>
+        <option value="15">15 years</option>
+        <option value="20">20 years</option>
+      </select>
+    </label>
+    <div id="rvb-results" style="display:none">
+      <div class="results-grid">
+        <div class="calc-card">
+          <span class="card-label">Total Cost of Renting</span>
+          <span class="card-value" id="rvb-rent-total">—</span>
+        </div>
+        <div class="calc-card">
+          <span class="card-label">Net Cost of Buying</span>
+          <span class="card-value" id="rvb-buy-total">—</span>
+        </div>
+        <div class="calc-card">
+          <span class="card-label">Home Value in N Years</span>
+          <span class="card-value" id="rvb-home-val">—</span>
+        </div>
+        <div class="calc-card">
+          <span class="card-label">Equity Built</span>
+          <span class="card-value" id="rvb-equity">—</span>
+        </div>
+      </div>
+      <div class="calc-callout" id="rvb-verdict" style="margin-top:16px"></div>
+      <p class="calc-note">Does not account for investment returns on down payment, tax deductions, or local market variability. This is a planning estimate.</p>
+    </div>
+  </div>
 </div>
-<div class="pmi-results">
-  <div class="pmi-rc"><span class="pmi-rl">Current LTV</span><span id="pm-ltv" class="pmi-rv">—</span><span class="pmi-rs">loan ÷ home value</span></div>
-  <div class="pmi-rc"><span class="pmi-rl">Balance to reach 80%</span><span id="pm-need" class="pmi-rv">—</span><span class="pmi-rs">target balance</span></div>
-  <div class="pmi-rc"><span class="pmi-rl">Monthly PMI est.</span><span id="pm-pmi" class="pmi-rv">—</span><span class="pmi-rs">~0.5%/yr of original loan</span></div>
-</div>
-<div id="pm-dates" class="pmi-dates"></div>
-<div id="pm-save" class="pmi-callout" hidden></div>
-<p class="pmi-note">At 20% equity you can <strong>request</strong> PMI removal. At 22% equity (78% LTV) your lender must cancel it automatically under the Homeowners Protection Act. PMI rates vary 0.2–2% annually — check your loan documents for your exact rate. FHA MIP rules differ from conventional PMI.</p>
-</div>
-</div>
-<style>
-.pmi-calc{margin:30px 0;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
-.pmi-head{padding:15px 20px;background:var(--surface2,#f5f2ec);font-weight:800;font-size:1.1rem}
-.pmi-body{padding:20px}
-.pmi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px}
-.pmi-calc label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted,#6b6860)}
-.pmi-calc input{width:100%;padding:12px 13px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:10px;font-size:16px;color:var(--text,#1a1a18);background:var(--surface,#fff);box-sizing:border-box;font-family:inherit;transition:border-color .15s,box-shadow .15s}
-.pmi-calc input:focus{outline:none;border-color:var(--accent,#c2410c);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent,#c2410c) 20%,transparent)}
-.pmi-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
-.pmi-rc{background:var(--surface2,#f5f2ec);border-radius:12px;padding:14px 16px;text-align:center}
-.pmi-rl{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted,#6b6860)}
-.pmi-rv{display:block;font-size:1.7rem;font-weight:800;color:var(--accent,#c2410c);line-height:1.15;margin:2px 0}
-.pmi-rs{display:block;font-size:11.5px;color:var(--muted,#6b6860)}
-.pmi-dates{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
-.pmi-date-card{background:var(--surface2,#f5f2ec);border-radius:12px;padding:14px 16px}
-.pmi-date-card h4{margin:0 0 6px;font-size:13px;color:var(--muted,#6b6860);text-transform:uppercase;letter-spacing:.04em}
-.pmi-date-card p{margin:0;font-size:1.1rem;font-weight:700;color:var(--text,#1a1a18)}
-.pmi-date-card small{color:var(--muted,#6b6860);font-size:12px}
-.pmi-callout{margin-top:16px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--accent,#c2410c) 10%,#fff);border:1px solid color-mix(in srgb,var(--accent,#c2410c) 35%,transparent);font-size:.95rem;line-height:1.5}
-.pmi-callout b{color:var(--accent,#c2410c)}
-.pmi-note{margin:16px 0 0;font-size:12px;color:var(--stone,#a09c94);line-height:1.5}
-@media(max-width:560px){.pmi-rv{font-size:1.35rem}}
-</style>
+
 <script>
 (function(){
-  var $=function(id){return document.getElementById(id);};
-  var fmt=function(n){return '$'+Math.round(n).toLocaleString();};
-  var fmtPct=function(n){return n.toFixed(1)+'%';};
-  function monthsTo80(bal,rate,extraPay){
-    var r=rate/100/12,mo=0;
-    if(r<=0)return Infinity;
-    var pmt=bal*r/(1-Math.pow(1+r,-360));
-    var target=$('pm-val')?parseFloat($('pm-val').value)*0.80:0;
-    var b=bal,pay=pmt+(extraPay||0),maxIter=600;
-    while(b>target&&mo<maxIter){var i=b*r;var pr=pay-i;if(pr<=0)return Infinity;if(pr>b)pr=b;b-=pr;mo++;}
-    return mo<maxIter?mo:Infinity;
+function fmt(n){return n<0?'-$'+Math.round(-n).toLocaleString():'$'+Math.round(n).toLocaleString()}
+function calc(){
+  var rent=parseFloat(document.getElementById('rvb-rent').value)||0;
+  var rentInc=parseFloat(document.getElementById('rvb-rent-inc').value)||3;
+  var rins=parseFloat(document.getElementById('rvb-rins').value)||15;
+  var price=parseFloat(document.getElementById('rvb-price').value)||0;
+  var down=parseFloat(document.getElementById('rvb-down').value)||0;
+  var mrate=parseFloat(document.getElementById('rvb-mrate').value)||7;
+  var term=parseInt(document.getElementById('rvb-term').value)||30;
+  var taxRate=parseFloat(document.getElementById('rvb-tax').value)||1.2;
+  var hoa=parseFloat(document.getElementById('rvb-hoa').value)||0;
+  var maint=parseFloat(document.getElementById('rvb-maint').value)||1;
+  var appr=parseFloat(document.getElementById('rvb-appr').value)||3.5;
+  var N=parseInt(document.getElementById('rvb-years').value)||10;
+  if(!rent||!price){document.getElementById('rvb-results').style.display='none';return;}
+
+  // Rent total
+  var totalRent=0;
+  var curRent=rent;
+  for(var y=0;y<N;y++){
+    totalRent+=curRent*12+rins*12;
+    curRent*=(1+rentInc/100);
   }
-  function addDate(mo){var d=new Date();d.setMonth(d.getMonth()+mo);return d.toLocaleDateString(undefined,{month:'long',year:'numeric'});}
-  function calc(){
-    var loan=parseFloat($('pm-loan').value)||0;
-    var bal=parseFloat($('pm-bal').value)||0;
-    var val=parseFloat($('pm-val').value)||0;
-    var rate=parseFloat($('pm-rate').value)||7;
-    var extra=parseFloat($('pm-extra').value)||0;
-    if(!loan||!bal||!val){return;}
-    var ltv=val>0?bal/val*100:0;
-    var target80=val*0.80;
-    var monthlyPmi=loan*0.005/12;
-    $('pm-ltv').textContent=fmtPct(ltv);
-    $('pm-ltv').style.color=ltv>80?'#dc2626':'#16a34a';
-    $('pm-need').textContent=bal>target80?fmt(target80):fmt(bal)+' (at 80% now)';
-    $('pm-pmi').textContent=fmt(monthlyPmi)+'/mo';
-    var moStd=monthsTo80(bal,rate,0);
-    var moXtr=monthsTo80(bal,rate,extra);
-    var dates=$('pm-dates');
-    if(ltv<=80){
-      dates.innerHTML='<div class="pmi-date-card"><h4>Current Status</h4><p style="color:#16a34a">Already below 80% LTV</p><small>You can request PMI removal from your lender now.</small></div>';
-      $('pm-save').hidden=true;
-    } else {
-      var stdHtml=isFinite(moStd)?('<p>'+addDate(moStd)+'</p><small>'+moStd+' months at current payment</small>'):('<p style="color:var(--muted)">Interest-only or very slow</p>');
-      var xtrHtml=extra>0?(isFinite(moXtr)?('<p>'+addDate(moXtr)+'</p><small>'+moXtr+' months with extra $'+Math.round(extra)+'/mo</small>'):('<p style="color:var(--muted)">Check inputs</p>')):('<p style="color:var(--muted)">Enter extra payment above</p>');
-      dates.innerHTML='<div class="pmi-date-card"><h4>Standard payoff → PMI removal</h4>'+stdHtml+'</div><div class="pmi-date-card"><h4>With extra payment</h4>'+xtrHtml+'</div>';
-      var sv=$('pm-save');
-      if(extra>0&&isFinite(moStd)&&isFinite(moXtr)){
-        var saved=(moStd-moXtr)*monthlyPmi;
-        sv.hidden=false;
-        sv.innerHTML='Adding <b>'+fmt(extra)+'/mo</b> removes PMI <b>'+(moStd-moXtr)+' months early</b> and saves approximately <b>'+fmt(saved)+'</b> in PMI premiums.';
-      } else {sv.hidden=true;}
-    }
+
+  // Buy
+  var loanAmt=price-down;
+  var r=mrate/12/100;
+  var n=term*12;
+  var piPmt=r>0?loanAmt*r/(1-Math.pow(1+r,-n)):loanAmt/n;
+  var totalMortgage=piPmt*12*N;
+  var totalTax=price*taxRate/100*N;
+  var totalMaint=price*maint/100*N;
+  var totalHoa=hoa*12*N;
+  var closingBuy=price*0.035;
+  var homeValEnd=price*Math.pow(1+appr/100,N);
+  var closingSell=homeValEnd*0.06;
+
+  // Remaining balance after N years
+  var paymentsLeft=n-N*12;
+  var remBal=paymentsLeft>0?piPmt*(1-Math.pow(1+r,-paymentsLeft))/r:0;
+  if(N*12>=n) remBal=0;
+  var equity=homeValEnd-remBal;
+
+  var totalBuyGross=down+totalMortgage+totalTax+totalMaint+totalHoa+closingBuy+closingSell;
+  var netBuy=totalBuyGross-equity;
+
+  document.getElementById('rvb-rent-total').textContent=fmt(totalRent);
+  document.getElementById('rvb-buy-total').textContent=fmt(netBuy);
+  document.getElementById('rvb-home-val').textContent=fmt(homeValEnd);
+  document.getElementById('rvb-equity').textContent=fmt(equity);
+
+  var diff=Math.abs(totalRent-netBuy);
+  var v=document.getElementById('rvb-verdict');
+  if(netBuy<totalRent){
+    v.textContent='Buying saves '+fmt(diff)+' over '+N+' years after accounting for equity built.';
+    v.className='calc-callout good';
+  } else {
+    v.textContent='Renting saves '+fmt(diff)+' over '+N+' years — consider investing the difference.';
+    v.className='calc-callout warn';
   }
-  ['pm-loan','pm-price','pm-bal','pm-val','pm-rate','pm-extra'].forEach(function(id){
-    var el=$(id);if(el){el.addEventListener('input',calc);el.addEventListener('change',calc);}
-  });
-  calc();
+  document.getElementById('rvb-results').style.display='block';
+}
+document.querySelectorAll('#rvb-calc input,#rvb-calc select').forEach(function(el){el.addEventListener('input',calc)});
+calc();
 })();
 </script>
+<style>/* dark-mode: light widget boxes re-tinted from the dark surface */
+@media (prefers-color-scheme: dark) {
+  :root body .pmi-callout { background: color-mix(in srgb,var(--accent,#c2410c) 10%, var(--surface)) !important; border-color: var(--border); }
+}
+</style>
