@@ -41,7 +41,7 @@ State differences mostly reflect who applies. States with lower average incomes,
 
 ## If you are worried about being denied
 
-The reason lenders most often give for a denial is a debt-to-income ratio that is too high, followed by credit history and collateral problems. You can check the first one yourself in a minute with our [debt-to-income calculator](/dti-ratio-calculator/), and our guide to [what debt-to-income ratio you need for a home loan](/what-debt-to-income-ratio-do-you-need-for-a-home-loan/) explains the limits each loan program uses.
+The reason lenders most often give for a denial is a debt-to-income ratio that is too high, followed by credit history and collateral problems. You can check the first one yourself in a minute with our [debt-to-income calculator](/debt-to-income-calculator/), and our guide to [what debt-to-income ratio you need for a home loan](/what-debt-to-income-ratio-do-you-need-for-a-home-loan/) explains the limits each loan program uses.
 
 Getting preapproved before you shop also surfaces problems early, while you still have time to fix them. Our [step-by-step preapproval guide](/step-by-step-guide-to-getting-preapproved-for-a-mortgage/) walks through it, and if you have already been turned down, [why was my mortgage application denied](/why-was-my-mortgage-application-denied/) covers the next steps. It also helps to understand what happens during [mortgage underwriting](/mortgage-underwriting-process/), since that is where most denials are decided.
 
