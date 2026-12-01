@@ -34,7 +34,7 @@ Let me walk you through what's really going on.
 
 ## The Denial Letter Says One Thing, the Real Problem Is Often Another
 
-Lenders are required by the Equal Credit Opportunity Act to give you a specific reason for denial. What they give you is usually a coded category, not a useful explanation.
+Lenders are required by the Equal Credit Opportunity Act to give you a specific reason for denial. What they give you is usually a coded category, not a useful explanation. If you want to know how common denials are where you live, our [mortgage denial rates by state](/mortgage-denial-rates-by-state/) table calculates them from federal HMDA data.
 
 "Insufficient income" might mean your documented income is too low, or it might mean you're self-employed and your tax returns show too many deductions, or it might mean your income is the right amount but the lender couldn't verify it through their system. Three completely different problems. One vague phrase.
 
