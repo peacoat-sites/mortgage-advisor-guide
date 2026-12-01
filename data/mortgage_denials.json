@@ -1,0 +1,572 @@
+{
+ "title": "Mortgage Denial Rates by State (2025 HMDA Data)",
+ "as_of": "2025 HMDA data, retrieved 2026-11-30",
+ "source": "FFIEC Home Mortgage Disclosure Act (HMDA) Data Browser",
+ "source_url": "https://ffiec.cfpb.gov/data-browser/",
+ "findings": [
+  "Nationally, 13.9% of home purchase mortgage applications that reached a decision were denied in 2025, down from 14.4% in 2024.",
+  "Highest purchase denial rates: Mississippi (25.0%), Louisiana (24.3%), West Virginia (20.7%).",
+  "Lowest: Alaska (6.5%), North Dakota (7.2%), Nebraska (7.3%).",
+  "Home improvement loans are the hardest to get: 34.8% of applications were denied nationally.",
+  "Refinancing is harder to get approved than buying: 20.4% of rate-and-term refinance and 30.1% of cash-out refinance applications were denied."
+ ],
+ "bars": {
+  "title": "Highest home purchase denial rates, 2025",
+  "items": [
+   {
+    "label": "Mississippi",
+    "value": 25.0,
+    "display": "25.0%"
+   },
+   {
+    "label": "Louisiana",
+    "value": 24.3,
+    "display": "24.3%"
+   },
+   {
+    "label": "West Virginia",
+    "value": 20.7,
+    "display": "20.7%"
+   },
+   {
+    "label": "Kentucky",
+    "value": 19.8,
+    "display": "19.8%"
+   },
+   {
+    "label": "New Mexico",
+    "value": 19.6,
+    "display": "19.6%"
+   },
+   {
+    "label": "Alabama",
+    "value": 19.3,
+    "display": "19.3%"
+   },
+   {
+    "label": "Texas",
+    "value": 18.2,
+    "display": "18.2%"
+   },
+   {
+    "label": "South Carolina",
+    "value": 18.1,
+    "display": "18.1%"
+   },
+   {
+    "label": "Arkansas",
+    "value": 17.3,
+    "display": "17.3%"
+   },
+   {
+    "label": "Oklahoma",
+    "value": 16.8,
+    "display": "16.8%"
+   },
+   {
+    "label": "Florida",
+    "value": 16.3,
+    "display": "16.3%"
+   },
+   {
+    "label": "Michigan",
+    "value": 15.6,
+    "display": "15.6%"
+   }
+  ]
+ },
+ "note": "Denial rate = applications denied divided by applications that reached a decision (originated, approved but not accepted, or denied). Withdrawn and incomplete files are excluded. Source: FFIEC HMDA Data Browser.",
+ "search_placeholder": "Search your state\u2026",
+ "columns": [
+  {
+   "key": "state",
+   "label": "State",
+   "primary": true
+  },
+  {
+   "key": "purchase",
+   "label": "Purchase denial rate"
+  },
+  {
+   "key": "change",
+   "label": "vs 2024"
+  },
+  {
+   "key": "apps",
+   "label": "Purchase decisions"
+  },
+  {
+   "key": "refi",
+   "label": "Refinance"
+  },
+  {
+   "key": "cashout",
+   "label": "Cash-out refi"
+  },
+  {
+   "key": "improve",
+   "label": "Home improvement"
+  }
+ ],
+ "rows": [
+  {
+   "state": "Alabama",
+   "purchase": "19.3%",
+   "change": "-0.5 pts",
+   "apps": "83,453",
+   "refi": "19.3%",
+   "cashout": "34.7%",
+   "improve": "35.7%"
+  },
+  {
+   "state": "Alaska",
+   "purchase": "6.5%",
+   "change": "-0.8 pts",
+   "apps": "8,292",
+   "refi": "19.4%",
+   "cashout": "33.8%",
+   "improve": "36.5%"
+  },
+  {
+   "state": "Arizona",
+   "purchase": "10.7%",
+   "change": "-0.3 pts",
+   "apps": "109,637",
+   "refi": "19.9%",
+   "cashout": "27.7%",
+   "improve": "32.4%"
+  },
+  {
+   "state": "Arkansas",
+   "purchase": "17.3%",
+   "change": "-1.6 pts",
+   "apps": "49,257",
+   "refi": "17.1%",
+   "cashout": "34.7%",
+   "improve": "33.2%"
+  },
+  {
+   "state": "California",
+   "purchase": "11.2%",
+   "change": "-0.4 pts",
+   "apps": "304,118",
+   "refi": "20.4%",
+   "cashout": "27.3%",
+   "improve": "36.6%"
+  },
+  {
+   "state": "Colorado",
+   "purchase": "9.4%",
+   "change": "-1.4 pts",
+   "apps": "93,893",
+   "refi": "19.0%",
+   "cashout": "29.5%",
+   "improve": "31.0%"
+  },
+  {
+   "state": "Connecticut",
+   "purchase": "9.8%",
+   "change": "-1.1 pts",
+   "apps": "40,605",
+   "refi": "21.3%",
+   "cashout": "29.4%",
+   "improve": "32.8%"
+  },
+  {
+   "state": "Delaware",
+   "purchase": "12.9%",
+   "change": "-0.7 pts",
+   "apps": "16,620",
+   "refi": "18.7%",
+   "cashout": "31.4%",
+   "improve": "37.0%"
+  },
+  {
+   "state": "District of Columbia",
+   "purchase": "10.2%",
+   "change": "-0.5 pts",
+   "apps": "6,273",
+   "refi": "24.6%",
+   "cashout": "35.6%",
+   "improve": "46.1%"
+  },
+  {
+   "state": "Florida",
+   "purchase": "16.3%",
+   "change": "-0.6 pts",
+   "apps": "361,930",
+   "refi": "30.7%",
+   "cashout": "35.2%",
+   "improve": "43.1%"
+  },
+  {
+   "state": "Georgia",
+   "purchase": "15.0%",
+   "change": "-0.3 pts",
+   "apps": "157,934",
+   "refi": "21.6%",
+   "cashout": "34.1%",
+   "improve": "40.9%"
+  },
+  {
+   "state": "Hawaii",
+   "purchase": "12.5%",
+   "change": "-0.9 pts",
+   "apps": "11,672",
+   "refi": "25.9%",
+   "cashout": "35.8%",
+   "improve": "44.4%"
+  },
+  {
+   "state": "Idaho",
+   "purchase": "7.8%",
+   "change": "-0.7 pts",
+   "apps": "33,548",
+   "refi": "18.9%",
+   "cashout": "27.0%",
+   "improve": "24.4%"
+  },
+  {
+   "state": "Illinois",
+   "purchase": "11.7%",
+   "change": "+0.1 pts",
+   "apps": "147,550",
+   "refi": "17.6%",
+   "cashout": "31.0%",
+   "improve": "39.0%"
+  },
+  {
+   "state": "Indiana",
+   "purchase": "11.5%",
+   "change": "-0.4 pts",
+   "apps": "103,307",
+   "refi": "17.5%",
+   "cashout": "28.1%",
+   "improve": "30.3%"
+  },
+  {
+   "state": "Iowa",
+   "purchase": "8.6%",
+   "change": "-0.9 pts",
+   "apps": "47,078",
+   "refi": "14.1%",
+   "cashout": "31.0%",
+   "improve": "19.2%"
+  },
+  {
+   "state": "Kansas",
+   "purchase": "9.6%",
+   "change": "-0.6 pts",
+   "apps": "38,063",
+   "refi": "16.1%",
+   "cashout": "30.8%",
+   "improve": "28.6%"
+  },
+  {
+   "state": "Kentucky",
+   "purchase": "19.8%",
+   "change": "-1.1 pts",
+   "apps": "67,560",
+   "refi": "17.0%",
+   "cashout": "30.0%",
+   "improve": "30.8%"
+  },
+  {
+   "state": "Louisiana",
+   "purchase": "24.3%",
+   "change": "-1.5 pts",
+   "apps": "58,984",
+   "refi": "16.6%",
+   "cashout": "42.0%",
+   "improve": "41.3%"
+  },
+  {
+   "state": "Maine",
+   "purchase": "10.7%",
+   "change": "-0.9 pts",
+   "apps": "18,992",
+   "refi": "17.9%",
+   "cashout": "29.8%",
+   "improve": "26.1%"
+  },
+  {
+   "state": "Maryland",
+   "purchase": "11.2%",
+   "change": "+0.6 pts",
+   "apps": "73,752",
+   "refi": "21.4%",
+   "cashout": "31.5%",
+   "improve": "40.9%"
+  },
+  {
+   "state": "Massachusetts",
+   "purchase": "8.6%",
+   "change": "-0.8 pts",
+   "apps": "70,304",
+   "refi": "19.5%",
+   "cashout": "26.4%",
+   "improve": "31.6%"
+  },
+  {
+   "state": "Michigan",
+   "purchase": "15.6%",
+   "change": "+0.5 pts",
+   "apps": "132,472",
+   "refi": "19.5%",
+   "cashout": "27.9%",
+   "improve": "31.1%"
+  },
+  {
+   "state": "Minnesota",
+   "purchase": "8.0%",
+   "change": "-0.1 pts",
+   "apps": "77,065",
+   "refi": "15.5%",
+   "cashout": "27.6%",
+   "improve": "24.0%"
+  },
+  {
+   "state": "Mississippi",
+   "purchase": "25.0%",
+   "change": "-1.3 pts",
+   "apps": "43,771",
+   "refi": "17.6%",
+   "cashout": "40.9%",
+   "improve": "41.8%"
+  },
+  {
+   "state": "Missouri",
+   "purchase": "10.4%",
+   "change": "+0.1 pts",
+   "apps": "92,278",
+   "refi": "14.3%",
+   "cashout": "29.0%",
+   "improve": "32.3%"
+  },
+  {
+   "state": "Montana",
+   "purchase": "10.7%",
+   "change": "-0.9 pts",
+   "apps": "13,558",
+   "refi": "15.7%",
+   "cashout": "29.1%",
+   "improve": "28.2%"
+  },
+  {
+   "state": "Nebraska",
+   "purchase": "7.3%",
+   "change": "-0.8 pts",
+   "apps": "27,131",
+   "refi": "12.4%",
+   "cashout": "27.2%",
+   "improve": "24.5%"
+  },
+  {
+   "state": "Nevada",
+   "purchase": "11.5%",
+   "change": "-0.3 pts",
+   "apps": "45,522",
+   "refi": "20.2%",
+   "cashout": "28.7%",
+   "improve": "40.9%"
+  },
+  {
+   "state": "New Hampshire",
+   "purchase": "9.7%",
+   "change": "-0.7 pts",
+   "apps": "17,501",
+   "refi": "17.2%",
+   "cashout": "26.4%",
+   "improve": "28.8%"
+  },
+  {
+   "state": "New Jersey",
+   "purchase": "11.0%",
+   "change": "-0.3 pts",
+   "apps": "94,379",
+   "refi": "20.4%",
+   "cashout": "28.0%",
+   "improve": "36.5%"
+  },
+  {
+   "state": "New Mexico",
+   "purchase": "19.6%",
+   "change": "+0.1 pts",
+   "apps": "29,740",
+   "refi": "21.0%",
+   "cashout": "32.6%",
+   "improve": "33.6%"
+  },
+  {
+   "state": "New York",
+   "purchase": "12.7%",
+   "change": "-0.6 pts",
+   "apps": "142,991",
+   "refi": "25.8%",
+   "cashout": "26.2%",
+   "improve": "38.2%"
+  },
+  {
+   "state": "North Carolina",
+   "purchase": "13.4%",
+   "change": "-0.7 pts",
+   "apps": "179,465",
+   "refi": "20.6%",
+   "cashout": "32.4%",
+   "improve": "36.9%"
+  },
+  {
+   "state": "North Dakota",
+   "purchase": "7.2%",
+   "change": "-1.2 pts",
+   "apps": "9,184",
+   "refi": "13.2%",
+   "cashout": "28.8%",
+   "improve": "18.7%"
+  },
+  {
+   "state": "Ohio",
+   "purchase": "10.8%",
+   "change": "+0.1 pts",
+   "apps": "154,097",
+   "refi": "20.5%",
+   "cashout": "29.1%",
+   "improve": "34.8%"
+  },
+  {
+   "state": "Oklahoma",
+   "purchase": "16.8%",
+   "change": "-0.5 pts",
+   "apps": "60,561",
+   "refi": "18.8%",
+   "cashout": "36.2%",
+   "improve": "29.6%"
+  },
+  {
+   "state": "Oregon",
+   "purchase": "9.3%",
+   "change": "-0.3 pts",
+   "apps": "50,780",
+   "refi": "18.0%",
+   "cashout": "27.8%",
+   "improve": "26.9%"
+  },
+  {
+   "state": "Pennsylvania",
+   "purchase": "10.3%",
+   "change": "-0.6 pts",
+   "apps": "142,587",
+   "refi": "21.6%",
+   "cashout": "32.1%",
+   "improve": "31.8%"
+  },
+  {
+   "state": "Rhode Island",
+   "purchase": "8.7%",
+   "change": "-0.7 pts",
+   "apps": "11,904",
+   "refi": "21.3%",
+   "cashout": "28.7%",
+   "improve": "36.4%"
+  },
+  {
+   "state": "South Carolina",
+   "purchase": "18.1%",
+   "change": "-0.9 pts",
+   "apps": "108,947",
+   "refi": "20.2%",
+   "cashout": "30.8%",
+   "improve": "36.0%"
+  },
+  {
+   "state": "South Dakota",
+   "purchase": "8.8%",
+   "change": "-0.5 pts",
+   "apps": "11,042",
+   "refi": "15.2%",
+   "cashout": "25.5%",
+   "improve": "23.8%"
+  },
+  {
+   "state": "Tennessee",
+   "purchase": "14.1%",
+   "change": "-0.4 pts",
+   "apps": "111,406",
+   "refi": "18.5%",
+   "cashout": "28.5%",
+   "improve": "34.3%"
+  },
+  {
+   "state": "Texas",
+   "purchase": "18.2%",
+   "change": "-0.2 pts",
+   "apps": "460,180",
+   "refi": "26.0%",
+   "cashout": "31.5%",
+   "improve": "48.6%"
+  },
+  {
+   "state": "Utah",
+   "purchase": "9.3%",
+   "change": "-0.9 pts",
+   "apps": "51,129",
+   "refi": "21.5%",
+   "cashout": "24.8%",
+   "improve": "25.6%"
+  },
+  {
+   "state": "Vermont",
+   "purchase": "9.2%",
+   "change": "-1.3 pts",
+   "apps": "7,302",
+   "refi": "15.0%",
+   "cashout": "31.8%",
+   "improve": "24.0%"
+  },
+  {
+   "state": "Virginia",
+   "purchase": "10.3%",
+   "change": "-0.4 pts",
+   "apps": "118,586",
+   "refi": "17.8%",
+   "cashout": "29.1%",
+   "improve": "31.9%"
+  },
+  {
+   "state": "Washington",
+   "purchase": "8.3%",
+   "change": "-0.4 pts",
+   "apps": "97,401",
+   "refi": "18.2%",
+   "cashout": "27.1%",
+   "improve": "31.6%"
+  },
+  {
+   "state": "West Virginia",
+   "purchase": "20.7%",
+   "change": "-0.7 pts",
+   "apps": "23,016",
+   "refi": "23.1%",
+   "cashout": "34.4%",
+   "improve": "38.8%"
+  },
+  {
+   "state": "Wisconsin",
+   "purchase": "8.6%",
+   "change": "-0.4 pts",
+   "apps": "75,709",
+   "refi": "14.0%",
+   "cashout": "24.5%",
+   "improve": "21.8%"
+  },
+  {
+   "state": "Wyoming",
+   "purchase": "12.7%",
+   "change": "-0.3 pts",
+   "apps": "8,692",
+   "refi": "16.3%",
+   "cashout": "29.9%",
+   "improve": "25.8%"
+  }
+ ]
+}
