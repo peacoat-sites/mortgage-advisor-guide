@@ -62,5 +62,19 @@
       "income"
     ],
     "desc": "The paperwork lenders ask for, in one list, with a free printable PDF."
+  },
+  {
+    "label": "Mortgage Denial Rates",
+    "url": "/mortgage-denial-rates-by-state/",
+    "icon": "📊",
+    "match": [
+      "denied",
+      "denial",
+      "approval",
+      "approved",
+      "underwriting",
+      "preapprov"
+    ],
+    "desc": "See how often lenders deny purchase and refinance loans in your state."
   }
 ]
