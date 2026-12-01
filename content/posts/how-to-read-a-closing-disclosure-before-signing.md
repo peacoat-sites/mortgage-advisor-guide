@@ -108,8 +108,8 @@ Worked example: Same $400,000 loan, 30 years at 6.75%. Add $200/month to princip
 
 - [Consumer Financial Protection Bureau (CFPB), Your Home Loan Toolkit](https://www.consumerfinance.gov/owning-a-home/): Official guide to the Loan Estimate and Closing Disclosure, including tolerance categories for fees
 - [Freddie Mac, My Home by Freddie Mac](https://myhome.freddiemac.com/): Homebuyer education resources including loan amortization tools and mortgage explainers
-- CFPB TRID Rule (TILA-RESPA Integrated Disclosure): The federal regulation governing Closing Disclosure requirements, including the 3-business-day delivery rule and zero-tolerance fee categories
-- HUD Settlement Costs Booklet (current edition): Plain-language explanation of closing costs, escrow, and what each fee covers at settlement
+- [CFPB TILA-RESPA Integrated Disclosures](https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/tila-respa-integrated-disclosures/): CFPB compliance resources on the TRID rule and Closing Disclosure requirements.
+- [CFPB, Your Home Loan Toolkit](https://files.consumerfinance.gov/f/documents/cfpb_your-home-loan-toolkit_print_small.pdf): Plain-language guide to the mortgage process and closing costs, successor to the HUD settlement costs booklet.
 
 ---
 

@@ -91,7 +91,6 @@ If you're feeling uncertain about the process at any stage, a [HUD-approved hous
 - [Freddie Mac, My Home by Freddie Mac](https://myhome.freddiemac.com/): Borrower-facing educational materials on the mortgage process, including document checklists and appraisal guidance.
 - [HUD, Talk to a Housing Counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Directory of federally approved housing counselors who provide refinancing guidance.
 - [CFPB, TRID Rule (TILA-RESPA Integrated Disclosure)](https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/tila-respa-integrated-disclosures/): The regulatory foundation for the 3-day disclosure waiting periods borrowers encounter at application and closing.
-- Mortgage Bankers Association Origination Data (current as of 2026): Industry-tracked data on average refinance closing timelines by loan type and market conditions.
 
 ---
 

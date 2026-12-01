@@ -100,7 +100,7 @@ One thing I'd recommend: get a checklist before you start. If you want a structu
 - [USDA Property and Income Eligibility Tool](https://eligibility.sc.egov.usda.gov/eligibility/): Primary resource for verifying whether a specific address and household qualify.
 - [Consumer Financial Protection Bureau (CFPB): Owning a Home](https://www.consumerfinance.gov/owning-a-home/): Loan type comparisons and borrower education resources.
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/): Conforming loan limit data and mortgage market analysis useful for refinance planning.
-- HUD/FHA Annual MIP Schedule (current as of 2026): Basis for FHA-to-USDA cost comparisons in this article.
+- [HUD Mortgagee Letter 2023-05](https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf): HUD letter on revised FHA annual mortgage insurance premium rates.
 
 ---
 

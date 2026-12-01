@@ -112,7 +112,7 @@ One more thing: if you're using tax software, it will usually ask you directly w
 - [IRS Schedule A Instructions](https://www.irs.gov/instructions/i1040sca): Line-by-line instructions for itemizing deductions, including mortgage points.
 - [Consumer Financial Protection Bureau (CFPB) Owning a Home resources](https://www.consumerfinance.gov/owning-a-home/): Explains closing costs, loan estimates, and mortgage terms in plain language.
 - [Freddie Mac My Home](https://myhome.freddiemac.com/): Home buyer education resources including explanations of points and closing costs.
-- IRS Form 1098 Instructions (2025 tax year): Describes how lenders report mortgage interest and points to borrowers and the IRS.
+- [IRS, Instructions for Form 1098](https://www.irs.gov/instructions/i1098): Instructions for reporting mortgage interest and points to borrowers and the IRS.
 
 ---
 

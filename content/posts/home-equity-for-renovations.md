@@ -106,9 +106,9 @@ For example, a couple planning a $95,000 addition might apply for a HELOC before
 
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/): Tracks mortgage data, loan-to-value statistics, and equity benchmarks for U.S. homeowners.
 - [Freddie Mac: My Home by Freddie Mac](https://myhome.freddiemac.com/): Home buyer and homeowner resources including equity estimation tools and financing guides.
-- Remodeling Magazine, *Cost vs. Value Report* (annual): Project-level return-on-investment data across U.S. markets, comparing average remodel costs to resale value recovery.
-- Consumer Financial Protection Bureau (CFPB), *What You Should Know About Home Equity Lines of Credit*: Plain-language disclosure guide covering draw periods, repayment terms, and variable-rate structure.
-- Harvard Joint Center for Housing Studies, *Improving America's Housing* (annual): Tracks renovation spending trends, financing methods, and homeowner behavior across income and age segments.
+- [Cost vs. Value Report (Journal of Light Construction)](https://www.jlconline.com/cost-vs-value/): Annual remodeling project cost versus resale value data.
+- [CFPB: What You Should Know About Home Equity Lines of Credit](https://files.consumerfinance.gov/f/documents/cfpb_heloc-brochure.pdf): CFPB pamphlet explaining HELOC terms.
+- [Harvard Joint Center for Housing Studies, Improving America's Housing 2025](https://www.jchs.harvard.edu/improving-americas-housing-2025): Annual report on home improvement and renovation trends.
 
 ---
 

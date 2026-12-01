@@ -102,9 +102,9 @@ A denial is what happens when the file doesn't meet the guidelines. If this happ
 
 - [Freddie Mac MyHome](https://myhome.freddiemac.com/): Official homebuyer education and loan documentation guidance
 - [HUD Housing Counseling Program](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Free and low-cost counseling for homebuyers and those facing denial
-- Consumer Financial Protection Bureau (CFPB): "What Is a Debt-to-Income Ratio?" official explainer on DTI calculations
-- Fannie Mae Selling Guide (current as of 2026): Defines qualifying income, acceptable documentation, and underwriting standards for conventional loans
-- Federal Housing Administration (FHA) Single Family Housing Policy Handbook (HUD Handbook 4000.1): Authoritative source for FHA underwriting guidelines
+- [CFPB, What is a debt-to-income ratio?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-why-is-the-43-debt-to-income-ratio-important-en-1791/): Official CFPB explainer on debt-to-income ratios.
+- [Fannie Mae Selling Guide](https://selling-guide.fanniemae.com/): Fannie Mae requirements for qualifying income, documentation, and underwriting of conventional loans.
+- [HUD, FHA Single Family Housing Policy Handbook 4000.1](https://www.hud.gov/hud-partners/single-family-handbook-4000-1): Official HUD handbook for FHA underwriting and policy.
 
 ---
 

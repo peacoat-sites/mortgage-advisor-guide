@@ -90,10 +90,8 @@ Also, approval isn't permanent. Projects need to stay current. The VA can and do
 ## Sources
 
 - [VA.gov Condo Search Tool](https://www.benefits.va.gov/homeloans/): Official database of VA-approved condo projects, searchable by state and project name
-- [VA Lenders Handbook, Chapter 16](https://www.benefits.va.gov/warms/pam26_7.asp): VA's official guidance on condo project requirements, eligibility criteria, and approval procedures
 - [Freddie Mac My Home](https://myhome.freddiemac.com/): Buyer education resources including condo ownership considerations and HOA financial health guidance
 - [HUD Housing Counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Free or low-cost counseling from HUD-approved advisors who can help veterans assess condo purchase decisions
-- VA Circular 26-18-13: VA's guidance on condominium project approval, updated procedures for lender-certified projects
 
 ---
 

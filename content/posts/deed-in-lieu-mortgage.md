@@ -100,9 +100,9 @@ One more thing that surprises people: if you're married, both spouses typically 
 
 - [Consumer Financial Protection Bureau (CFPB), Owning a Home resource center](https://www.consumerfinance.gov/owning-a-home/): Official guidance on alternatives to foreclosure, including deeds in lieu and short sales.
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/): Publishes guidelines for Fannie Mae and Freddie Mac servicers on loss mitigation and deed in lieu programs.
-- Fannie Mae Servicing Guide (current): Covers deed in lieu eligibility, deficiency waiver requirements, and relocation assistance provisions for conforming loans.
-- IRS Publication 4681 (current edition): Explains canceled debt income rules and exceptions, including insolvency and qualified principal residence exclusions.
-- HUD Loss Mitigation Program guidelines: Relevant for FHA-insured loans, which have their own deed in lieu structure and requirements distinct from conventional programs.
+- [Fannie Mae Servicing Guide](https://servicing-guide.fanniemae.com/): Fannie Mae's servicing requirements for conforming loans.
+- [IRS Publication 4681](https://www.irs.gov/pub/ebook/p4681.epub): Canceled debts, foreclosures, repossessions, and abandonments.
+- [HUD: FHA Loss Mitigation](https://www.hud.gov/helping-americans/fha-loss-mitigation): HUD page on FHA loss mitigation, including deed-in-lieu of foreclosure.
 
 ---
 

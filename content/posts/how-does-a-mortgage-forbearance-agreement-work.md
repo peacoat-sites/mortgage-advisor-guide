@@ -107,7 +107,7 @@ And honestly? Some people enter forbearance because they're scared and it feels 
 - [Consumer Financial Protection Bureau (CFPB) - Mortgage Forbearance Resources](https://www.consumerfinance.gov/owning-a-home/): Official guidance on forbearance options, servicer obligations, and exit strategies.
 - [Freddie Mac - My Home by Freddie Mac](https://myhome.freddiemac.com/): Loan-specific forbearance rules for conforming mortgages, homebuyer education resources.
 - [Federal Housing Finance Agency (FHFA) - COVID-19 and Mortgage Relief](https://www.fhfa.gov/): Documentation of forbearance policy history for Fannie/Freddie loans and ongoing servicer guidelines.
-- [HUD FHA Servicing Guidelines (Mortgagee Letters)](https://www.hud.gov/program_offices/housing/sfh/nsc/nschome): FHA-specific loss mitigation options including partial claims.
+- [HUD Mortgagee Letter 2025-06](https://www.hud.gov/sites/dfiles/OCHCO/documents/2025-06hsgml.pdf): Updates to FHA servicing, loss mitigation, and claims, including partial claim options.
 - [Mortgage Bankers Association (MBA) - Forbearance Survey Data](https://www.mba.org/): Industry data on forbearance rates and exit outcomes over time.
 
 ---

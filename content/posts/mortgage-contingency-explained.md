@@ -91,9 +91,8 @@ Worked example: A first-time buyer in Denver shortened his contingency window fr
 
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/): Official regulatory body overseeing conforming loan standards; referenced for what FHFA does and does not govern in purchase contracts.
 - [U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Free housing counseling referral program for homebuyers, including guidance on purchase contracts and loan terms.
-- National Association of Realtors (NAR), *2025 Profile of Home Buyers and Sellers*: Annual survey data on earnest money amounts, contract terms, and financing contingency use across regions.
-- American Land Title Association (ALTA): Industry guidance on title and settlement practices, relevant to earnest money disputes and contract default outcomes.
-- Consumer Financial Protection Bureau (CFPB), *Buying a House* resource guide: Plain-language explanation of financing contingencies and buyer rights during the mortgage process.
+- [American Land Title Association (ALTA)](https://www.alta.org/): Industry association for the title and settlement sector.
+- [CFPB, Buying a House](https://www.consumerfinance.gov/archive/blog/buying-a-house-the-homebuyers-trusted-resource/): CFPB homebuyer resources on the mortgage process and buyer rights.
 
 ---
 

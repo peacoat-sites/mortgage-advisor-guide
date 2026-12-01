@@ -101,7 +101,7 @@ For a deeper look at how to compare coverage options, resources like this [home-
 - [FEMA National Flood Insurance Program](https://www.fema.gov/flood-insurance): Official program details, zone definitions, Risk Rating 2.0 methodology, and coverage limits.
 - [Consumer Financial Protection Bureau (CFPB) Owning a Home](https://www.consumerfinance.gov/owning-a-home/): Plain-language guidance on escrow, mortgage requirements, and borrower rights.
 - [FEMA Flood Map Service Center](https://msc.fema.gov): Official source for flood zone designations and LOMA application information.
-- Flood Disaster Protection Act of 1973 and National Flood Insurance Reform Act of 1994: Federal statutes establishing mandatory purchase requirements for federally backed mortgages.
+- [FEMA: The NFIP's Mandatory Purchase Requirement](https://www.fema.gov/sites/default/files/2020-07/fema_nfip_eval_mandatory_purchase_requirement.pdf): Evaluation of flood insurance purchase rules under the 1973 and 1994 Acts.
 - [HUD Housing Counseling Program](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): HUD-approved counselors who can provide pre-purchase guidance including flood zone analysis.
 
 ---

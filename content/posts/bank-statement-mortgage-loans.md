@@ -89,10 +89,10 @@ If you want to understand non-QM mortgage terms before you sit down with a lende
 
 ## Sources
 
-- **Consumer Financial Protection Bureau (CFPB)**: Explanation of qualified mortgage (QM) rules and non-QM lending definitions at consumerfinance.gov
-- **U.S. Department of Housing and Urban Development (HUD)**: HUD-approved housing counseling agencies and homebuyer education resources at hud.gov
-- **Freddie Mac**: Home buyer education center and mortgage process guides at myhome.freddiemac.com
-- **IRS**: Schedule C (Form 1040) instructions, explaining how self-employed income is reported and deducted, at irs.gov
+- [Consumer Financial Protection Bureau](https://www.consumerfinance.gov): Federal consumer finance agency with mortgage information and resources.
+- [U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/): Federal housing agency site with housing and homebuyer resources.
+- [My Home by Freddie Mac](https://myhome.freddiemac.com/): Home buyer guides and education from Freddie Mac.
+- [IRS: Instructions for Schedule C (Form 1040)](https://www.irs.gov/instructions/i1040sc): Official instructions for reporting business income and expenses.
 
 ---
 

@@ -76,9 +76,9 @@ If you feel like you're getting nowhere, a [HUD-approved housing counselor](http
 
 - [Consumer Financial Protection Bureau (CFPB): Mortgage Servicing Overview](https://www.consumerfinance.gov/owning-a-home/) : Official guidance on servicer obligations, escrow rights, and borrower protections under RESPA
 - [HUD Housing Counselor Locator](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Directory of free, HUD-approved counseling services for mortgage disputes and housing questions
-- Real Estate Settlement Procedures Act (RESPA), 12 U.S.C. § 2605: Statutory basis for servicing transfer notice requirements and Qualified Written Request procedures
-- CFPB Mortgage Servicing Rules (Regulation X, 12 CFR Part 1024): The specific federal regulation governing 60-day grace periods, escrow handling, and error resolution timelines
-- Urban Institute Housing Finance Policy Center: Research on mortgage servicing market structure and the frequency of servicing rights transfers in the secondary market
+- [12 U.S.C. § 2605 (RESPA)](https://www.law.cornell.edu/uscode/text/12/2605): Servicing of mortgage loans and administration of escrow accounts, including servicing transfer notices and qualified written requests.
+- [CFPB, Regulation X (12 CFR Part 1024)](https://www.consumerfinance.gov/rules-policy/regulations/1024/): Federal regulation implementing RESPA, covering mortgage servicing, escrow, and error resolution.
+- [Urban Institute Housing Finance Policy Center](https://www.urban.org/expertise/housing-finance): Research and analysis on housing finance and the mortgage market.
 
 ---
 

@@ -110,9 +110,9 @@ Scenario: Self-employed borrower denied twice for conventional loan due to incom
 
 - [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/): Official guidance on mortgage denial rights, credit report access, and ECOA protections
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/): Loan-level data on approval and denial patterns across conventional loan programs
-- HUD/FHA Handbook 4000.1: Official FHA underwriting guidelines including credit, DTI, and property condition standards
-- Fannie Mae Selling Guide (current as of July 2026): DTI limits, waiting periods after derogatory events, and reserve requirements for conventional loans
-- Equal Credit Opportunity Act (Regulation B): Federal law governing the right to receive specific denial reasons and dispute process
+- [HUD, FHA Single Family Housing Policy Handbook 4000.1](https://www.hud.gov/hud-partners/single-family-handbook-4000-1): Official FHA handbook covering credit, DTI, and property standards.
+- [Fannie Mae Selling Guide](https://selling-guide.fanniemae.com/): Fannie Mae requirements for conventional loans, including DTI, waiting periods, and reserves.
+- [CFPB, Regulation B (12 CFR Part 1002)](https://www.consumerfinance.gov/rules-policy/regulations/1002/): Regulation implementing the Equal Credit Opportunity Act, including adverse action notice requirements.
 
 ---
 

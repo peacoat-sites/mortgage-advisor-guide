@@ -92,9 +92,8 @@ For example, if spouses agree to offset one person's equity share against the ot
 
 - [Consumer Financial Protection Bureau (CFPB) - Owning a Home](https://www.consumerfinance.gov/owning-a-home/): Plain-language guides on refinancing, mortgage basics, and homeowner rights
 - [HUD Housing Counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Free or low-cost counseling for homeowners navigating major financial transitions including divorce
-- Fannie Mae Selling Guide (current 2026 edition): Underwriting guidelines for refinance transactions and debt-to-income requirements
-- Cornell Law School Legal Information Institute: Overview of quitclaim deeds and property transfer law by state
-- National Association of Realtors (2025 Divorce and Housing Report): Data on outcomes for couples who sold versus kept homes through divorce proceedings
+- [Fannie Mae Selling Guide](https://selling-guide.fanniemae.com/): Fannie Mae underwriting and eligibility requirements for conventional loans, including debt-to-income standards.
+- [Cornell Law School Legal Information Institute](https://www.law.cornell.edu/): Free online legal resource with U.S. law and legal reference materials.
 
 ---
 

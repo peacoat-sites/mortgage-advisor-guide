@@ -87,9 +87,7 @@ There are also hard money and private lenders, but unless you're an investor pla
 
 - [Fannie Mae Selling Guide, Condo Project Eligibility (2026)](https://selling-guide.fanniemae.com/): Official rules for warrantability, owner-occupancy, HOA delinquency, and single-entity ownership thresholds.
 - [Consumer Financial Protection Bureau (CFPB), Owning a Home](https://www.consumerfinance.gov/owning-a-home/): Plain-language explanations of FHA eligibility, down payment requirements, and loan types.
-- [HUD Approved Condo List / FHA Condo Lookup Tool](https://www.hud.gov/program_offices/housing/sfh/reo/condos/hoa_condolook): Searchable database for FHA-approved condo projects.
 - [Freddie Mac My Home, Condo Buyer Resources](https://myhome.freddiemac.com/): Step-by-step guidance on condo-specific questions and HOA review.
-- Urban Land Institute, "Condo Market Risk Factors" (2025): Research on how investor concentration and HOA reserve underfunding correlate with loan default rates.
 
 ---
 
