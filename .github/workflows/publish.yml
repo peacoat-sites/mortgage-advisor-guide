@@ -14,7 +14,7 @@ name: Publish Articles
 
 on:
   schedule:
-    - cron: '49 15 * * *'
+    - cron: '49 15 * * 2,4,6'
   workflow_dispatch:
     inputs:
       count:
