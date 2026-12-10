@@ -39,7 +39,7 @@ So let me do that now.
 
 Your lender needs to know that the house you're buying is worth at least what they're lending you. Simple as that. They don't take your word for it. They don't take the seller's word for it. They hire an independent, licensed appraiser to go look at the property and give an opinion of market value.
 
-Here's what trips people up: you pay for the appraisal (it's rolled into your [closing costs](/mortgage-closing-costs-explained/) or charged upfront), but the appraiser's client is the lender. Not you. I used to explain this to borrowers on every single file, because people assume that since they're paying, they have some control over the outcome. You don't. The appraiser's legal and ethical obligation runs to the lender and to federal standards (called USPAP, the Uniform Standards of Professional Appraisal Practice), not to making your deal work.
+Here's what trips people up: you pay for the appraisal (it's rolled into your closing costs or charged upfront), but the appraiser's client is the lender. Not you. I used to explain this to borrowers on every single file, because people assume that since they're paying, they have some control over the outcome. You don't. The appraiser's legal and ethical obligation runs to the lender and to federal standards (called USPAP, the Uniform Standards of Professional Appraisal Practice), not to making your deal work.
 
 That's not a conspiracy. It's actually the system working as designed. Lenders learned the hard way, over many decades, that letting buyers or sellers influence appraisers leads to inflated values and bad loans. But it does mean you need to understand where you stand.
 

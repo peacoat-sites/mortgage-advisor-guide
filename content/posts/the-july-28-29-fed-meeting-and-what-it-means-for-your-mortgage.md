@@ -16,7 +16,7 @@ slug: "the-july-28-29-fed-meeting-and-what-it-means-for-your-mortgage"
 affiliate_disclosure: true
 ---
 
-You're sitting at your kitchen table, pre-approval letter in hand, trying to decide whether to lock your [mortgage rate](/mortgage-rate-lock-explained/) today or wait a few more days to see what happens. Maybe your real estate agent is texting you. Maybe your loan officer is saying "rates could move either way." And then you see the headline: the Fed meets July 28-29, and nobody knows what they're going to do. That's not a fun place to be.
+You're sitting at your kitchen table, pre-approval letter in hand, trying to decide whether to lock your mortgage rate today or wait a few more days to see what happens. Maybe your real estate agent is texting you. Maybe your loan officer is saying "rates could move either way." And then you see the headline: the Fed meets July 28-29, and nobody knows what they're going to do. That's not a fun place to be.
 
 Here's what's actually going on, and what it means for the decision in front of you.
 

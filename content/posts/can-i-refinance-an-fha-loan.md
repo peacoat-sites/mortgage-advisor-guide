@@ -68,13 +68,13 @@ A rough decision rule:
 
 ## Do the math before you apply
 
-[Closing costs](/mortgage-closing-costs-explained/) on a refinance commonly run a few percent of the loan amount, though they vary by lender and location. Streamlines can be cheaper because there's often no appraisal. Some lenders offer "no-closing-cost" refinances, but that usually means a higher rate or costs folded into the balance. Nothing's free.
+Closing costs on a refinance commonly run a few percent of the loan amount, though they vary by lender and location. Streamlines can be cheaper because there's often no appraisal. Some lenders offer "no-closing-cost" refinances, but that usually means a higher rate or costs folded into the balance. Nothing's free.
 
 **Example:** Say you owe $250,000 at 7.0% on a 30-year FHA loan, with a principal-and-interest payment of about $1,663. You refinance to 6.0% on a new 30-year loan of $250,000. New principal and interest is about $1,499. That saves roughly $164 a month. Suppose you also save a little on monthly mortgage insurance, say $20, for $184 total. If closing costs are $5,000, your break-even is $5,000 ÷ $184, or about 27 months. If you'll stay at least three years, it's likely worth it. If you might move in 18 months, it isn't.
 
 Those numbers are assumptions for illustration, not quotes. You can plug in your own figures with the [Refinance Break Even](/refinance-break-even-calculator/) calculator.
 
-Also watch the term. Restarting a 30-year clock when you're eight years in lowers your payment but stretches the total interest. If you can afford it, a 20-year or 15-year option, or just [paying extra](/paying-extra-on-mortgage-benefits/) principal, keeps you from giving that back.
+Also watch the term. Restarting a 30-year clock when you're eight years in lowers your payment but stretches the total interest. If you can afford it, a 20-year or 15-year option, or just paying extra principal, keeps you from giving that back.
 
 ## How the process works
 
@@ -83,7 +83,7 @@ Also watch the term. Restarting a 30-year clock when you're eight years in lower
 3. **Get at least three Loan Estimates.** Lenders must give you a standardized Loan Estimate within three business days of applying. Compare rate, fees, and the section showing total closing costs. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) has plain-English guides on reading these.
 4. **Lock your rate.** Ask how long the lock lasts and what happens if closing runs late.
 5. **Submit documents.** Streamlines need less; cash-out and conventional need pay stubs, tax returns, and bank statements. Our [Document Checklist](/mortgage-document-checklist/) covers what to gather.
-6. **Close.** You'll get a Closing Disclosure at least three business days beforehand. Compare it line by line to your [Loan Estimate](/loan-estimate-mortgage-guide/).
+6. **Close.** You'll get a Closing Disclosure at least three business days beforehand. Compare it line by line to your Loan Estimate.
 
 What can go wrong: a late payment during the process, a lock that expires, an appraisal that comes in low on a cash-out or conventional loan, or a new debt that changes your debt-to-income ratio. Don't open new credit while this is underway.
 

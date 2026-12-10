@@ -89,7 +89,7 @@ Predatory offers are the bigger danger. Be wary of anyone who:
 - pushes a high-rate loan with a prepayment penalty,
 - suggests a short-term loan with a balloon payment.
 
-Every legitimate lender must give you a [Loan Estimate](/loan-estimate-mortgage-guide/) within three business days of your application. Compare line by line: the interest rate, the APR, and the origination charges in Section A. Compare at least three.
+Every legitimate lender must give you a Loan Estimate within three business days of your application. Compare line by line: the interest rate, the APR, and the origination charges in Section A. Compare at least three.
 
 Also consider cash-out refinancing to pay off credit cards. It can lower your monthly bills, but you're converting unsecured debt into debt secured by your house. If the cards creep back up, you've doubled the exposure. Only do it if the spending that created the balances has genuinely stopped.
 

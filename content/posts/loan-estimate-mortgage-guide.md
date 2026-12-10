@@ -37,7 +37,7 @@ So let me walk you through it the way I wish someone had walked me through it.
 
 ## What the Three Pages Actually Cover
 
-Page one is the summary: loan amount, interest rate, monthly payment, and estimated [closing costs](/mortgage-closing-costs-explained/). It also tells you whether your rate is locked and for how long. This is what most people look at and then stop.
+Page one is the summary: loan amount, interest rate, monthly payment, and estimated closing costs. It also tells you whether your rate is locked and for how long. This is what most people look at and then stop.
 
 Don't stop there.
 

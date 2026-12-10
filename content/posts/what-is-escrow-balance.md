@@ -109,7 +109,7 @@ Also note that when you pay taxes yourself, the bill arrives as one lump. Nobody
 
 ## Escrow when you sell or refinance
 
-The balance is refunded to you after the loan is paid off, within 20 business days under RESPA. Refinancing works the same way: the old servicer sends the leftover balance, and the new loan sets up a fresh escrow account, which usually requires you to fund an initial deposit at closing. So your refinance [closing costs](/mortgage-closing-costs-explained/) may look bigger than expected even though that money isn't a fee. It's your own prepaid taxes and insurance going into the new account.
+The balance is refunded to you after the loan is paid off, within 20 business days under RESPA. Refinancing works the same way: the old servicer sends the leftover balance, and the new loan sets up a fresh escrow account, which usually requires you to fund an initial deposit at closing. So your refinance closing costs may look bigger than expected even though that money isn't a fee. It's your own prepaid taxes and insurance going into the new account.
 
 If you're comparing a refinance, use that in your math. The [Refinance Break Even](/refinance-break-even-calculator/) calculator helps, but count only real costs, not escrow deposits you'll get back.
 

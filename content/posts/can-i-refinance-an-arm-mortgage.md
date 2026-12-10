@@ -72,7 +72,7 @@ And a reason not to: if you're planning to sell soon, the ARM may be doing exact
 | ARM after reset (25 years left) | 7.0% | about $2,120 |
 | New 30-year fixed | 6.5% | about $1,896 |
 
-Refinancing saves roughly $224 a month against the reset ARM ($2,120 minus $1,896). Divide the $7,500 [closing costs](/mortgage-closing-costs-explained/) by $224 and you get a break-even of about 33 months. If you'll stay in the house longer than that, the refinance pays for itself. If you might move in two years, it doesn't.
+Refinancing saves roughly $224 a month against the reset ARM ($2,120 minus $1,896). Divide the $7,500 closing costs by $224 and you get a break-even of about 33 months. If you'll stay in the house longer than that, the refinance pays for itself. If you might move in two years, it doesn't.
 
 Notice something uncomfortable, though: the fixed payment is still higher than what you pay today. People expect refinancing to lower the payment. When you're escaping a cheap teaser rate, it often doesn't. What you're buying is certainty.
 
@@ -85,8 +85,8 @@ Also remember the term reset. Moving from 25 years remaining to a fresh 30 adds 
 1. **Find your ARM paperwork.** Note the adjustment date, index, margin, and caps. Your servicer's annual statement or online portal usually shows the next adjustment date.
 2. **Check your equity.** Estimate value from recent nearby sales, then divide your balance by that number. A lender's appraisal will have the final say.
 3. **Pull your credit and calculate DTI.** Fix errors first. Don't open new accounts.
-4. **Get at least three quotes on the same day.** Rates move daily, so compare [Loan Estimates](/loan-estimate-mortgage-guide/) (the standardized three-page form) from different lenders side by side. Include your current lender, but don't assume they'll offer the best deal.
-5. **Lock the rate.** A [rate lock](/mortgage-rate-lock-explained/) holds your quoted rate for a set period. Ask what it costs to extend if closing slips.
+4. **Get at least three quotes on the same day.** Rates move daily, so compare Loan Estimates (the standardized three-page form) from different lenders side by side. Include your current lender, but don't assume they'll offer the best deal.
+5. **Lock the rate.** A rate lock holds your quoted rate for a set period. Ask what it costs to extend if closing slips.
 6. **Submit documents quickly.** Expect pay stubs, W-2s or tax returns, bank statements, and your current mortgage statement. The [Document Checklist](/mortgage-document-checklist/) lists them.
 7. **Close.** Under federal rules, most refinances on a primary residence give you a three-day right of rescission after signing, so funds don't move immediately.
 

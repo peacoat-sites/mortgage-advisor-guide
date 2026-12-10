@@ -69,7 +69,7 @@ These are aggregate numbers and they don't prove any individual lender discrimin
 Here's where most articles get vague. They tell you "file a complaint" without explaining what that actually involves.
 
 **Step 1: Document while it's happening.**
-Save every email. Print your [rate lock](/mortgage-rate-lock-explained/) disclosure and any competing offers. Note the date, time, and name of anyone you spoke with. If you were denied, request the specific reasons in writing, which you're legally entitled to under the ECOA. The lender has 30 days to provide a written statement.
+Save every email. Print your rate lock disclosure and any competing offers. Note the date, time, and name of anyone you spoke with. If you were denied, request the specific reasons in writing, which you're legally entitled to under the ECOA. The lender has 30 days to provide a written statement.
 
 **Step 2: Get a second opinion from a different lender.**
 That may sound obvious, but many borrowers who feel something was off simply walk away frustrated. Instead, apply somewhere else with identical documentation. If the second lender approves you on standard terms, that's evidence.
