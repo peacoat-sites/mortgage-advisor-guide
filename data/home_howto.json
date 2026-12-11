@@ -1,0 +1,31 @@
+{
+ "title": "How to review your Closing Disclosure before signing",
+ "steps": [
+  {
+   "icon": "calendar-check",
+   "title": "Use your review window",
+   "text": "You have three business days to review your Closing Disclosure before closing, so read it the minute it arrives."
+  },
+  {
+   "icon": "list-checks",
+   "title": "Check the loan terms box",
+   "text": "On page 1, confirm your loan amount, interest rate and the YES/NO boxes, and call your loan officer if anything unexpected says YES."
+  },
+  {
+   "icon": "scale",
+   "title": "Compare fees to Loan Estimate",
+   "text": "Go through pages 2 and 3 line by line against your Loan Estimate, watching zero-tolerance lender fees in Section A for any increase."
+  },
+  {
+   "icon": "phone",
+   "title": "Question any increases",
+   "text": "Call your loan officer about unexplained increases and ask for a corrected Closing Disclosure or a written explanation."
+  },
+  {
+   "icon": "banknote",
+   "title": "Confirm cash to close",
+   "text": "Compare the cash to close figure with your Loan Estimate, and find out why if it is much higher before you wire money."
+  }
+ ],
+ "url": "/how-to-read-a-closing-disclosure-before-signing/"
+}
