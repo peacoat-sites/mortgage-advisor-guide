@@ -32,12 +32,14 @@ Here's why builders prefer this over a price cut: it makes the monthly payment l
 
 Take a $450,000 new construction home. The builder is offering a 2-1 buydown using their preferred lender, bringing year-one rate to 5.28%, versus the market rate of 7.28% on an existing home down the street priced at $425,000 (after a typical 6% builder price cut is applied to the new home).
 
+{{< ib "ranges" >}}
 | Scenario | Home Price | Rate | Monthly P&I | Year-1 Total P&I |
 |---|---|---|---|---|
 | New home, year 1 (buydown) | $450,000 | 5.28% | $2,497 | $29,964 |
 | New home, year 2 (buydown) | $450,000 | 6.28% | $2,781 | $33,372 |
 | New home, year 3+ (note rate) | $450,000 | 7.28% | $3,074 | $36,888 |
 | Existing home, market rate | $425,000 | 7.28% | $2,904 | $34,848 |
+{{< /ib >}}
 
 (Figures assume 30-year fixed, 20% down, principal and interest only. Taxes, insurance, and HOA not included.)
 
