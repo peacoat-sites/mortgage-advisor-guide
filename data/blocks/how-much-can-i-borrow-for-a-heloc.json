@@ -1,0 +1,26 @@
+{
+ "steps": {
+  "title": "Find your HELOC number",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Estimate value, subtract mortgage balance",
+   "Multiply value by three rates",
+   "Check DTI and credit report",
+   "Get quotes from three lenders",
+   "Ask about draw and repayment terms",
+   "Request only the limit you need"
+  ],
+  "watch": {
+   "1": "If the number comes in lower than you expected, your limit drops with it.",
+   "6": "For most people, borrowing the maximum is a mistake."
+  }
+ },
+ "ranges": {
+  "title": "A higher CLTV cap and a smaller mortgage balance both raise your maximum HELOC",
+  "cols": [
+   1,
+   2,
+   3
+  ]
+ }
+}
