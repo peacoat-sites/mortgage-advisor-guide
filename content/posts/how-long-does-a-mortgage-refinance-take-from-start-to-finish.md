@@ -1,5 +1,5 @@
 ---
-title: "How Long Does Funding Take After Closing a Refinance"
+title: "How Long Does Funding Take After Closing a Refinance?"
 date: 2026-07-01T17:36:40.467393+00:00
 draft: false
 description: "Learn how long a mortgage refinance takes from start to finish, including each step of the process and tips to help speed up your closing timeline."

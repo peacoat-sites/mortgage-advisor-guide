@@ -1,5 +1,5 @@
 ---
-title: "Home Buyer Closing Costs: Complete Cost Breakdown"
+title: "Home Buyer Closing Costs: A Complete Breakdown"
 date: 2026-06-06T16:54:33.353753+00:00
 draft: false
 description: "Learn what typical closing costs home buyers can expect, including loan fees, appraisals, and title insurance, usually totaling 2 to 5 percent of the home price"

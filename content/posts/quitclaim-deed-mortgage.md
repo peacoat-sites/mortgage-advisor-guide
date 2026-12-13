@@ -1,5 +1,5 @@
 ---
-title: "Quitclaim Deed Mortgage: What $320,000 Homeowners Need to Know"
+title: "Quitclaim Deeds and Your Mortgage: What Homeowners Need to Know"
 date: 2026-11-17T23:13:16.291107+00:00
 draft: false
 description: "Learn how quitclaim deeds affect mortgages, the risks involved, and when this transfer method makes sense for property transactions."

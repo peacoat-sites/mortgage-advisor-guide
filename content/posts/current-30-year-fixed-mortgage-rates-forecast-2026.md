@@ -1,5 +1,5 @@
 ---
-title: "Current 30 Year Fixed Mortgage Rates Forecast"
+title: "Current 30-Year Fixed Mortgage Rates Forecast"
 date: 2026-06-03T14:09:25.079264+00:00
 draft: false
 description: "Explore the latest 30-year fixed mortgage rate trends and expert forecasts for 2026. Learn what to expect and how to plan your home purchase or refinance strate"

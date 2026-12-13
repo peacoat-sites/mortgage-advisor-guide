@@ -1,5 +1,5 @@
 ---
-title: "How Long Does Mortgage Underwriting Take: 43 Days Explained"
+title: "How Long Does Mortgage Underwriting Take? 43 Days Explained"
 date: 2026-07-17T16:51:47.518944+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
