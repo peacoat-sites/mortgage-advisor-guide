@@ -6,7 +6,7 @@ draft: true
 description: "Explore streamline refinance options to lower your mortgage rate with minimal paperwork. Learn eligibility requirements, benefits, and how to qualify for faster"
 image: "/img/heroes/7821707.jpg"
 categories: ["Refinancing"]
-tags: ["streamline", "refinance", "options"]
+tags: ["refinancing", "fha loans", "va loans", "usda loans"]
 slug: "streamline-refinance-options"
 affiliate_disclosure: true
 faqs:

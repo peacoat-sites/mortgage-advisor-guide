@@ -5,7 +5,7 @@ draft: false
 description: "Learn if you can refinance your FHA loan, what types of refinancing are available, and the requirements lenders typically expect."
 image: "/img/heroes/23224993.jpg"
 categories: ["Refinancing"]
-tags: ["refinance", "loan"]
+tags: ["fha loans", "refinancing"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

@@ -6,7 +6,7 @@ draft: true
 description: "Comparing FHA vs conventional loans for first time buyers? Discover key differences in down payments, credit scores, and costs to find your best mortgage option"
 image: "/img/heroes/210617.jpg"
 categories: ["Loan Types"]
-tags: ["conventional", "loan", "which", "better", "first"]
+tags: ["fha loans", "conventional loans"]
 slug: "fha-vs-conventional-loan-which-is-better-for-first-time-buyers"
 affiliate_disclosure: true
 faqs:

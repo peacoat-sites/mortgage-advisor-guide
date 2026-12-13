@@ -6,7 +6,7 @@ draft: true
 description: "Learn how RESPA mortgage rules protect homebuyers by regulating disclosures, settlement costs, and kickbacks to ensure fair and transparent home loans."
 image: "/img/heroes/7821513.jpg"
 categories: ["Getting Started"]
-tags: ["respa", "mortgage", "rules"]
+tags: ["federal regulations", "closing costs"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

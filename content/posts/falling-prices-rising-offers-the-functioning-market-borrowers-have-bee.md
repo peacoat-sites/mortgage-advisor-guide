@@ -6,7 +6,7 @@ draft: true
 description: "Discover how falling prices and rising offers are creating the ideal market conditions borrowers need. Learn what this means for your home buying power today."
 image: "/img/heroes/8293753.jpg"
 categories: ["trending"]
-tags: ["falling", "prices,", "rising", "offers:", "functioning"]
+tags: ["mortgage rates", "first-time buyers"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

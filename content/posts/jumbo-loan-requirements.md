@@ -6,7 +6,7 @@ draft: true
 description: "Jumbo loan requirements vary by lender but typically include strong credit scores, significant down payments, and detailed financial documentation for approval."
 image: "/img/heroes/7876001.jpg"
 categories: ["Loan Types"]
-tags: ["jumbo", "loan", "requirements"]
+tags: ["jumbo loans", "credit score"]
 slug: "jumbo-loan-requirements"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Discover the average cost of private mortgage insurance per month, what affects your PMI rate, and how to reduce or eliminate this extra expense."
 image: "/img/heroes/33175673.jpg"
 categories: ["Cost Factors"]
-tags: ["average", "cost", "private", "mortgage", "insurance"]
+tags: ["mortgage insurance", "down payment"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

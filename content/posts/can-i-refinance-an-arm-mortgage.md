@@ -5,7 +5,7 @@ draft: false
 description: "Learn if refinancing an adjustable-rate mortgage is possible, when it makes sense, and what your options are for switching to a fixed rate."
 image: "/img/heroes/8292790.jpg"
 categories: ["Refinancing"]
-tags: ["refinance", "mortgage"]
+tags: ["adjustable-rate mortgages", "refinancing"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

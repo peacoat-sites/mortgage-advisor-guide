@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to get a mortgage as a first time buyer. Discover deposit requirements, eligibility tips, and step-by-step guidance to help you secure your first home"
 image: "/img/heroes/8301235.jpg"
 categories: ["Getting Started"]
-tags: ["mortgage", "first", "time", "buyer"]
+tags: ["first-time buyers", "mortgage approval"]
 slug: "how-to-get-a-mortgage-first-time-buyer"
 affiliate_disclosure: true
 faqs:

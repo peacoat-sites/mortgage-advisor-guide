@@ -6,7 +6,7 @@ draft: true
 description: "Discover how a short sale affects your mortgage, credit score, and future home buying ability, plus tips to recover and qualify for a new loan sooner."
 image: "/img/heroes/7578894.jpg"
 categories: ["Hardship Options"]
-tags: ["short", "sale", "mortgage", "impact"]
+tags: ["foreclosure", "credit score"]
 slug: "short-sale-mortgage-impact"
 affiliate_disclosure: true
 author: "Ethan Chen"

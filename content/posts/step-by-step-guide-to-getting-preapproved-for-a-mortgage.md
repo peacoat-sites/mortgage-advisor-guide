@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to get preapproved for a mortgage with our step by step guide. Discover what lenders look for, documents needed, and tips to boost your approval odds."
 image: "/img/heroes/29899813.jpg"
 categories: ["Getting Started"]
-tags: ["step", "step", "guide", "getting", "preapproved"]
+tags: ["mortgage approval", "credit score"]
 slug: "step-by-step-guide-to-getting-preapproved-for-a-mortgage"
 affiliate_disclosure: true
 faqs:

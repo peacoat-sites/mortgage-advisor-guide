@@ -5,7 +5,7 @@ draft: false
 description: "Learn what a USDA rural development home loan is, how it works, and whether you qualify based on income, location, and credit requirements."
 image: "/img/heroes/17645479.jpg"
 categories: ["Loan Types"]
-tags: ["what", "usda", "rural", "development", "home"]
+tags: ["usda loans", "mortgage approval"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

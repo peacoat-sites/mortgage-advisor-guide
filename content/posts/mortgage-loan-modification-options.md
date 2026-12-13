@@ -5,7 +5,7 @@ draft: false
 description: "Explore mortgage loan modification options to lower your monthly payments, reduce interest rates, and avoid foreclosure. Find the right solution to keep your ho"
 image: "/img/heroes/7841424.jpg"
 categories: ["Hardship Options"]
-tags: ["mortgage", "loan", "modification", "options"]
+tags: ["foreclosure", "mortgage rates", "refinancing"]
 slug: "mortgage-loan-modification-options"
 affiliate_disclosure: true
 faqs:

@@ -7,7 +7,7 @@ draft: true
 description: "Learn how paying extra on your mortgage reduces interest, builds equity faster, and shortens your loan term. Explore the real financial benefits."
 image: "/img/heroes/7731330.jpg"
 categories: ["Payments"]
-tags: ["paying", "extra", "mortgage", "benefits"]
+tags: ["mortgage payoff", "mortgage rates"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

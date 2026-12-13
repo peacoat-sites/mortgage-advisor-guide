@@ -5,7 +5,7 @@ draft: false
 description: "Learn how Federal Reserve interest rate decisions directly impact mortgage rates, affecting home affordability and borrowing costs for homebuyers."
 image: "/img/heroes/36675777.jpg"
 categories: ["Rates"]
-tags: ["mortgage", "rates", "affected", "federal", "reserve"]
+tags: ["federal reserve", "mortgage rates"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

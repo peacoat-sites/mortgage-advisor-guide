@@ -6,7 +6,7 @@ draft: true
 description: "First-time homebuyer programs offer down payment assistance, low-interest loans, and tax credits to help new buyers afford their first home affordably."
 image: "/img/heroes/7489099.jpg"
 categories: ["Getting Started"]
-tags: ["first-time", "homebuyer", "programs"]
+tags: ["first-time buyers", "down payment"]
 slug: "first-time-homebuyer-programs"
 affiliate_disclosure: true
 faqs:

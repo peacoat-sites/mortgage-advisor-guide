@@ -6,7 +6,7 @@ draft: true
 description: "Use our mortgage payoff calculator to see how extra payments reduce your loan term and interest costs. Enter your balance, rate, and payment to get started."
 image: "/img/heroes/7821546.jpg"
 categories: ["Payments"]
-tags: ["mortgage", "payoff", "calculator"]
+tags: ["mortgage payoff", "mortgage rates"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

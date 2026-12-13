@@ -7,7 +7,7 @@ draft: true
 description: "Mortgage rates reached their highest level in a year. Discover whether now is still the right time to buy a home this August and what experts recommend."
 image: "/img/heroes/8293650.jpg"
 categories: ["trending"]
-tags: ["rates", "year", "high:", "should", "still"]
+tags: ["mortgage rates", "first-time buyers"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

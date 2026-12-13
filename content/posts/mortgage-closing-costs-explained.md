@@ -7,7 +7,7 @@ draft: true
 description: "Learn what mortgage closing costs are, how much to expect, and which fees are negotiable. Get prepared before you close on your new home and avoid costly surpri"
 image: "/img/heroes/8292839.jpg"
 categories: ["Cost Factors"]
-tags: ["mortgage", "closing", "costs", "explained"]
+tags: ["closing costs", "title insurance", "appraisal"]
 slug: "mortgage-closing-costs-explained"
 affiliate_disclosure: true
 faqs:

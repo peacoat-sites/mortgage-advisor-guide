@@ -5,7 +5,7 @@ draft: false
 description: "Learn how high-balance conforming loans let borrowers in high-cost areas finance more with lower rates than jumbo loans while meeting Fannie Mae and Freddie Mac"
 image: "/img/heroes/8293750.jpg"
 categories: ["Loan Types"]
-tags: ["high-balance", "conforming", "loan"]
+tags: ["jumbo loans", "conventional loans"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

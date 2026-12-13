@@ -7,7 +7,7 @@ draft: true
 description: "Learn how self-employed borrowers can qualify for mortgages with 1099 income, including documentation requirements and lender options."
 image: "/img/heroes/6694964.jpg"
 categories: ["Qualification"]
-tags: ["mortgage", "1099", "income"]
+tags: ["self-employed borrowers", "underwriting"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to calculate your home equity by subtracting your mortgage balance from your home's current value, and discover ways to build and use it wisely."
 image: "/img/heroes/8293779.jpg"
 categories: ["Home Equity"]
-tags: ["calculate", "much", "home", "equity", "have"]
+tags: ["home equity", "mortgage payoff"]
 slug: "how-to-calculate-how-much-home-equity-you-have"
 affiliate_disclosure: true
 faqs:

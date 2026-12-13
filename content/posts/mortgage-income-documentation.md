@@ -6,7 +6,7 @@ draft: true
 description: "Learn what mortgage income documentation lenders require, including pay stubs, tax returns, and bank statements, to get approved for a home loan."
 image: "/img/heroes/6928878.jpg"
 categories: ["Qualification"]
-tags: ["mortgage", "income", "documentation"]
+tags: ["mortgage approval", "underwriting"]
 slug: "mortgage-income-documentation"
 affiliate_disclosure: true
 faqs:

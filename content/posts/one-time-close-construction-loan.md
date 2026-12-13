@@ -6,7 +6,7 @@ draft: false
 description: "One-time close construction loans streamline financing by combining construction and permanent mortgages. Learn how to save thousands on closing costs."
 image: "/img/heroes/33405084.jpg"
 categories: ["Loan Types"]
-tags: ["one-time", "close", "construction", "loan"]
+tags: ["construction loans", "closing costs"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

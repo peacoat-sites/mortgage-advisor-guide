@@ -6,7 +6,7 @@ draft: true
 description: "Discover if a reverse mortgage is right for you. Learn how it works, the pros and cons, and what retirees should consider before tapping home equity."
 image: "/img/heroes/8441812.jpg"
 categories: ["Home Equity"]
-tags: ["reverse", "mortgage", "good", "idea", "retirees"]
+tags: ["reverse mortgage", "retirement funds"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

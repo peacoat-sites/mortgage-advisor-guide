@@ -6,7 +6,7 @@ draft: true
 description: "Thinking about refinancing in 2026? Learn when it makes financial sense, how to calculate your break-even point, and whether lower rates could save you money."
 image: "/img/heroes/6120207.jpg"
 categories: ["Refinancing"]
-tags: ["when", "does", "make", "sense", "refinance"]
+tags: ["refinancing", "mortgage rates"]
 slug: "when-does-it-make-sense-to-refinance-your-mortgage-in"
 affiliate_disclosure: true
 faqs:

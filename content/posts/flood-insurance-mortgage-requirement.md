@@ -6,7 +6,7 @@ draft: false
 description: "Learn when lenders require flood insurance, how it protects your mortgage, and what homeowners need to know about mandatory coverage."
 image: "/img/heroes/14823610.jpg"
 categories: ["Cost Factors"]
-tags: ["flood", "insurance", "mortgage", "requirement"]
+tags: ["mortgage insurance", "mortgage approval"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

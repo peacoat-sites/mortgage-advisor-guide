@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to refinance your mortgage step by step. Discover when to refinance, how to compare lenders, and ways to lower your rate and save money long term."
 image: "/img/heroes/8962686.jpg"
 categories: ["Refinancing"]
-tags: ["refinance", "mortgage"]
+tags: ["refinancing", "mortgage rates"]
 slug: "how-to-refinance-mortgage"
 affiliate_disclosure: true
 faqs:

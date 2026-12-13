@@ -5,7 +5,7 @@ draft: false
 description: "Builder Rate Buydowns: How New-Home Buyers Are Beating 7% Rates. Learn strategies to lower your mortgage interest rate and save thousands on your new home purch"
 image: "/img/heroes/33404353.jpg"
 categories: ["trending"]
-tags: ["builder", "rate", "buydowns:", "new-home", "buyers"]
+tags: ["mortgage rates", "closing costs"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

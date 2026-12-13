@@ -6,7 +6,7 @@ draft: true
 description: "Learn how mortgage assumption works, who qualifies, and how buyers can take over a sellers existing loan to potentially secure a lower interest rate."
 image: "/img/heroes/17682883.jpg"
 categories: ["Loan Types"]
-tags: ["mortgage", "assumption", "explained"]
+tags: ["mortgage rates", "seller financing", "mortgage approval"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

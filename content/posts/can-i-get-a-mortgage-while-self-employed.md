@@ -7,7 +7,7 @@ draft: true
 description: "Self-employed borrowers can qualify for a mortgage. Learn what lenders check, from credit scores to income docs, and how to boost your approval odds."
 image: "/img/heroes/6919716.jpg"
 categories: ["Qualification"]
-tags: ["mortgage", "while", "self", "employed"]
+tags: ["self-employed borrowers", "credit score"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

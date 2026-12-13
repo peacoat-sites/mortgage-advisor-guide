@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best mortgage lenders for first time home buyers in 2026. Compare rates, loan options, and lender benefits to find your perfect home loan today."
 image: "/img/heroes/8292854.jpg"
 categories: ["Rates"]
-tags: ["best", "mortgage", "lenders", "first", "time"]
+tags: ["first-time buyers", "mortgage rates"]
 slug: "best-mortgage-lenders-for-first-time-home-buyers"
 affiliate_disclosure: true
 faqs:

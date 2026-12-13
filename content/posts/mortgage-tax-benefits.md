@@ -5,7 +5,7 @@ draft: false
 description: "Discover key mortgage tax benefits including interest deductions, points, and PMI. Learn how homeownership can reduce your tax bill and save you money."
 image: "/img/heroes/7821671.jpg"
 categories: ["Taxes"]
-tags: ["mortgage", "benefits"]
+tags: ["tax deductions", "mortgage insurance"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

@@ -7,7 +7,7 @@ draft: true
 description: "Learn how homeownership impacts your taxes, including deductions, credits, and filing changes when you purchase a house."
 image: "/img/heroes/7821543.jpg"
 categories: ["Taxes"]
-tags: ["does", "buying", "house", "affect", "your"]
+tags: ["tax deductions", "first-time buyers"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

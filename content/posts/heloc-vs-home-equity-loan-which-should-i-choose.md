@@ -5,7 +5,7 @@ draft: false
 description: "Trying to choose between a HELOC and a home equity loan? Compare rates, flexibility, and repayment terms to find the best option for your financial needs."
 image: "/img/heroes/15208159.jpg"
 categories: ["Home Equity"]
-tags: ["heloc", "home", "equity", "loan", "which"]
+tags: ["heloc", "home equity"]
 slug: "heloc-vs-home-equity-loan-which-should-i-choose"
 affiliate_disclosure: true
 faqs:

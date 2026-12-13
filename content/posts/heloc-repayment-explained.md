@@ -6,7 +6,7 @@ draft: true
 description: "Learn how HELOC repayment works, including draw and repayment periods, monthly payment calculations, and tips to manage your home equity line of credit effectiv"
 image: "/img/heroes/4792483.jpg"
 categories: ["Home Equity"]
-tags: ["HELOC", "repayment", "explained"]
+tags: ["heloc", "home equity"]
 slug: "heloc-repayment-explained"
 affiliate_disclosure: true
 faqs:

@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to rebuild credit and qualify for a mortgage after bankruptcy. Discover timing requirements, lender options, and steps to improve your application."
 image: "/img/heroes/8303380.jpg"
 categories: ["Qualification"]
-tags: ["mortgage", "after", "bankruptcy"]
+tags: ["credit score", "mortgage approval"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn about conventional loan requirements including credit scores, down payments, debt-to-income ratios, and income verification to qualify for the best mortga"
 image: "/img/heroes/5816297.jpg"
 categories: ["Loan Types"]
-tags: ["conventional", "loan", "requirements"]
+tags: ["conventional loans", "debt-to-income", "credit score"]
 slug: "conventional-loan-requirements"
 affiliate_disclosure: true
 faqs:

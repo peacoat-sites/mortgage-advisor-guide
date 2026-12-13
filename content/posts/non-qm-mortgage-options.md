@@ -6,7 +6,7 @@ draft: true
 description: "Explore non-QM mortgage options for self-employed borrowers, investors, and those with unique financial profiles who don't qualify for conventional home loans."
 image: "/img/heroes/8292844.jpg"
 categories: ["Loan Types"]
-tags: ["non-QM", "mortgage", "options"]
+tags: ["self-employed borrowers", "investment property", "conventional loans"]
 slug: "non-qm-mortgage-options"
 affiliate_disclosure: true
 faqs:

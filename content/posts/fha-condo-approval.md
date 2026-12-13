@@ -6,7 +6,7 @@ draft: true
 description: "Learn how FHA condo approval works, why it matters for buyers and sellers, and how to check if a condo project meets FHA lending requirements."
 image: "/img/heroes/35707770.jpg"
 categories: ["Loan Types"]
-tags: ["condo", "approval"]
+tags: ["condo financing", "fha loans"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

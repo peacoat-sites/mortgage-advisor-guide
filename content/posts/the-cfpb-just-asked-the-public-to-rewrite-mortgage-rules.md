@@ -6,7 +6,7 @@ draft: true
 description: "The CFPB is seeking public input to reshape mortgage regulations. Learn what changes are being proposed and how they could affect borrowers and lenders."
 image: "/img/heroes/34135038.jpg"
 categories: ["trending"]
-tags: ["cfpb", "just", "asked", "public", "rewrite"]
+tags: ["federal regulations", "mortgage approval"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

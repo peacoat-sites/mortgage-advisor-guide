@@ -5,7 +5,7 @@ draft: false
 description: "Get approved for a mortgage as a self-employed borrower. Learn about income documentation, credit requirements, and lender options to secure your home loan."
 image: "/img/heroes/7111544.jpg"
 categories: ["Qualification"]
-tags: ["mortgage", "self-employed", "borrowers"]
+tags: ["self-employed borrowers", "mortgage approval", "credit score"]
 slug: "mortgage-for-self-employed-borrowers"
 affiliate_disclosure: true
 faqs:

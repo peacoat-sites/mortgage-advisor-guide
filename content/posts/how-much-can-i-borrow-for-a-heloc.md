@@ -5,7 +5,7 @@ draft: false
 description: "Learn how lenders calculate your HELOC borrowing limit, what factors affect your approval amount, and strategies to maximize your available credit."
 image: "/img/heroes/7821726.jpg"
 categories: ["Home Equity"]
-tags: ["much", "borrow", "heloc"]
+tags: ["heloc", "home equity"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

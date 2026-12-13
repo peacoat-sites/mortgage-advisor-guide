@@ -5,7 +5,7 @@ draft: false
 description: "Learn how a deed in lieu of foreclosure works, its pros and cons, and whether signing over your home to your lender is the right option for you."
 image: "/img/heroes/7735632.jpg"
 categories: ["Hardship Options"]
-tags: ["deed", "lieu", "mortgage"]
+tags: ["foreclosure", "mortgage payoff"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

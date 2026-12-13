@@ -5,7 +5,7 @@ draft: false
 description: "Explore refinancing options for homeowners with poor credit. Learn what lenders offer FHA loans and alternative programs to lower your rate."
 image: "/img/heroes/7735632.jpg"
 categories: ["Refinancing"]
-tags: ["credit", "mortgage", "refinance"]
+tags: ["refinancing", "credit score", "fha loans"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

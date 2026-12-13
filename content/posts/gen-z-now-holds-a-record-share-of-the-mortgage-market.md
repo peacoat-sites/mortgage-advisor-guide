@@ -7,7 +7,7 @@ draft: true
 description: "Gen Z is entering the mortgage market at record levels. Discover why younger buyers are purchasing homes and what this means for real estate trends."
 image: "/img/heroes/7579001.jpg"
 categories: ["trending"]
-tags: ["holds", "record", "share", "mortgage", "market"]
+tags: ["first-time buyers", "mortgage rates"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

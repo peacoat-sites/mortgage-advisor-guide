@@ -5,7 +5,7 @@ draft: false
 description: "A portfolio loan mortgage stays with the lender instead of being sold. Learn how it works, who qualifies, and when it makes sense for your home purchase."
 image: "/img/heroes/32045967.jpg"
 categories: ["Loan Types"]
-tags: ["portfolio", "loan", "mortgage"]
+tags: ["mortgage approval", "conventional loans"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

@@ -7,7 +7,7 @@ draft: true
 description: "Understand how home appraisals work, what appraisers evaluate, and why the appraisal value matters for your mortgage and sale."
 image: "/img/heroes/8482517.jpg"
 categories: ["Getting Started"]
-tags: ["home", "appraisal", "process"]
+tags: ["appraisal", "mortgage approval"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

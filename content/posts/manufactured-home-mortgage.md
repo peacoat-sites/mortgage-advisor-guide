@@ -5,7 +5,7 @@ draft: false
 description: "Learn how manufactured home mortgages work, loan types available, lender requirements, and how to finance your manufactured home purchase with confidence."
 image: "/img/heroes/6048394.jpg"
 categories: ["Loan Types"]
-tags: ["manufactured", "home", "mortgage"]
+tags: ["mortgage approval", "conventional loans"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

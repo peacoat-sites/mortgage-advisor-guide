@@ -6,7 +6,7 @@ draft: true
 description: "Explore whether an adjustable-rate mortgage could save you money today versus locking in a high fixed rate. Learn the risks, benefits, and when an ARM makes sen"
 image: "/img/heroes/7821470.jpg"
 categories: ["trending"]
-tags: ["should", "take", "right", "beat", "high"]
+tags: ["adjustable-rate mortgages", "mortgage rates"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

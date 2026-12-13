@@ -5,7 +5,7 @@ draft: false
 description: "Learn what typical closing costs home buyers can expect, including loan fees, appraisals, and title insurance, usually totaling 2 to 5 percent of the home price"
 image: "/img/heroes/33008583.jpg"
 categories: ["Closing"]
-tags: ["what", "typical", "closing", "costs", "home"]
+tags: ["closing costs", "appraisal", "title insurance"]
 slug: "what-are-typical-closing-costs-for-a-home-buyer"
 affiliate_disclosure: true
 faqs:

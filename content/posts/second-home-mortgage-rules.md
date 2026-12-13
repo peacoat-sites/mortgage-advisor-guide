@@ -5,7 +5,7 @@ draft: false
 description: "Learn how second home mortgages differ from primary residence loans, including down payment requirements, interest rates, and qualification rules."
 image: "/img/heroes/29334712.jpg"
 categories: ["Loan Types"]
-tags: ["second", "home", "mortgage", "rules"]
+tags: ["down payment", "mortgage rates", "mortgage approval"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how bridge loans help you buy a new home before selling your current one. Understand costs, pros, cons, and when this financing option makes sense."
 image: "/img/heroes/7937316.jpg"
 categories: ["Loan Types"]
-tags: ["bridge", "loan", "home", "purchase"]
+tags: ["home equity", "mortgage approval"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

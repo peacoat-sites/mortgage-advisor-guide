@@ -5,7 +5,7 @@ draft: false
 description: "Get your home loan application approved faster with our complete checklist. Learn what documents and information lenders require before you apply."
 image: "/img/heroes/7979428.jpg"
 categories: ["Getting Started"]
-tags: ["home", "loan", "application", "checklist"]
+tags: ["mortgage approval", "underwriting"]
 slug: "home-loan-application-checklist"
 affiliate_disclosure: true
 faqs:

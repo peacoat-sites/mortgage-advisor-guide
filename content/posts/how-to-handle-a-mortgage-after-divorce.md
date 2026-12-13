@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to handle mortgage payments and ownership after divorce, including refinancing options and legal considerations for both spouses."
 image: "/img/heroes/7641834.jpg"
 categories: ["Hardship Options"]
-tags: ["handle", "mortgage", "after", "divorce"]
+tags: ["refinancing", "mortgage payoff"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

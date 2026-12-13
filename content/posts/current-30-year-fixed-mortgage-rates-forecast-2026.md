@@ -5,7 +5,7 @@ draft: false
 description: "Explore the latest 30-year fixed mortgage rate trends and expert forecasts for 2026. Learn what to expect and how to plan your home purchase or refinance strate"
 image: "/img/heroes/30139610.jpg"
 categories: ["Rates"]
-tags: ["current", "year", "fixed", "mortgage", "rates"]
+tags: ["mortgage rates", "refinancing"]
 slug: "current-30-year-fixed-mortgage-rates-forecast"
 affiliate_disclosure: true
 faqs:

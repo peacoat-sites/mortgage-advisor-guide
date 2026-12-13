@@ -6,7 +6,7 @@ draft: true
 description: "Get approved for your mortgage faster. Learn the typical timeline from application to closing, key milestones, and how to speed up the process."
 image: "/img/heroes/8962683.jpg"
 categories: ["Getting Started"]
-tags: ["mortgage", "approval", "timeline"]
+tags: ["mortgage approval", "underwriting"]
 slug: "mortgage-approval-timeline"
 affiliate_disclosure: true
 faqs:

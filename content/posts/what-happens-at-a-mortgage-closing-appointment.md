@@ -5,7 +5,7 @@ draft: false
 description: "Learn what to expect at mortgage closing: documents you'll sign, costs to review, final walkthrough details, and how long the process takes."
 image: "/img/heroes/23224993.jpg"
 categories: ["Closing"]
-tags: ["what", "happens", "mortgage", "closing", "appointment"]
+tags: ["closing costs", "escrow"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn which federal laws protect borrowers from mortgage discrimination, what constitutes illegal lending practices, and how to file a complaint."
 image: "/img/heroes/8068759.jpg"
 categories: ["Getting Started"]
-tags: ["mortgage", "discrimination", "laws"]
+tags: ["federal regulations", "mortgage approval"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

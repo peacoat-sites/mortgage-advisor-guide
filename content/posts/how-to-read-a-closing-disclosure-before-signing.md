@@ -6,7 +6,7 @@ draft: false
 description: "Learn what to look for on your closing disclosure form and catch errors before you sign. Key figures and terms explained."
 image: "/img/heroes/7821674.jpg"
 categories: ["Closing"]
-tags: ["read", "closing", "disclosure", "before", "signing"]
+tags: ["closing costs", "escrow"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

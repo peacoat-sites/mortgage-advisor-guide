@@ -6,7 +6,7 @@ draft: true
 description: "Find out how much house you can afford based on your income, debt, and down payment. Use our tips and tools to set a realistic homebuying budget today."
 image: "/img/heroes/15409440.jpg"
 categories: ["Getting Started"]
-tags: ["much", "house", "afford"]
+tags: ["debt-to-income", "down payment"]
 slug: "how-much-house-can-i-afford"
 affiliate_disclosure: true
 faqs:

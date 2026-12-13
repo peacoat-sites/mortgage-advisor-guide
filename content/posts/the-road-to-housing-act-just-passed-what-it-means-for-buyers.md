@@ -5,7 +5,7 @@ draft: false
 description: "Discover what the ROAD to Housing Act means for homebuyers. Learn how this new legislation could impact affordability, availability, and your path to owning a h"
 image: "/img/heroes/7579201.jpg"
 categories: ["trending"]
-tags: ["road", "housing", "just", "passed:", "what"]
+tags: ["federal regulations", "first-time buyers"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

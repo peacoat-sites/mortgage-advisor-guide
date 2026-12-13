@@ -6,7 +6,7 @@ draft: false
 description: "Learn how mortgage points work, when $2,000-$8,000 in upfront costs make sense, and if paying points actually saves you money long-term."
 image: "/img/heroes/20251480.jpg"
 categories: ["Taxes"]
-tags: ["points", "deduction", "mortgage"]
+tags: ["tax deductions", "closing costs", "mortgage rates"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn what PMI is, why lenders require it, how much it costs, and when you can cancel it to stop paying private mortgage insurance on your home loan."
 image: "/img/heroes/32641816.jpg"
 categories: ["Cost Factors"]
-tags: ["explained", "mortgage"]
+tags: ["mortgage insurance", "down payment"]
 slug: "pmi-explained-mortgage"
 affiliate_disclosure: true
 faqs:

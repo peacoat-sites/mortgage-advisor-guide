@@ -6,7 +6,7 @@ draft: false
 description: "Discover the key factors mortgage underwriters evaluate, from income and credit to assets and property value, so you can get approved with confidence."
 image: "/img/heroes/8292888.jpg"
 categories: ["Underwriting"]
-tags: ["what", "mortgage", "underwriters", "look"]
+tags: ["underwriting", "mortgage approval", "credit score"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

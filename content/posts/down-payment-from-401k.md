@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to use your 401(k) for a down payment, including rules, taxes, and whether it makes financial sense."
 image: "/img/heroes/7937682.jpg"
 categories: ["Getting Started"]
-tags: ["down", "payment", "from", "401k"]
+tags: ["retirement funds", "down payment", "tax deductions"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

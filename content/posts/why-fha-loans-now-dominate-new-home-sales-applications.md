@@ -5,7 +5,7 @@ draft: false
 description: "FHA loans drive new-home sales as buyers seek lower down payments and flexible credit requirements. Discover why they've become the top choice for homebuyers."
 image: "/img/heroes/8293720.jpg"
 categories: ["trending"]
-tags: ["loans", "dominate", "new-home", "sales", "applications"]
+tags: ["fha loans", "down payment"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

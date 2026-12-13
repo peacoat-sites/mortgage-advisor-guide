@@ -7,7 +7,7 @@ draft: true
 description: "Understand mortgage origination fees, how lenders calculate them, and what you're actually paying for when buying a $400,000 home."
 image: "/img/heroes/8292879.jpg"
 categories: ["Cost Factors"]
-tags: ["mortgage", "origination"]
+tags: ["closing costs", "mortgage rates"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

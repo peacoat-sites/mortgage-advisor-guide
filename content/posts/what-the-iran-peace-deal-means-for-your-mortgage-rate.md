@@ -5,7 +5,7 @@ draft: false
 description: "Discover how the Iran peace deal could impact U.S. mortgage rates, inflation, and oil prices, and what homebuyers and homeowners should know right now."
 image: "/img/heroes/29998475.jpg"
 categories: ["trending"]
-tags: ["what", "iran", "peace", "deal", "means"]
+tags: ["mortgage rates", "federal reserve"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

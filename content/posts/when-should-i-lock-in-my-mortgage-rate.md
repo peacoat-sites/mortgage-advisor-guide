@@ -5,7 +5,7 @@ draft: false
 description: "Lock in your mortgage rate when rates are rising, your closing date is set, and you feel financially secure. Learn the best timing strategies to save thousands."
 image: "/img/heroes/8439700.jpg"
 categories: ["Rates"]
-tags: ["when", "should", "lock", "mortgage", "rate"]
+tags: ["rate lock", "mortgage rates"]
 slug: "when-should-i-lock-in-my-mortgage-rate"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Seller financing lets buyers purchase property directly from owners without a bank. Learn how it works, pros and cons, and key contract terms."
 image: "/img/heroes/8293768.jpg"
 categories: ["Loan Types"]
-tags: ["seller", "financing", "explained"]
+tags: ["seller financing", "down payment"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

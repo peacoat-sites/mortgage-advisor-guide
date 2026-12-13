@@ -6,7 +6,7 @@ draft: false
 description: "Find out exactly why your mortgage application was denied and what steps you can take now to fix the problem and get approved."
 image: "/img/heroes/7731323.jpg"
 categories: ["Underwriting"]
-tags: ["mortgage", "application", "denied"]
+tags: ["mortgage approval", "credit score", "underwriting"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

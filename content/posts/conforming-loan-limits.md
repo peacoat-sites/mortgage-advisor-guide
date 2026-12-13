@@ -6,7 +6,7 @@ draft: false
 description: "FHFA's 2027 conforming loan limit is $855,400 in most counties and up to $1,283,100 in high-cost areas. Every high-cost county, multi-unit limits and 2026 figures."
 image: "/img/heroes/8482511.jpg"
 categories: ["Loan Types"]
-tags: ["fhfa", "conforming loan limits", "jumbo loans", "2027"]
+tags: ["conventional loans", "jumbo loans"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

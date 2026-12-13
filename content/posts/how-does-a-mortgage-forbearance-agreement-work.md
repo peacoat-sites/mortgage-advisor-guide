@@ -6,7 +6,7 @@ draft: false
 description: "Learn how mortgage forbearance agreements let you temporarily pause or reduce payments during financial hardship without defaulting on your loan."
 image: "/img/heroes/8293742.jpg"
 categories: ["Hardship Options"]
-tags: ["does", "mortgage", "forbearance", "agreement", "work"]
+tags: ["foreclosure", "federal regulations"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

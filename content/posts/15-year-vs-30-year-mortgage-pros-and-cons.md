@@ -6,7 +6,7 @@ draft: true
 description: "Comparing 15 vs 30 year mortgages? Discover the key pros and cons of each loan term to find the right option for your budget and financial goals."
 image: "/img/heroes/8815849.jpg"
 categories: ["Loan Types"]
-tags: ["year", "year", "mortgage", "pros", "cons"]
+tags: ["mortgage payoff", "conventional loans"]
 slug: "15-year-vs-30-year-mortgage-pros-and-cons"
 affiliate_disclosure: true
 faqs:

@@ -7,7 +7,7 @@ draft: true
 description: "Learn how DSCR loans work, from the 1.20 minimum ratio to qualification requirements. Complete guide for real estate investors."
 image: "/img/heroes/16846525.jpg"
 categories: ["Loan Types"]
-tags: ["dscr", "loan", "explained"]
+tags: ["investment property", "underwriting"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

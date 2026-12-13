@@ -5,7 +5,7 @@ draft: false
 description: "Learn what an escrow balance is, how it's calculated, and why lenders and buyers use it to protect transactions."
 image: "/img/heroes/7821541.jpg"
 categories: ["Getting Started"]
-tags: ["what", "escrow", "balance"]
+tags: ["escrow"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

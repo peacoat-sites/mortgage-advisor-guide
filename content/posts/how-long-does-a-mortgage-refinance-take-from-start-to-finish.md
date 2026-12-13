@@ -5,7 +5,7 @@ draft: false
 description: "Learn how long a mortgage refinance takes from start to finish, including each step of the process and tips to help speed up your closing timeline."
 image: "/img/heroes/8292830.jpg"
 categories: ["Refinancing"]
-tags: ["long", "does", "mortgage", "refinance", "take"]
+tags: ["refinancing", "closing costs"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

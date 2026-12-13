@@ -6,7 +6,7 @@ draft: true
 description: "Compare cash out refinance vs home equity loan to find the best way to tap your home equity. Discover rates, costs, pros and cons to make the right choice."
 image: "/img/heroes/7578864.jpg"
 categories: ["Refinancing"]
-tags: ["cash", "refinance", "home", "equity", "loan"]
+tags: ["home equity", "refinancing"]
 slug: "cash-out-refinance-vs-home-equity-loan-comparison"
 affiliate_disclosure: true
 faqs:

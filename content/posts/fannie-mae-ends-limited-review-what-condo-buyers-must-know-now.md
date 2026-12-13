@@ -6,7 +6,7 @@ draft: true
 description: "Fannie Mae ends limited review for condos. Learn what this means for condo buyers, financing options, and the impact on your home purchase today."
 image: "/img/heroes/8292895.jpg"
 categories: ["trending"]
-tags: ["fannie", "ends", "limited", "review:", "what"]
+tags: ["condo financing", "underwriting"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

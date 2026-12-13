@@ -6,7 +6,7 @@ draft: true
 description: "Discover your options when a home appraisal comes in low. Learn how to renegotiate, appeal, or secure alternative mortgage solutions to keep your purchase on tr"
 image: "/img/heroes/8293664.jpg"
 categories: ["Getting Started"]
-tags: ["appraisal", "mortgage", "options"]
+tags: ["appraisal", "down payment"]
 slug: "low-appraisal-mortgage-options"
 affiliate_disclosure: true
 faqs:

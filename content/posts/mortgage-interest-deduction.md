@@ -6,7 +6,7 @@ draft: false
 description: "Learn how the mortgage interest deduction works, current $750,000 cap, and what changes arrive in 2026 for homeowners."
 image: "/img/heroes/23224993.jpg"
 categories: ["Taxes"]
-tags: ["mortgage", "interest", "deduction"]
+tags: ["tax deductions", "federal regulations"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

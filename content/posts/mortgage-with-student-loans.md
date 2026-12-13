@@ -5,7 +5,7 @@ draft: false
 description: "Struggling to get a mortgage with student loans? Learn how lenders assess your debt, tips to boost approval odds, and how to buy a home despite student debt."
 image: "/img/heroes/8292840.jpg"
 categories: ["Qualification"]
-tags: ["mortgage", "with", "student", "loans"]
+tags: ["debt-to-income", "mortgage approval"]
 slug: "mortgage-with-student-loans"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Discover how the mortgage underwriting process works, from application to approval. Learn about credit checks, documentation, and timeline expectations."
 image: "/img/heroes/5849563.jpg"
 categories: ["Getting Started"]
-tags: ["mortgage", "underwriting", "process"]
+tags: ["underwriting", "mortgage approval", "credit score"]
 slug: "mortgage-underwriting-process"
 affiliate_disclosure: true
 faqs:

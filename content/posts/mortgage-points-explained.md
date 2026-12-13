@@ -6,7 +6,7 @@ draft: true
 description: "Lower your interest rate by paying mortgage points upfront. Learn how points work, calculate savings, and decide if they're right for your home loan."
 image: "/img/heroes/6963924.jpg"
 categories: ["Cost Factors"]
-tags: ["mortgage", "points", "explained"]
+tags: ["mortgage rates", "closing costs"]
 slug: "mortgage-points-explained"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Calculate your home loan refinance break even point instantly. See how long until savings offset closing costs and decide if refinancing makes financial sense."
 image: "/img/heroes/7578909.jpg"
 categories: ["Refinancing"]
-tags: ["break", "even", "point", "calculator", "refinancing"]
+tags: ["refinancing", "closing costs"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

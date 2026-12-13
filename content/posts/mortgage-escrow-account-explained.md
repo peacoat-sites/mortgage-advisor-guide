@@ -5,7 +5,7 @@ draft: false
 description: "Learn what a mortgage escrow account is, how it works, and why lenders require it. Discover how escrow manages your property taxes and insurance payments."
 image: "/img/heroes/7821476.jpg"
 categories: ["Cost Factors"]
-tags: ["mortgage", "escrow", "account", "explained"]
+tags: ["escrow", "mortgage insurance"]
 slug: "mortgage-escrow-account-explained"
 affiliate_disclosure: true
 faqs:

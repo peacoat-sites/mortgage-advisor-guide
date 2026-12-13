@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to set up biweekly mortgage payments, save thousands in interest, and pay off your home years earlier with this simple step-by-step guide."
 image: "/img/heroes/760710.jpg"
 categories: ["Payments"]
-tags: ["biweekly", "mortgage", "payments", "faster"]
+tags: ["mortgage payoff", "mortgage rates"]
 slug: "how-to-set-up-biweekly-mortgage-payments-to-pay-off-faster"
 affiliate_disclosure: true
 faqs:

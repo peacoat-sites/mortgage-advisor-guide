@@ -5,7 +5,7 @@ draft: false
 description: "Discover FHA loan requirements, credit score minimums, down payment options, and key benefits to help first-time homebuyers qualify for affordable mortgage fina"
 image: "/img/heroes/3760067.jpg"
 categories: ["Loan Types"]
-tags: ["loan", "requirements", "benefits"]
+tags: ["fha loans", "down payment", "credit score"]
 slug: "fha-loan-requirements-and-benefits"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Learn how cash-out refinancing works, when it makes sense, and its pros and cons. Refinance your mortgage to access home equity and get cash today."
 image: "/img/heroes/7680324.jpg"
 categories: ["Refinancing"]
-tags: ["cash-out", "refinance", "explained"]
+tags: ["refinancing", "home equity"]
 slug: "cash-out-refinance-explained"
 affiliate_disclosure: true
 faqs:

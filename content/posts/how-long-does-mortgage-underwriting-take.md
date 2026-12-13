@@ -6,7 +6,7 @@ draft: false
 description: "Discover what happens during mortgage underwriting and why the process typically takes 43 days. Learn timelines and how to speed things up."
 image: "/img/heroes/7731402.jpg"
 categories: ["Underwriting"]
-tags: ["long", "does", "mortgage", "underwriting", "take"]
+tags: ["underwriting", "mortgage approval"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

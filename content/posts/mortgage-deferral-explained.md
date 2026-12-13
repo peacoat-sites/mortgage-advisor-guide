@@ -7,7 +7,7 @@ draft: true
 description: "Understand mortgage deferral: how it works, who qualifies, and what happens to your $380,000 loan when payments are paused."
 image: "/img/heroes/8292879.jpg"
 categories: ["Hardship Options"]
-tags: ["mortgage", "deferral", "explained"]
+tags: ["foreclosure", "mortgage payoff"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

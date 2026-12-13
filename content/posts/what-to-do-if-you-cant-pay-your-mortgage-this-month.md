@@ -6,7 +6,7 @@ draft: true
 description: "Struggling to pay your mortgage this month? Discover urgent steps to take, from contacting your lender to exploring forbearance options and avoiding foreclosure"
 image: "/img/heroes/34975557.jpg"
 categories: ["Hardship Options"]
-tags: ["what", "cant", "your", "mortgage", "this"]
+tags: ["foreclosure", "mortgage payoff"]
 slug: "what-to-do-if-you-cant-pay-your-mortgage-this-month"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "A December Fed rate hike appears probable. Learn what homebuyers should do now to protect themselves and make informed decisions before rates potentially rise f"
 image: "/img/heroes/7937316.jpg"
 categories: ["trending"]
-tags: ["december", "hike", "looks", "likely:", "what"]
+tags: ["federal reserve", "mortgage rates"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

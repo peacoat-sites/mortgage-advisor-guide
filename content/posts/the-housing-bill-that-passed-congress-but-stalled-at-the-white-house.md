@@ -8,7 +8,7 @@ description: "Here is a meta description within the 140-155 character range:
 Learn why a landmark housing bill passed by Congress never became law and what its stalling at t"
 image: "/img/heroes/12446594.jpg"
 categories: ["trending"]
-tags: ["housing", "bill", "that", "passed", "congress"]
+tags: ["federal regulations", "first-time buyers"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

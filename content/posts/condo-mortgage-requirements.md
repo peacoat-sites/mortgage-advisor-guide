@@ -6,7 +6,7 @@ draft: false
 description: "Learn what lenders require to approve a condo mortgage, including documentation, property standards, and approval timelines."
 image: "/img/heroes/221506.jpg"
 categories: ["Loan Types"]
-tags: ["condo", "mortgage", "requirements"]
+tags: ["condo financing", "underwriting"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

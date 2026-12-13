@@ -6,7 +6,7 @@ draft: true
 description: "Learn your options to avoid foreclosure when behind on payments. Explore loan modifications, repayment plans, refinancing, and more to save your home today."
 image: "/img/heroes/11723944.jpg"
 categories: ["Hardship Options"]
-tags: ["options", "avoid", "foreclosure", "when", "behind"]
+tags: ["foreclosure", "refinancing"]
 slug: "options-to-avoid-foreclosure-when-behind-on-payments"
 affiliate_disclosure: true
 faqs:

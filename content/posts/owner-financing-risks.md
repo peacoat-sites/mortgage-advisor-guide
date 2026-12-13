@@ -7,7 +7,7 @@ draft: true
 description: "Owner financing can bypass banks but carries significant risks. Learn what protections buyers and sellers need before signing."
 image: "/img/heroes/8292854.jpg"
 categories: ["Loan Types"]
-tags: ["owner", "financing", "risks"]
+tags: ["seller financing", "title insurance"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

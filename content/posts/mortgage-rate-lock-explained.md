@@ -6,7 +6,7 @@ draft: true
 description: "Lock in your mortgage rate and protect yourself from rate increases. Learn how rate locks work, their benefits, costs, and what to consider before locking."
 image: "/img/heroes/7647218.jpg"
 categories: ["Rates"]
-tags: ["mortgage", "rate", "lock", "explained"]
+tags: ["rate lock", "mortgage rates"]
 slug: "mortgage-rate-lock-explained"
 affiliate_disclosure: true
 faqs:

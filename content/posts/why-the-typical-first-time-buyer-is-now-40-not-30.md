@@ -5,7 +5,7 @@ draft: false
 description: "First-time homebuyers are getting older. Discover why the average age has shifted from 30 to 40, exploring affordability challenges, student debt, and market tr"
 image: "/img/heroes/4246012.jpg"
 categories: ["trending"]
-tags: ["typical", "first-time", "buyer"]
+tags: ["first-time buyers", "down payment"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

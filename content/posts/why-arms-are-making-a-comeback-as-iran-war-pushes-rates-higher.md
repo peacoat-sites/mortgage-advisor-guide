@@ -7,7 +7,7 @@ draft: true
 description: "Why ARMs Are Making a Comeback as Iran War Pushes Rates Higher. Discover how geopolitical tensions drive mortgage rate increases and ARM popularity."
 image: "/img/heroes/8292793.jpg"
 categories: ["trending"]
-tags: ["arms", "making", "comeback", "iran", "pushes"]
+tags: ["adjustable-rate mortgages", "mortgage rates"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

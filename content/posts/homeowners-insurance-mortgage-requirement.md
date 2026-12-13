@@ -5,7 +5,7 @@ draft: false
 description: "Discover why lenders require homeowners insurance as a mortgage condition, what coverage you need, and how to meet this requirement to protect your home and loa"
 image: "/img/heroes/7579046.jpg"
 categories: ["Cost Factors"]
-tags: ["homeowners", "insurance", "mortgage", "requirement"]
+tags: ["mortgage insurance", "escrow"]
 slug: "homeowners-insurance-mortgage-requirement"
 affiliate_disclosure: true
 faqs:

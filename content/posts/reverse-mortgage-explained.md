@@ -6,7 +6,7 @@ draft: true
 description: "Discover how a reverse mortgage works, who qualifies, and the pros and cons. Learn if tapping your home equity in retirement is the right financial move for you"
 image: "/img/heroes/8470803.jpg"
 categories: ["Loan Types"]
-tags: ["reverse", "mortgage", "explained"]
+tags: ["reverse mortgage", "home equity", "retirement funds"]
 slug: "reverse-mortgage-explained"
 affiliate_disclosure: true
 faqs:

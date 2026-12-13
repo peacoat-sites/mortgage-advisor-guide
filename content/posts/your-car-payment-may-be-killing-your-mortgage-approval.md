@@ -6,7 +6,7 @@ draft: true
 description: "Your car payment might be preventing mortgage approval. Learn how auto loans affect your debt-to-income ratio and what lenders consider when reviewing applicati"
 image: "/img/heroes/32045959.jpg"
 categories: ["trending"]
-tags: ["your", "payment", "killing", "your", "mortgage"]
+tags: ["debt-to-income", "mortgage approval"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

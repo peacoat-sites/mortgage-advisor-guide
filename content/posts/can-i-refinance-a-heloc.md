@@ -5,7 +5,7 @@ draft: false
 description: "Learn whether you can refinance a HELOC, your refinancing options, and how to determine if it's the right move for your finances."
 image: "/img/heroes/7821475.jpg"
 categories: ["Home Equity"]
-tags: ["refinance", "heloc"]
+tags: ["heloc", "refinancing"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

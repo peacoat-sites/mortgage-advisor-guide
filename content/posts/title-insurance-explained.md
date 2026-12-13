@@ -6,7 +6,7 @@ draft: true
 description: "Learn what title insurance is, how it protects homebuyers and lenders from ownership disputes, and why it's an essential part of any real estate transaction."
 image: "/img/heroes/7736032.jpg"
 categories: ["Closing"]
-tags: ["title", "insurance", "explained"]
+tags: ["title insurance", "closing costs"]
 slug: "title-insurance-explained"
 affiliate_disclosure: true
 faqs:

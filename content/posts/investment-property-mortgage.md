@@ -5,7 +5,7 @@ draft: false
 description: "Learn how investment property mortgages work, compare loan types, down payment requirements, and get tips to secure the best rate for your rental property."
 image: "/img/heroes/29799518.jpg"
 categories: ["Loan Types"]
-tags: ["investment", "property", "mortgage"]
+tags: ["investment property", "down payment"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

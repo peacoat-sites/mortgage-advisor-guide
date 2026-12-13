@@ -5,7 +5,7 @@ draft: false
 description: "HUD has updated 14 FHA mortgage rules, impacting homebuyers nationwide. Learn what these changes mean for your loan eligibility, down payments, and approval pro"
 image: "/img/heroes/7734569.jpg"
 categories: ["trending"]
-tags: ["just", "changed", "mortgage", "rules.", "here"]
+tags: ["fha loans", "federal regulations"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

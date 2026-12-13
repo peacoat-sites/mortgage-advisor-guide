@@ -9,7 +9,7 @@ categories: ["Rates"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"
-tags: ["mortgage rates", "30-year fixed", "15-year fixed", "federal reserve"]
+tags: ["mortgage rates", "federal reserve"]
 lastmod: 2026-07-08
 author_bio: "Jennifer Walsh is the byline used at Mortgage Advisor Guide for articles on the mortgage process and what underwriters look at. It is a pen name, not a loan officer or underwriter; how articles are researched and checked is explained in our editorial standards."
 ---

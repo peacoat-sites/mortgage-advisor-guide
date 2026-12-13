@@ -7,7 +7,7 @@ draft: true
 description: "Learn how financing contingencies work in real estate deals. Understand your options, timelines, and how to protect your down payment."
 image: "/img/heroes/8292847.jpg"
 categories: ["Getting Started"]
-tags: ["financing", "contingency", "real", "estate"]
+tags: ["mortgage approval", "down payment"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

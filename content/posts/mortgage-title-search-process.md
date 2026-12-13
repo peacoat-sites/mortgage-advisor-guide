@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the mortgage title search process works, why it matters when buying a home, and how it protects you from hidden liens, ownership disputes, and legal i"
 image: "/img/heroes/8730012.jpg"
 categories: ["Closing"]
-tags: ["mortgage", "title", "search", "process"]
+tags: ["title insurance", "closing costs"]
 slug: "mortgage-title-search-process"
 affiliate_disclosure: true
 faqs:

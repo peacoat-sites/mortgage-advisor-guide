@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to qualify for a home loan with bad credit. Explore tips on improving your score, loan options, down payments, and lenders who work with bad credit bo"
 image: "/img/heroes/16600135.jpg"
 categories: ["Qualification"]
-tags: ["qualify", "home", "loan", "with", "credit"]
+tags: ["credit score", "fha loans"]
 slug: "how-to-qualify-for-a-home-loan-with-bad-credit"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to use home equity to fund renovations, boost property value, and choose the best loan option for your next home improvement project."
 image: "/img/heroes/7601075.jpg"
 categories: ["Home Equity"]
-tags: ["home", "equity", "renovations"]
+tags: ["home equity", "heloc"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

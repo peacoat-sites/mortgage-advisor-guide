@@ -6,7 +6,7 @@ draft: true
 description: "Learn how down payment assistance programs can help you buy a home with grants, loans, and subsidies. Find programs near you and qualify for homeownership today"
 image: "/img/heroes/3943730.jpg"
 categories: ["Getting Started"]
-tags: ["down", "payment", "assistance", "programs"]
+tags: ["down payment", "first-time buyers"]
 slug: "down-payment-assistance-programs"
 affiliate_disclosure: true
 faqs:

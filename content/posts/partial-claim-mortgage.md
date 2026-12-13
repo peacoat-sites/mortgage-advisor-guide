@@ -6,7 +6,7 @@ draft: true
 description: "A partial claim mortgage lets homeowners defer missed payments to avoid foreclosure. Learn how it works, who qualifies, and how to apply today."
 image: "/img/heroes/8293742.jpg"
 categories: ["Hardship Options"]
-tags: ["partial", "claim", "mortgage"]
+tags: ["foreclosure", "fha loans"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

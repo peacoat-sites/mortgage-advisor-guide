@@ -7,7 +7,7 @@ draft: true
 description: "Learn how construction loans work, what the 20% down payment covers, and how to manage draws on a $400,000 build from start to finish."
 image: "/img/heroes/33405084.jpg"
 categories: ["Loan Types"]
-tags: ["construction", "loan", "explained"]
+tags: ["construction loans", "down payment"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

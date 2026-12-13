@@ -6,7 +6,7 @@ draft: true
 description: "Learn how mortgage forbearance affects your credit score, what lenders report to bureaus, and steps to protect your credit during financial hardship."
 image: "/img/heroes/7014464.jpg"
 categories: ["Hardship Options"]
-tags: ["mortgage", "forbearance", "impact", "credit"]
+tags: ["credit score", "foreclosure"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

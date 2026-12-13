@@ -7,7 +7,7 @@ draft: true
 description: "The Federal Reserve meets July 28-29. Learn how their decision on interest rates will impact your mortgage payments and what homebuyers should expect next."
 image: "/img/heroes/29624323.jpg"
 categories: ["trending"]
-tags: ["july", "28-29", "meeting", "what", "means"]
+tags: ["federal reserve", "mortgage rates"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

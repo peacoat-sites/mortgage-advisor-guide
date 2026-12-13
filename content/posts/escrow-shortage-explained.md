@@ -5,7 +5,7 @@ draft: false
 description: "Learn what causes escrow shortages, how lenders calculate them, and your options for handling a sudden payment increase on your mortgage."
 image: "/img/heroes/8296974.jpg"
 categories: ["Cost Factors"]
-tags: ["escrow", "shortage", "explained"]
+tags: ["escrow", "mortgage payoff"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

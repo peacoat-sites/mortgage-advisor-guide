@@ -5,7 +5,7 @@ draft: false
 description: "Explore mortgage down payment options including conventional, FHA, VA, and USDA loans. Learn how much you need and find programs to help you buy your home soone"
 image: "/img/heroes/7680623.jpg"
 categories: ["Getting Started"]
-tags: ["mortgage", "down", "payment", "options"]
+tags: ["down payment", "conventional loans", "fha loans", "first-time buyers"]
 slug: "mortgage-down-payment-options"
 affiliate_disclosure: true
 faqs:

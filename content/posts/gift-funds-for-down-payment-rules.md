@@ -6,7 +6,7 @@ draft: true
 description: "Learn gift fund rules for down payments including who can donate, how to document gifts, and lender requirements to close on your home successfully."
 image: "/img/heroes/27641070.jpg"
 categories: ["Getting Started"]
-tags: ["gift", "funds", "down", "payment", "rules"]
+tags: ["down payment", "mortgage approval"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

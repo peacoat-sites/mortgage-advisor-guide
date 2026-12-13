@@ -6,7 +6,7 @@ draft: true
 description: "Learn how a mortgage recast lowers your monthly payment by re-amortizing your loan after a lump sum payment, without refinancing or changing your rate."
 image: "/img/heroes/11348120.jpg"
 categories: ["Payments"]
-tags: ["mortgage", "recast", "explained"]
+tags: ["mortgage payoff", "refinancing"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

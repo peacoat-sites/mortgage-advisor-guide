@@ -6,7 +6,7 @@ draft: true
 description: "Mortgage origination fees on a 300k loan typically range from 0.5% to 1%, meaning $1,500 to $3,000. Learn what affects these costs and how to negotiate."
 image: "/img/heroes/8293651.jpg"
 categories: ["Cost Factors"]
-tags: ["much", "mortgage", "origination", "fees", "300k"]
+tags: ["closing costs", "mortgage rates"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

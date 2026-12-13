@@ -6,7 +6,7 @@ googlebot_noindex: true
 slug: "fixed-vs-adjustable-rate-mortgage"
 description: "The choice between a fixed and adjustable rate mortgage depends on how long you plan to stay in the home. Here's how to decide."
 categories: ["Loan Types"]
-tags: ["fixed rate mortgage", "adjustable rate mortgage", "ARM", "mortgage rates"]
+tags: ["adjustable-rate mortgages", "mortgage rates"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

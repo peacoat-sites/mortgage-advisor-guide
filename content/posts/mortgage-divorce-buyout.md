@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to buy out your ex-spouse's share of the mortgage and home equity during divorce, including financing options and legal steps."
 image: "/img/heroes/7841838.jpg"
 categories: ["Hardship Options"]
-tags: ["mortgage", "divorce", "buyout"]
+tags: ["home equity", "refinancing"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

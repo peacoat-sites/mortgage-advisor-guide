@@ -6,7 +6,7 @@ draft: true
 description: "Discover what credit score you need for mortgage approval. Learn minimum requirements, how lenders evaluate credit, and tips to improve your score before applyi"
 image: "/img/heroes/6289024.jpg"
 categories: ["Qualification"]
-tags: ["credit", "score", "mortgage", "approval"]
+tags: ["credit score", "mortgage approval"]
 slug: "credit-score-for-mortgage-approval"
 affiliate_disclosure: true
 faqs:

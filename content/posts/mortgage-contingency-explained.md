@@ -5,7 +5,7 @@ draft: false
 description: "Learn what a mortgage contingency is, how it protects homebuyers, and what happens if financing falls through before closing on a house."
 image: "/img/heroes/7731323.jpg"
 categories: ["Getting Started"]
-tags: ["mortgage", "contingency", "explained"]
+tags: ["mortgage approval", "closing costs"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

@@ -6,7 +6,7 @@ draft: true
 description: "Confused about mortgage insurance vs life insurance? Discover the key differences, costs, and which option best protects your family and home in our complete gu"
 image: "/img/heroes/7734651.jpg"
 categories: ["Cost Factors"]
-tags: ["mortgage", "insurance", "life", "insurance"]
+tags: ["mortgage insurance", "mortgage payoff"]
 slug: "mortgage-insurance-vs-life-insurance"
 affiliate_disclosure: true
 faqs:

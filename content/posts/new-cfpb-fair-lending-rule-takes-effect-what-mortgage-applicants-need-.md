@@ -5,7 +5,7 @@ draft: false
 description: "New CFPB fair lending rule now in effect. Learn how it protects mortgage applicants, what changes to expect, and your rights during the lending process."
 image: "/img/heroes/8292888.jpg"
 categories: ["trending"]
-tags: ["cfpb", "fair", "lending", "rule", "takes"]
+tags: ["federal regulations", "mortgage approval"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

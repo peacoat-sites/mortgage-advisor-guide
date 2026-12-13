@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the HELOC draw period works, how long it lasts, what payments look like, and how to make the most of your credit line before repayment begins."
 image: "/img/heroes/27254205.jpg"
 categories: ["Home Equity"]
-tags: ["heloc", "draw", "period", "explained"]
+tags: ["heloc", "home equity"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

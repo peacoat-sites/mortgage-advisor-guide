@@ -6,7 +6,7 @@ draft: false
 description: "Learn the essential VA condo requirements for buyers, owners, and developers. Understand regulations, HOA rules, and what to expect before purchasing."
 image: "/img/heroes/27015421.jpg"
 categories: ["Loan Types"]
-tags: ["condo", "requirements"]
+tags: ["condo financing", "va loans"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

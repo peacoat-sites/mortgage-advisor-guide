@@ -6,7 +6,7 @@ draft: true
 description: "Navigating todays housing market is tough. Learn how record home prices and rising mortgage rates impact your buying power and what smart strategies can help yo"
 image: "/img/heroes/6964125.jpg"
 categories: ["trending"]
-tags: ["record", "home", "prices", "meet", "rising"]
+tags: ["mortgage rates", "down payment"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

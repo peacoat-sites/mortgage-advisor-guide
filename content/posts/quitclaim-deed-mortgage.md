@@ -5,7 +5,7 @@ draft: false
 description: "Learn how quitclaim deeds affect mortgages, the risks involved, and when this transfer method makes sense for property transactions."
 image: "/img/heroes/7054502.jpg"
 categories: ["Hardship Options"]
-tags: ["quitclaim", "deed", "mortgage"]
+tags: ["title insurance", "home equity"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

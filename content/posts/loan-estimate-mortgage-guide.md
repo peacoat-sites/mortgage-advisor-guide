@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to read and compare loan estimates when shopping for a mortgage. Understand fees, rates, and terms before you sign."
 image: "/img/heroes/36021672.jpg"
 categories: ["Getting Started"]
-tags: ["loan", "estimate", "mortgage", "guide"]
+tags: ["closing costs", "mortgage rates"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

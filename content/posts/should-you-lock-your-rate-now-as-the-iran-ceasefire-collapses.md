@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the Iran ceasefire collapse is impacting mortgage rates and whether locking your rate now could protect you from potential market volatility ahead."
 image: "/img/heroes/7821540.jpg"
 categories: ["trending"]
-tags: ["should", "lock", "your", "rate", "iran"]
+tags: ["rate lock", "mortgage rates"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

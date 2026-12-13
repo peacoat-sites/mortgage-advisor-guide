@@ -5,7 +5,7 @@ draft: false
 description: "Discover how mortgage rates work today, what drives them up or down, and how to secure the best rate for your home loan. Updated insights for smart borrowers."
 image: "/img/heroes/8293636.jpg"
 categories: ["Rates"]
-tags: ["mortgage", "rates", "today", "explained"]
+tags: ["mortgage rates", "federal reserve"]
 slug: "mortgage-rates-today-explained"
 affiliate_disclosure: true
 faqs:

@@ -7,7 +7,7 @@ draft: true
 description: "Discover the real benefits of early mortgage payoff, from massive interest savings to building equity faster and achieving financial freedom sooner."
 image: "/img/heroes/8292888.jpg"
 categories: ["Payments"]
-tags: ["early", "mortgage", "payoff", "benefits"]
+tags: ["mortgage payoff", "home equity"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

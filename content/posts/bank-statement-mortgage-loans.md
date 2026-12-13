@@ -5,7 +5,7 @@ draft: false
 description: "Learn how bank statement mortgage loans work, eligibility requirements, and what lenders need to approve your application with alternative documentation."
 image: "/img/heroes/7821905.jpg"
 categories: ["Loan Types"]
-tags: ["bank", "statement", "mortgage", "loans"]
+tags: ["self-employed borrowers", "mortgage approval"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

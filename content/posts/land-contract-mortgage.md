@@ -5,7 +5,7 @@ draft: false
 description: "Learn how a land contract mortgage works, its benefits and risks for buyers and sellers, and how it compares to traditional home financing options."
 image: "/img/heroes/8293738.jpg"
 categories: ["Loan Types"]
-tags: ["land", "contract", "mortgage"]
+tags: ["seller financing", "mortgage approval"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

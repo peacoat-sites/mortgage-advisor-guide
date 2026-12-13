@@ -4,7 +4,7 @@ title: "Are You Ready to Buy a Home? Take the Readiness Quiz"
 description: "Wondering if you're ready to buy a home? Take this quick 7-question readiness quiz to gauge how your habits, goals, and timing line up with homeownership."
 slug: "are-you-ready-to-buy-a-home"
 date: 2026-05-27T10:00:00+00:00
-tags: ["home buying", "first-time buyer", "mortgage readiness", "homeownership", "quiz"]
+tags: ["first-time buyers", "down payment"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

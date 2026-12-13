@@ -6,7 +6,7 @@ draft: true
 description: "Learn how hard money loans work, who they are for, and when to use one. Discover rates, terms, and key benefits for real estate investors."
 image: "/img/heroes/8470844.jpg"
 categories: ["Loan Types"]
-tags: ["hard", "money", "loan", "explained"]
+tags: ["investment property", "construction loans"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

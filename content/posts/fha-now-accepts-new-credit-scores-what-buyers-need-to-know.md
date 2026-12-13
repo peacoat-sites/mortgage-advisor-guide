@@ -5,7 +5,7 @@ draft: false
 description: "FHA now accepts new credit scoring models, expanding homebuying opportunities. Learn how these changes affect your mortgage eligibility and what buyers should d"
 image: "/img/heroes/8293764.jpg"
 categories: ["trending"]
-tags: ["accepts", "credit", "scores:", "what", "buyers"]
+tags: ["fha loans", "credit score"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

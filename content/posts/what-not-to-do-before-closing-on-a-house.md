@@ -5,7 +5,7 @@ draft: false
 description: "Avoid costly errors in the final 30 days before closing on your house. Learn what not to do to protect your down payment and mortgage approval."
 image: "/img/heroes/9869384.jpg"
 categories: ["Underwriting"]
-tags: ["what", "before", "closing", "house"]
+tags: ["mortgage approval", "down payment"]
 author: "Jennifer Walsh"
 author_slug: "jennifer-walsh"
 author_title: "Loan Process"

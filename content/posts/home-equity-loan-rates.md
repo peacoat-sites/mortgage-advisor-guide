@@ -6,7 +6,7 @@ draft: true
 description: "Explore current home equity loan rates, compare lenders, and learn how your credit score and equity affect the rate you qualify for to save money on borrowing."
 image: "/img/heroes/34811873.jpg"
 categories: ["Home Equity"]
-tags: ["home", "equity", "loan", "rates"]
+tags: ["home equity", "mortgage rates"]
 slug: "home-equity-loan-rates"
 affiliate_disclosure: true
 faqs:

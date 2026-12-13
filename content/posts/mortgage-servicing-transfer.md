@@ -5,7 +5,7 @@ draft: false
 description: "Learn what happens during a mortgage servicing transfer, your rights as a borrower, and how to ensure payments are handled correctly during the transition."
 image: "/img/heroes/7731402.jpg"
 categories: ["Getting Started"]
-tags: ["mortgage", "servicing", "transfer"]
+tags: ["federal regulations", "mortgage payoff"]
 author: "Ethan Chen"
 author_slug: "ethan-chen"
 author_title: "Housing Market"

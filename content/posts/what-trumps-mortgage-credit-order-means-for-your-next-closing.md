@@ -6,7 +6,7 @@ draft: true
 description: "Trump signed an executive order aimed at lowering mortgage costs. Learn what changes to expect at closing, how it affects rates, and what homebuyers should know"
 image: "/img/heroes/8292849.jpg"
 categories: ["trending"]
-tags: ["what", "trump's", "mortgage", "credit", "order"]
+tags: ["federal regulations", "closing costs", "mortgage rates"]
 author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"

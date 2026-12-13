@@ -6,7 +6,7 @@ draft: true
 description: "The $200B mortgage bond plan aims to stabilize housing costs amid rising interest rates. Learn how this initiative impacts home buyers and mortgage affordabilit"
 image: "/img/heroes/11348120.jpg"
 categories: ["trending"]
-tags: ["$200b", "mortgage", "bond", "plan", "rising"]
+tags: ["mortgage rates", "federal reserve"]
 author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"

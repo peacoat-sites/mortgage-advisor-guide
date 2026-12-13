@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to withdraw from your IRA for a first home purchase, including limits, tax rules, and how to avoid the 10% early withdrawal penalty."
 image: "/img/heroes/7578879.jpg"
 categories: ["Getting Started"]
-tags: ["withdrawal", "first", "home"]
+tags: ["retirement funds", "first-time buyers"]
 author: "Susan Taylor"
 author_slug: "susan-taylor"
 author_title: "Credit and Qualifying"

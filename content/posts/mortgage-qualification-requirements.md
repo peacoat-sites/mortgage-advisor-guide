@@ -6,7 +6,7 @@ draft: true
 description: "Learn what it takes to qualify for a mortgage. Explore credit score minimums, debt-to-income ratios, down payment options, and income verification requirements."
 image: "/img/heroes/8850713.jpg"
 categories: ["Getting Started"]
-tags: ["mortgage", "qualification", "requirements"]
+tags: ["mortgage approval", "credit score", "debt-to-income"]
 slug: "mortgage-qualification-requirements"
 affiliate_disclosure: true
 faqs:
