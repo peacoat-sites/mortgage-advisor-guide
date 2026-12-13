@@ -1,0 +1,116 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a step-by-step mortgage plan in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your situation, written in plain English the way a patient mortgage professional would explain it.",
+  "note": "The plan is a starting point, so confirm rates, rules and eligibility with a licensed loan officer, a HUD-approved housing counselor or a tax professional, and check official sources such as the CFPB, HUD, the VA and the IRS.",
+  "plans": [
+    {
+      "key": "first",
+      "label": "Buy my first home",
+      "fields": [
+        {
+          "k": "income",
+          "l": "Household income and monthly debts",
+          "ph": "$85,000 a year, $450 a month in car and student loans"
+        },
+        {
+          "k": "cash",
+          "l": "Savings for down payment and closing",
+          "ph": "$22,000 saved, family may gift $5,000"
+        },
+        {
+          "k": "credit",
+          "l": "Credit score range",
+          "ph": "about 660, not sure"
+        },
+        {
+          "k": "where",
+          "l": "Location and timeframe",
+          "ph": "Columbus, Ohio, buying in 6 to 9 months"
+        }
+      ],
+      "prompt": "Act as an experienced mortgage loan officer and housing counselor helping a first-time buyer understand the process in plain English.\n\nAbout me:\n- Household income and monthly debts: {income}\n- Savings for down payment and closing: {cash}\n- Credit score range: {credit}\n- Location and timeframe: {where}\n\nGive me:\n1. A realistic way to think about how much I could borrow and how much house I can afford, showing the formulas and ratios lenders use (debt-to-income, down payment percentage, mortgage insurance) so I can plug in real numbers, and which numbers I need to get from a lender.\n2. The loan types that may fit my situation (conventional, FHA, VA, USDA, others) with the main pros, cons and credit and down payment requirements to verify for each.\n3. A list of first-time buyer and down payment assistance programs to look for in my area, and where to check that they are current and that I qualify.\n4. A step-by-step timeline for my timeframe: credit check and cleanup, saving, preapproval, house hunting, rate lock, underwriting, closing, with the documents I should gather for the application.\n5. A closing cost and cash-to-close checklist, including escrow, so nothing surprises me.\n6. 10 questions to ask lenders when comparing offers, including how to compare APR and interest rate.\n\nFlag anything that needs a licensed professional (loan officer, attorney, tax advisor) and point me to official sources such as the CFPB, HUD and my state housing finance agency. Ask me up to 3 questions first if something important is missing. Do not invent rates, figures, program rules or lender names; tell me where to check instead."
+    },
+    {
+      "key": "refi",
+      "label": "Decide if I should refinance",
+      "fields": [
+        {
+          "k": "loan",
+          "l": "Current loan",
+          "ph": "FHA, $240,000 balance, 6.8%, 27 years left"
+        },
+        {
+          "k": "home",
+          "l": "Home value and credit score",
+          "ph": "about $320,000, score around 690"
+        },
+        {
+          "k": "goal",
+          "l": "What you want from a refinance",
+          "ph": "lower payment, shorter term, or cash out"
+        },
+        {
+          "k": "stay",
+          "l": "How long you plan to stay",
+          "ph": "at least 7 more years"
+        }
+      ],
+      "prompt": "Act as an experienced mortgage advisor helping me decide whether refinancing makes sense, without selling me anything.\n\nAbout me:\n- Current loan: {loan}\n- Home value and credit score: {home}\n- What I want from a refinance: {goal}\n- How long I plan to stay: {stay}\n\nGive me:\n1. A clear way to judge whether now is a good time for me, including the break-even calculation (closing costs divided by monthly savings), what to compare, and which numbers I need to get from my statement and from lenders.\n2. Which refinance types could fit my goal (rate-and-term, cash-out, streamline for FHA or VA, others), including whether my current loan type can be refinanced and any restrictions to verify.\n3. A list of typical closing costs on a refinance and how to compare Loan Estimates from at least three lenders, including points, APR and rate lock terms.\n4. Alternatives to consider if refinancing does not pay off for me, such as extra principal payments, removing mortgage insurance, or a loan modification if I am struggling.\n5. A step-by-step timeline and document checklist if I decide to go ahead.\n6. A short list of red flags and questions to ask lenders before I pay for an appraisal or lock a rate.\n\nFlag anything that needs a licensed professional (loan officer, tax advisor, HUD-approved housing counselor) and point me to official sources such as the CFPB, HUD and my loan servicer. Ask me up to 3 questions first if something important is missing. Do not invent rates, figures, fees or rules; tell me where to check instead."
+    },
+    {
+      "key": "equity",
+      "label": "Borrow against my home equity",
+      "fields": [
+        {
+          "k": "equity",
+          "l": "Home value and mortgage balance",
+          "ph": "worth $400,000, owe $270,000"
+        },
+        {
+          "k": "credit",
+          "l": "Credit score and income situation",
+          "ph": "score 640, steady W-2 income"
+        },
+        {
+          "k": "use",
+          "l": "What you need the money for and how much",
+          "ph": "$40,000 kitchen remodel, done in stages"
+        },
+        {
+          "k": "pref",
+          "l": "Payment preference",
+          "ph": "predictable payment, or flexibility to borrow as I go"
+        }
+      ],
+      "prompt": "Act as an experienced mortgage and home equity advisor helping me compare ways to borrow against my home, in plain English.\n\nAbout me:\n- Home value and mortgage balance: {equity}\n- Credit score and income situation: {credit}\n- What I need the money for and how much: {use}\n- Payment preference: {pref}\n\nGive me:\n1. How lenders calculate available equity (combined loan-to-value) with a worked example using my numbers, clearly marked as an estimate, and the ranges I should confirm with lenders.\n2. A side-by-side comparison of a home equity loan, a HELOC and a cash-out refinance for my purpose, covering rate type, payment structure, closing costs, risks and how each fits my payment preference.\n3. What credit score and income requirements usually look like for each option and what I can do to improve my chances if my score is on the lower side.\n4. The risks I should understand before borrowing, including variable rates, draw and repayment periods, and the fact that my home secures the loan.\n5. A checklist of questions to ask at least three lenders, including rates, fees, rate caps, prepayment penalties and whether the interest may be tax deductible.\n6. A step-by-step plan and document checklist for applying.\n\nFlag anything that needs a licensed professional (loan officer, tax advisor, attorney) and point me to official sources such as the CFPB and IRS guidance. Ask me up to 3 questions first if something important is missing. Do not invent rates, figures, fees or rules; tell me where to check instead."
+    },
+    {
+      "key": "payment",
+      "label": "Lower my monthly mortgage payment",
+      "fields": [
+        {
+          "k": "loan",
+          "l": "Loan details",
+          "ph": "conventional, $280,000 balance, 6.5%, payment $2,300"
+        },
+        {
+          "k": "parts",
+          "l": "What is in your payment",
+          "ph": "principal, interest, escrow for taxes and insurance, PMI"
+        },
+        {
+          "k": "home",
+          "l": "Home value and when you bought",
+          "ph": "bought 2021 for $330,000, now about $390,000"
+        },
+        {
+          "k": "situation",
+          "l": "Your situation",
+          "ph": "paying on time but budget is tight, no refinance wanted"
+        }
+      ],
+      "prompt": "Act as an experienced mortgage servicing advisor and housing counselor helping me find legitimate ways to lower my monthly mortgage payment without necessarily refinancing.\n\nAbout me:\n- Loan details: {loan}\n- What is in my payment: {parts}\n- Home value and when I bought: {home}\n- My situation: {situation}\n\nGive me:\n1. A breakdown of where each part of my payment comes from and which parts can realistically be reduced (mortgage insurance, escrow for taxes and insurance, interest, principal).\n2. How to get mortgage insurance removed or cancelled for my loan type, including the equity thresholds and appraisal steps to verify with my servicer, and how FHA differs from conventional.\n3. Ways to cut the escrow portion, such as reviewing my escrow analysis and balance, appealing property tax assessments, and shopping homeowners insurance.\n4. Other options worth asking my servicer about, such as a loan recast, a refinance, or a loan modification or other hardship options if I am at risk of missing payments.\n5. A script and checklist for calling my servicer, including what to document and what to ask for in writing.\n6. Warning signs of mortgage relief scams and how to find a free HUD-approved housing counselor.\n\nFlag anything that needs a licensed professional (housing counselor, attorney, tax advisor) and point me to official sources such as the CFPB, HUD and my servicer. Ask me up to 3 questions first if something important is missing. Do not invent rates, figures, thresholds or rules; tell me where to check instead."
+    }
+  ]
+}
