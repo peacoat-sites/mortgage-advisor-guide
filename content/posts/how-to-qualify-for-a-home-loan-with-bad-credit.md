@@ -1,8 +1,8 @@
 ---
-title: "How To Qualify For A Home Loan With Bad Credit"
+title: "Can You Prequalify for a Home Loan With Poor Credit?"
 date: 2026-05-31T11:09:42.615806+00:00
 draft: false
-description: "Learn how to qualify for a home loan with bad credit. Explore tips on improving your score, loan options, down payments, and lenders who work with bad credit bo"
+description: "Yes, you can often prequalify for a home loan with poor credit. Approval depends on the loan type, lender, DTI and down payment, not only your score."
 image: "/img/heroes/16600135.jpg"
 categories: ["Qualification"]
 tags: ["credit score", "fha loans"]
@@ -23,9 +23,11 @@ author: "Maria Santos"
 author_slug: "maria-santos"
 author_title: "First-Time Buyers"
 author_bio: "Maria Santos is the byline used at Mortgage Advisor Guide for articles on first-time buyer programs and the steps of a purchase. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-Most people think a credit score below 620 means the door's closed. You apply, get rejected, and wait years to try again. The score matters, sure. But the full picture is messier, and far more hopeful, than most loan officers bother explaining. People with scores in the 500s have closed on homes while applicants with 680s got turned away. What lenders see goes beyond the three-digit number.
+**Yes, it is often possible to get approved for a home loan with poor credit, but the loan program and lender set the real minimum score.** FHA allows scores as low as 500 with 10% down, or 580 with 3.5% down, though many lenders add stricter minimums. VA, USDA and non-QM loans have their own standards, and debt-to-income ratio, payment history and down payment also count.
+
+Below, the article compares these loan programs, explains what lenders weigh beyond the score, and lays out steps to strengthen an application before applying. It also covers the added costs of borrowing with bad credit.
 
 ## What "Bad Credit" Actually Means to a Lender
 

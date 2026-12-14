@@ -1,9 +1,9 @@
 ---
-title: "What Mortgage Underwriters Look For Before Approving You"
+title: "What Does an Underwriter Look For When Approving a Mortgage?"
 date: 2026-07-10T17:31:26.491676+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Discover the key factors mortgage underwriters evaluate, from income and credit to assets and property value, so you can get approved with confidence."
+description: "Underwriters review credit, income, savings and the home's appraised value. Limits vary by loan type and lender, so see what each factor means for approval."
 image: "/img/heroes/8292888.jpg"
 categories: ["Underwriting"]
 tags: ["underwriting", "mortgage approval", "credit score"]
@@ -26,11 +26,9 @@ faqs:
     a: "Compensating factors are financial strengths that offset a weakness in your file. If your DTI is at 48% (normally too high for conventional), but you have 18 months of reserves in the bank, a 760 credit score, and a 20% down payment, the underwriter may still approve because the rest of your profile is solid. There's no formal list; it varies by loan type and whether the file went through automated underwriting or manual review."
 ---
 
-You're probably sitting somewhere right now with a loan application half-filled out, or maybe you just hit "submit" and you're waiting, and you have this background hum of anxiety that you can't quite name. What are they actually looking at in there? Who is this underwriter person, and why does it feel like they hold your entire future in a spreadsheet?
+**An underwriter looks at four things: credit, capacity, capital and collateral.** They check your credit history, whether your income covers the payment (measured by debt-to-income ratio), what savings you have left after closing, and whether the appraised value of the home supports the loan amount. Exact limits depend on the loan type, the lender and the borrower's situation, such as being self-employed.
 
-Here's the key idea to hold onto: the underwriter's job is not to approve you. Their job is to decide whether the loan makes sense as a financial risk. That's a subtle but real difference, and once you understand it, a lot of the process stops feeling mysterious and starts feeling manageable.
-
-Loan files get denied not because applicants are "bad borrowers," but because their files tell a confusing story. A lender's job is to read that story. Your job is to make sure it's a clear one.
+The rest of this article explains each of the four, how your documents need to tell a consistent story, how employment type changes the paperwork, typical debt-to-income limits by loan type, and what conditions, suspensions and denials mean.
 
 ## The Four Things That Actually Drive the Decision
 

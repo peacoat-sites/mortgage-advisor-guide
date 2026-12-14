@@ -1,9 +1,9 @@
 ---
-title: "Points Deduction on Mortgages: Save $2,000+ or Pay More?"
+title: "Are Closing Costs and Points Tax Deductible on a Mortgage?"
 date: 2026-07-30T17:11:24.257153+00:00
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Learn how mortgage points work, when $2,000-$8,000 in upfront costs make sense, and if paying points actually saves you money long-term."
+description: "Points are often deductible as prepaid interest if you itemize, but service fees at closing are not. See purchase, refinance and seller-paid point rules."
 image: "/img/heroes/20251480.jpg"
 categories: ["Taxes"]
 tags: ["tax deductions", "closing costs", "mortgage rates"]
@@ -26,11 +26,9 @@ faqs:
     a: "The deduction itself doesn't have an income-based phase-out the way some deductions do. However, the overall benefit depends on whether you itemize, and high earners in states with significant state income tax and property taxes are more likely to clear the itemization threshold. That said, the $40,400 SALT cap (in effect for 2026) limits how much state and local taxes can boost your itemized total, which affects some high earners in places like California and New York."
 ---
 
-Most homeowners who paid points on their mortgage have no idea they left money on the table at tax time.
+**Mortgage points are often tax deductible, but ordinary closing fees for services are not, and the deduction only helps if you itemize.** Points count as prepaid interest, while charges for services such as underwriting or document preparation do not. On a purchase loan secured by a primary residence, points are often fully deductible in the year paid, and seller-paid points can also be deductible for the buyer. Refinance points usually must be spread over the life of the loan.
 
-I'm not talking about a rounding error. The IRS allows you to deduct mortgage points as prepaid interest, and depending on how many points you paid and your loan size, that deduction can be worth hundreds or even thousands of dollars in actual tax savings. Yet the Consumer Financial Protection Bureau's homebuying research consistently finds that buyers focus almost entirely on their interest rate and monthly payment, often glossing over the closing cost breakdown where points are buried, usually under a label like "loan origination fee" or "discount points." By the time tax season rolls around, they've forgotten they paid them at all.
-
-Borrowers commonly hand over anywhere from $2,000 to $8,000 at closing to buy down their rate. That's real money. It should work for you twice: once by lowering your monthly payment, and again as a tax deduction. This article is about making sure that happens.
+The rest of this article shows how to spot points on a Closing Disclosure, how purchase and refinance rules differ, why the standard deduction can cancel the benefit, how to claim points on Schedule A, and worked examples.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Mortgage points are deductible as prepaid interest under IRS rules if you meet specific conditions.</li><li style="margin:5px 0">One point equals 1% of the loan amount; on a $400,000 loan, one point = $4,000.</li><li style="margin:5px 0">On a purchase loan, points are often fully deductible in the year paid. Refinance points must usually be spread over the loan's life.</li><li style="margin:5px 0">You must itemize deductions (Schedule A) to claim this; it won't help if you take the standard deduction.</li><li style="margin:5px 0">Seller-paid points are also deductible for the buyer, which almost nobody knows.</li></ul></div>
 

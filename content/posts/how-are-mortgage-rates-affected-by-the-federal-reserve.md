@@ -1,8 +1,8 @@
 ---
-title: "How The Federal Reserve Controls Your Mortgage Rate"
+title: "How the Federal Reserve Affects Mortgage Rates, Explained"
 date: 2026-07-03T17:06:00.561791+00:00
 draft: false
-description: "Learn how Federal Reserve interest rate decisions directly impact mortgage rates, affecting home affordability and borrowing costs for homebuyers."
+description: "The Fed affects mortgage rates indirectly: it sets short-term rates, while mortgage rates track longer-term yields. See what else moves your rate."
 image: "/img/heroes/36675777.jpg"
 categories: ["Rates"]
 tags: ["federal reserve", "mortgage rates"]
@@ -23,12 +23,12 @@ faqs:
     a: "Neither is guaranteed to work. The mortgage market reprices before and after Fed cuts. Your best bet is to refinance when your current rate is at least 0.5 percent higher than what's available, regardless of Fed timing. The cost of waiting usually outweighs any 'perfect' timing you might achieve."
   - q: "Do mortgage rates ever go down when the Fed raises rates?"
     a: "Yes, though it's unusual and brief. It happens when recession fears spike and investors move money into bonds, pushing long-term yields down faster than the Fed's short-term rate moves up. It's rare but it does occur. This is why you shouldn't assume Fed policy automatically means mortgage policy will move the same direction."
-lastmod: 2026-11-23T18:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-Right now, most people blame the Federal Reserve for their mortgage rate when they're shopping for a home. And they're not entirely wrong. But the mechanism is more subtle than "Fed raises rates, so your mortgage gets more expensive." It's not a direct line like that. Let me walk you through what's actually happening behind the scenes, because understanding this difference changes how you should time your move.
+**The Federal Reserve affects mortgage rates indirectly: it sets the short-term federal funds rate, while mortgage rates follow longer-term yields, especially the 10-year Treasury, and the mortgage-backed securities market.** Fed decisions matter mainly as signals about inflation and the economy, so mortgage rates can rise, fall or hold steady ahead of, after or even against what the Fed does. The rate a borrower is actually quoted also depends on the lender, the loan type and the credit score.
 
-Mortgage professionals who watch the Fed's decisions ripple through the market consistently find that borrowers who understand this relationship make smarter borrowing decisions than those who don't. Most didn't.
+The rest of this article explains what the Fed controls, how its decisions reach mortgage rates, what else moves rates day to day, and how to think about timing when rates are rising or falling.
 
 ## What the Fed Actually Controls
 

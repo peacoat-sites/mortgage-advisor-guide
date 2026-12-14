@@ -1,9 +1,9 @@
 ---
-title: "How Long Does Mortgage Underwriting Take? 43 Days Explained"
+title: "How Long Does Mortgage Underwriting Take by Loan Type?"
 date: 2026-07-17T16:51:47.518944+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Discover what happens during mortgage underwriting and why the process typically takes 43 days. Learn timelines and how to speed things up."
+description: "Mortgage underwriting usually takes about 3 to 10 business days, but loan type and file completeness can stretch it past 3 weeks. See timelines and fixes."
 image: "/img/heroes/7731402.jpg"
 categories: ["Underwriting"]
 tags: ["underwriting", "mortgage approval"]
@@ -26,9 +26,9 @@ faqs:
     a: "Pre-approval is a lender's early assessment based on a credit pull and self-reported information. Final underwriting happens after you're in contract, with full documentation, a completed appraisal, and title work. Pre-approval is a reasonable guess; final underwriting is the real decision."
 ---
 
-Most people assume underwriting is a two-or-three-day rubber stamp at the end of their loan process. According to ICE Mortgage Technology's Origination Insight Report, the average time to close a purchase loan in the U.S. currently runs around 43 days total, and underwriting alone accounts for roughly a third of that window. Sometimes more. Sometimes a lot more.
+**Mortgage underwriting typically takes about 3 to 10 business days, but the real figure depends on the loan type and how complete the file is when it arrives.** A conventional purchase loan usually runs 5 to 10 business days, while VA, jumbo and USDA loans often take longer, and repeated rounds of conditions can push any file past three weeks.
 
-The gap between what borrowers are told and what actually happens is where a lot of deals fall apart. Lenders often say approval should only take a few days, but the reality is messier. Borrowers can end up losing sleep over long stretches of unclear communication. Understanding this disconnect matters because it shapes how you should approach your own application and what to expect along the way.
+The rest of this article explains what underwriters review, compares timelines by loan type, covers the most common causes of delay, walks through three example files, and lists ways to keep an application moving.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Underwriting alone typically takes 3–10 business days, but can stretch to 3+ weeks.</li><li style="margin:5px 0">"Suspended" or "conditional" approvals (not outright denials) are the most common delay trigger.</li><li style="margin:5px 0">Purchase loans take longer on average than refinances due to added complexity.</li><li style="margin:5px 0">A complete, organized application package at submission cuts underwriting time significantly.</li><li style="margin:5px 0">Conventional loans currently process faster than FHA/VA loans on average.</li></ul></div>
 

@@ -2,7 +2,7 @@
 title: "How Long Does Funding Take After Closing a Refinance?"
 date: 2026-07-01T17:36:40.467393+00:00
 draft: false
-description: "Learn how long a mortgage refinance takes from start to finish, including each step of the process and tips to help speed up your closing timeline."
+description: "Refinance funding usually happens about four days after signing, once the three-business-day rescission period ends. Compare timelines by loan type."
 image: "/img/heroes/8292830.jpg"
 categories: ["Refinancing"]
 tags: ["refinancing", "closing costs"]
@@ -23,14 +23,12 @@ faqs:
    a: "No. It applies only to refinances of your primary residence. If you're refinancing a rental property or a second home, there's no rescission period and the lender can fund at closing. For primary residences, federal law requires lenders to wait three full business days after you sign before disbursing funds."
  - q: "What happens if my rate lock expires before the loan closes?"
    a: "You'll have two options: pay a lock extension fee (typically 0.125% to 0.25% of the loan amount per extension period) or let the rate float to whatever the current market rate is. Neither is good if you were counting on a specific rate. Ask your lender before you close who bears the cost if their timeline causes the lock to expire. Some lenders absorb that cost; many don't."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-Most borrowers assume a refinance is the "easy" version of getting a mortgage. You've done it before, the lender already knows the drill, and you're not buying anything new. Shouldn't it take a couple of weeks, tops?
+**Funding on a primary residence refinance typically happens about four days after signing, because federal law gives borrowers a three-business-day right of rescission before the lender can disburse.** Cash-out proceeds are released only after that window ends, and the old loan is paid off within a few days after that. The rescission period does not apply to investment properties or vacation homes.
 
-Most borrowers make the same assumption: a refinance should be quick, so they plan for three weeks. A borrower who budgets that way can easily end up closing in 51 days and watching a rate lock run close to its expiration date. Plan around the real timeline instead. When it's your own money on the line, the details matter, so treat the lock expiration date as a deadline and ask your lender for a realistic closing estimate before you commit.
-
-The real answer to "how long does this take" is somewhere between 30 and 60 days for most borrowers, with 45 days being a reasonable planning assumption. But that range hides a lot. Streamline refinances can close in as little as 21 days. Cash-out refis during a busy rate market can drag past 75 days. What determines where you fall in that range is almost never what borrowers expect.
+The rest of this article covers the full timeline from application to closing, which runs 30 to 60 days for most borrowers depending on loan type. It also explains where time gets lost at each stage, what borrowers can control, and how rate locks affect the schedule.
 
 ## The Stages, and Where Time Actually Gets Lost
 

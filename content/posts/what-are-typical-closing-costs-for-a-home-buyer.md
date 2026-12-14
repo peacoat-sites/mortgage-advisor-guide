@@ -1,8 +1,8 @@
 ---
-title: "Home Buyer Closing Costs: A Complete Breakdown"
+title: "Closing Costs When Buying a House and What Affects Them"
 date: 2026-06-06T16:54:33.353753+00:00
 draft: false
-description: "Learn what typical closing costs home buyers can expect, including loan fees, appraisals, and title insurance, usually totaling 2 to 5 percent of the home price"
+description: "Closing costs when buying a house typically run 2% to 5% of the loan amount, covering lender fees, title insurance, appraisal, transfer taxes and prepaids."
 image: "/img/heroes/33008583.jpg"
 categories: ["Closing"]
 tags: ["closing costs", "appraisal", "title insurance"]
@@ -23,17 +23,11 @@ author: "Robert Kim"
 author_slug: "robert-kim"
 author_title: "Refinancing"
 author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-Nobody tells you the real number until you're three days from closing.
+**Closing costs when buying a house typically run 2% to 5% of the loan amount**, and 3% to 4% is more realistic in most markets. On a $350,000 mortgage, the full range is roughly $7,000 to $17,500. The total depends on the state, loan type, lender and title company, and high-cost areas with transfer taxes, such as New York and Maryland, can exceed 5%.
 
-Many buyers focus heavily on negotiating the purchase price, only to be surprised by closing costs on the Loan Estimate. A typical scenario: someone saves $5,000 on the home price, then faces $14,000 in closing costs they didn't anticipate. Almost all of this surprise is preventable with a clear walkthrough of what you're actually paying for before you get to the table.
-
-So let's do that.
-
-The short answer: most home buyers pay between 2% and 5% of the loan amount in closing costs. On a $350,000 mortgage, that's roughly $7,000 to $17,500. The range is wide because closing costs vary significantly by state, loan type, lender, and which title company gets selected. The 2% floor is optimistic for most buyers. Something closer to 3% to 4% is more realistic in most markets, and in high-cost areas with transfer taxes (such as New York and Maryland), you can easily exceed 5%.
-
-Closing costs include many distinct line items that often get lumped together. It's not one fee. It's closer to fifteen or twenty. Some are negotiable. Some are fixed by law. Some come from your lender, some go to third parties, and a few are technically prepaid expenses rather than fees at all.
+The rest of this article breaks the total into lender fees, third-party costs and prepaids, then covers which items can be negotiated and the extra upfront costs that come with FHA, VA and USDA loans.
 
 ## The Two Big Buckets: Lender Fees vs. Third-Party Costs
 

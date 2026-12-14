@@ -1,9 +1,9 @@
 ---
-title: "Mortgage Divorce Buyout: How to Buy Out Your Ex's Stake"
+title: "How a Divorce Mortgage Buyout Works When Keeping the House"
 date: 2026-07-13T17:45:07.427178+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Learn how to buy out your ex-spouse's share of the mortgage and home equity during divorce, including financing options and legal steps."
+description: "A divorce mortgage buyout means refinancing the loan into one name and paying your ex their equity share. See the costs, qualifying rules and alternatives."
 image: "/img/heroes/7841838.jpg"
 categories: ["Hardship Options"]
 tags: ["home equity", "refinancing"]
@@ -26,11 +26,9 @@ faqs:
     a: "Usually not at the time of the buyout itself, because transfers between spouses as part of a divorce are generally not taxable events under IRS rules. But your tax basis in the home can shift, which affects what you owe when you eventually sell. A tax professional familiar with real estate is worth the $200 to $400 consultation fee here, because the answer genuinely depends on your specific situation."
 ---
 
-Most people going through a divorce assume the hard part is dividing the furniture. Then they find out one of them wants to keep the house, and suddenly there's a whole other nightmare to untangle.
+**A divorce mortgage buyout means one spouse pays the other their share of the home equity and refinances the loan into their own name, so both ownership and the debt change hands.** Keeping the house does not remove an ex from the mortgage. The lender is not bound by the divorce decree, and both borrowers stay liable until the loan is refinanced or released in writing. Whether a buyout works depends mainly on whether the staying spouse can qualify for the new loan on one income.
 
-Divorce buyouts often present challenges because by the time they reach underwriting, the borrower may already have made promises to their ex that are difficult to deliver on, with limited time to work things out. Many deals fall apart over misunderstandings about what a buyout actually requires.
-
-So let me give you the real story.
+The rest of the article covers how to calculate the equity split, the extra refinance costs, the qualification problem, the quitclaim deed, and alternatives such as selling, a deferred buyout, or offsetting with other assets.
 
 ## What a divorce buyout actually means
 

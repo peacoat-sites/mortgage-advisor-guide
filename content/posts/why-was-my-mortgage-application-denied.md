@@ -1,9 +1,9 @@
 ---
-title: "Mortgage Denied? 7 Real Reasons Lenders Reject Applications"
+title: "Mortgage Loan Denied in Underwriting? Common Causes and Fixes"
 date: 2026-07-09T17:45:56.630123+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Find out exactly why your mortgage application was denied and what steps you can take now to fix the problem and get approved."
+description: "A mortgage is denied in underwriting when credit, debt-to-income, income, reserves, or the property miss program limits. See the causes and how to fix them."
 image: "/img/heroes/7731323.jpg"
 categories: ["Underwriting"]
 tags: ["mortgage approval", "credit score", "underwriting"]
@@ -26,11 +26,9 @@ faqs:
     a: "It doesn't, not in the way people fear. The hard inquiry from the application stays on your credit report for two years but stops affecting your score after about one year. There's no public 'denied mortgage' record that follows you. Each lender evaluates you fresh."
 ---
 
-Denial letters are written to confuse you. That's not an accident.
+**A mortgage is denied in underwriting when the file falls outside the loan program's limits, and which limit applies depends on the loan type and lender.** Common causes are a low credit score, a high debt-to-income ratio, short employment history, thin cash reserves, a property that fails condition rules, or a recent bankruptcy or foreclosure. Denial is usually fixable once the lender names the specific item.
 
-The language lenders use ("insufficient credit depth," "adverse credit history," "unverifiable income") is not designed to help you fix the problem. It's designed to satisfy a legal disclosure requirement at minimum cost and effort. The good news: once you know what those phrases actually mean, denial is almost always fixable. Treat each phrase as a prompt to ask the lender which specific item on your file triggered it.
-
-Let me walk you through what's really going on.
+The rest of this article explains how to read the coded wording in a denial letter, covers each common reason with examples and waiting periods, and lays out what to do after a denial, including when to reapply and when to wait.
 
 ## The Denial Letter Says One Thing, the Real Problem Is Often Another
 
