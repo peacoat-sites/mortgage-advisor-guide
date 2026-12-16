@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "Shop for a VA lender",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "3": "A verbal quote that doesn't match the written estimate",
+   "6": "A lock that expires early"
+  }
+ }
+}
