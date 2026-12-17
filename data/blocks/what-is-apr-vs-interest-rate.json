@@ -1,0 +1,17 @@
+{
+ "steps": {
+  "title": "Compare mortgage offers",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Get three same-day estimates",
+   "Read rate and APR pages",
+   "Check origination charges",
+   "Ask about points and credits",
+   "Pick by your timeline"
+  ],
+  "watch": {
+   "4": "Hoping to refinance if rates fall? Points on a loan you'll replace are mostly money thrown away.",
+   "5": "The short-horizon buyer should weight upfront costs more heavily than APR suggests."
+  }
+ }
+}
