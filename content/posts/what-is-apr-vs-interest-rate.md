@@ -1,5 +1,5 @@
 ---
-title: "APR vs Interest Rate: Why The Difference Matters"
+title: "APR vs Interest Rate: Why the Difference Matters"
 date: 2026-12-17T20:06:57.859241+00:00
 draft: false
 description: "Understand how APR and interest rates differ and why lenders show both. Learn which number actually determines your loan cost."
