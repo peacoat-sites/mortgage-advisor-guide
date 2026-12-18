@@ -25,7 +25,7 @@ faqs:
    a: "No. Some states have their own mortgage interest deductions that mirror federal rules; others don't. A handful of states have no income tax at all, making the federal deduction the only one available. Always check your specific state's rules."
 lastmod: 2026-12-14T16:00:00Z
 ---
-**Yes, the mortgage interest deduction exists, but it only helps if your itemized deductions add up to more than the standard deduction.** It covers interest on up to $750,000 of mortgage debt (for loans originated after December 15, 2017) and is claimed on Schedule A. For 2025, the standard deduction is $15,000 for single filers and $30,000 for married couples filing jointly, so a couple with $18,000 in interest and $5,000 in other deductions gets no benefit.
+**Yes, the mortgage interest deduction exists, but it only helps if your itemized deductions add up to more than the standard deduction.** It covers interest on up to $750,000 of mortgage debt (for loans originated after December 15, 2017) and is claimed on Schedule A. For 2025, the standard deduction was $15,000 for single filers and $30,000 for married couples filing jointly, so a couple with $18,000 in interest and $5,000 in other deductions got no benefit that year.
 
 The rest of this article covers who tends to benefit, how the property tax (SALT) deduction works, the capital gains exclusion when you sell, and how points and mortgage insurance are treated. Rules change, so confirm current details with a tax professional.
 
@@ -33,7 +33,7 @@ The rest of this article covers who tends to benefit, how the property tax (SALT
 
 The [mortgage interest deduction](/mortgage-interest-deduction/) (MID) lets you deduct the interest you pay on a home loan from your federal taxable income, up to $750,000 of mortgage debt (for loans originated after December 15, 2017). On a $600,000 loan at 7%, you might pay roughly $41,000 in interest in year one. If you're in the 24% tax bracket, deducting that saves you around $9,840 in taxes.
 
-Sounds great, right? Here's where it falls apart: you only get this benefit if you itemize deductions on Schedule A, and itemizing only makes sense if your total deductions exceed the standard deduction. For 2025, the standard deduction is $15,000 for single filers and $30,000 for married couples filing jointly.
+Sounds great, right? Here's where it falls apart: you only get this benefit if you itemize deductions on Schedule A, and itemizing only makes sense if your total deductions exceed the standard deduction. For 2025, the standard deduction was $15,000 for single filers and $30,000 for married couples filing jointly.
 
 Do the math on your own situation before you assume you're getting anything. A married couple paying $18,000 in mortgage interest who also has $5,000 in state and local taxes (capped at $40,400 federally in 2026) has itemizable deductions of $23,000. That's less than the $30,000 standard deduction. They itemize nothing. They get zero benefit from the mortgage interest deduction, even though they paid $18,000 in interest.
 

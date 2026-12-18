@@ -40,7 +40,7 @@ That's the real question you're sitting with, isn't it? Not the number itself, b
 
 ## What the Forecasts Are Actually Saying
 
-As of mid-2025, most major housing economists are projecting 30-year fixed rates somewhere in the 6.0% to 6.8% range for 2026. The Mortgage Bankers Association has floated figures closer to the lower end of that band. Fannie Mae's economic team has been slightly more pessimistic, holding to a view that rates stay stubbornly above 6.5% through much of the year. Freddie Mac, whose weekly Primary Mortgage Market Survey remains one of the most-watched benchmarks in the industry, has been consistent in signaling that meaningful relief, meaning rates with a 5 in front, is unlikely without a significant economic slowdown.
+As of mid-2025, most major housing economists were projecting 30-year fixed rates somewhere in the 6.0% to 6.8% range for 2026. The Mortgage Bankers Association has floated figures closer to the lower end of that band. Fannie Mae's economic team has been slightly more pessimistic, holding to a view that rates stay stubbornly above 6.5% through much of the year. Freddie Mac, whose weekly Primary Mortgage Market Survey remains one of the most-watched benchmarks in the industry, has been consistent in signaling that meaningful relief, meaning rates with a 5 in front, is unlikely without a significant economic slowdown.
 
 That 1.8-point spread sounds narrow until you run the math. On a $400,000 loan, the difference between 6.0% and 6.8% is roughly $200 a month in principal and interest. Over 30 years, that's $72,000. The spread matters enormously to an actual buyer.
 
@@ -78,7 +78,7 @@ That said, waiting isn't always wrong. If you're within 12 months of a major cre
 
 What I'd caution against is the "I'll wait until rates hit 5.5%" strategy. If rates hit 5.5%, the economy has probably slowed down noticeably. Lenders tighten credit. Qualifying gets harder. Every other buyer who was waiting jumps back in simultaneously, pushing home prices right back up. You solve one problem and create another.
 
-If you're buying in 2025 or 2026, the more useful framing is: can I afford this house at *today's* rate, on *today's* terms, with my *current* income? If yes, and if the house fits your life, the rate question becomes secondary. You can always refinance if rates drop. You can't go back and buy the house you missed.
+If you're buying in 2026, the more useful framing is: can I afford this house at *today's* rate, on *today's* terms, with my *current* income? If yes, and if the house fits your life, the rate question becomes secondary. You can always refinance if rates drop. You can't go back and buy the house you missed.
 
 For buyers wanting to go deeper on the buy-vs-wait decision, *The Total Money Makeover* by Dave Ramsey (available [on Amazon](https://www.amazon.com/Total-Money-Makeover-Classic-Financial/dp/1595555277/?tag=contentportfo-20&linkCode=ogi&th=1&psc=1)) is overly conservative for some readers but does a good job framing the real cost of carrying debt at elevated rates. A more nuanced take on rate timing is in *Mortgage Confidential* by David Reed, the kind of book a loan officer hands you when they want you to understand what they're actually doing.
 

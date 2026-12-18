@@ -62,7 +62,7 @@ Take a $300,000 home. With a VA loan at a competitive rate, you're financing the
 
 More significantly, you start with zero equity. If the market softens after you close, you could end up underwater. That's not catastrophic if you're planning to stay in the home for seven-plus years, but if your job might move you in three years, zero-down is a gamble worth thinking hard about.
 
-PMI (or its equivalent) is the other line item people underestimate. On FHA loans closed in 2024 and 2025, the annual mortgage insurance premium is 0.55% for most 30-year loans, that's $137.50 a month on a $300,000 loan. It doesn't auto-cancel the way conventional PMI does; you pay it for the life of the loan unless you refinance. On a VA loan you avoid this entirely, which is another reason VA wins.
+PMI (or its equivalent) is the other line item people underestimate. On FHA loans closed in 2024 and 2025, the annual mortgage insurance premium was 0.55% for most 30-year loans, that was $137.50 a month on a $300,000 loan, so check the current rate before you borrow. It doesn't auto-cancel the way conventional PMI does; you pay it for the life of the loan unless you refinance. On a VA loan you avoid this entirely, which is another reason VA wins.
 
 [Freddie Mac's home buyer resources](https://myhome.freddiemac.com/) include a solid loan comparison calculator that lets you model these scenarios side by side. Worth an hour of your time before you decide on a program.
 
