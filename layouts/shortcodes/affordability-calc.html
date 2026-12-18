@@ -101,7 +101,7 @@ function calc(){
 
   // Iterative solve: home price affects tax & PMI
   // Start with rough guess
-  var maxHome=monthlyIncome*0.28*n/(r*(1+r)?1:1)*12; // rough
+  var maxHome=down+Math.max(0,Math.min(monthlyIncome*0.28-insMonthly,monthlyIncome*0.36-debts-insMonthly))*(r>0?(1-Math.pow(1+r,-n))/r:n);
   for(var i=0;i<10;i++){
     taxMonthly=maxHome*taxRate/100/12;
     var pmiMonthly=pmi?(maxHome-down)*0.005/12:0;
@@ -109,7 +109,7 @@ function calc(){
     var availBack=monthlyIncome*0.36-debts-taxMonthly-insMonthly-pmiMonthly;
     var piPmt=Math.min(availFront,availBack);
     if(piPmt<=0){maxHome=0;break;}
-    var maxLoan=piPmt*(1-Math.pow(1+r,-n))/r;
+    var maxLoan=r>0?piPmt*(1-Math.pow(1+r,-n))/r:piPmt*n;
     maxHome=maxLoan+down;
   }
   if(maxHome<=0){document.getElementById('ac-results').style.display='none';return;}
