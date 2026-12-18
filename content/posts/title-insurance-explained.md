@@ -20,10 +20,10 @@ faqs:
     a: "Boundary disputes can be covered, particularly if the issue stems from an error in the legal description of the property in the deed or a survey error that existed before closing. Enhanced policies often provide broader coverage for encroachment issues. This is exactly the kind of scenario worth asking about before you purchase your policy."
   - q: "Where can I get unbiased guidance if I'm unsure what coverage I need?"
     a: "HUD-approved housing counselors can help you understand your options without trying to sell you anything. They're a genuinely useful resource, especially for first-time buyers who are processing a lot of new information at once. A real estate attorney in your state is also a strong option if the property history is complicated."
-author: "Susan Taylor"
-author_slug: "susan-taylor"
-author_title: "Credit and Qualifying"
-author_bio: "Susan Taylor is the byline used at Mortgage Advisor Guide for articles on credit scores and mortgage qualification. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you've ever sat at a [closing](/what-are-typical-closing-costs-for-a-home-buyer/) table and watched a stack of documents slide across to you, you know the feeling: pages blur together, numbers swim, and somewhere in the middle of it all someone mentions "title insurance" like it's an obvious line item you've already thought through. Most people haven't. They nod, sign, and move on. Then, years later, some of them get a letter they never expected, from a creditor or an heir or a municipality, claiming some legal right to the property they thought they owned outright. That's the moment title insurance either saves them or doesn't.

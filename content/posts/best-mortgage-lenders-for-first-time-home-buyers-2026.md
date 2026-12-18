@@ -19,10 +19,10 @@ faqs:
    a: "Neither is universally better. Local lenders and community banks often have deeper knowledge of state and local assistance programs, stronger relationships with local appraisers and title companies, and more flexibility in underwriting for buyers with unusual financial situations. National lenders and online lenders often offer faster processing, more competitive pricing through scale, and a smoother digital experience. My honest advice: get at least one quote from a local lender or credit union and at least one from a larger lender or broker. Let the Loan Estimates do the talking."
  - q: "What if I have student loan debt? Will it disqualify me?"
    a: "Student loans don't automatically disqualify you, but they affect your debt-to-income (DTI) ratio, which lenders use to determine how much mortgage you can carry. DTI is calculated by dividing your total monthly debt payments (including the proposed mortgage) by your gross monthly income. Conventional loans typically allow a maximum DTI of 45 to 50%. FHA loans can go up to 57% in some cases. What matters is how your servicer reports your monthly payment. If your loans are in deferment or on an income-driven plan, different loan programs calculate the payment differently. Ask your lender specif"
-author: "Susan Taylor"
-author_slug: "susan-taylor"
-author_title: "Credit and Qualifying"
-author_bio: "Susan Taylor is the byline used at Mortgage Advisor Guide for articles on credit scores and mortgage qualification. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've found the house. The offer got accepted. And now your loan officer is rattling off terms like "LTV ratio," "PMI," "points," and "DTI" like you've been in the mortgage business for twenty years. Meanwhile, you're nodding along and quietly panicking, wondering if you're about to sign the most expensive document of your life without really understanding it. A common mistake among first-time buyers is walking into the lender selection process completely unprepared, then settling for the first pre-approval letter they receive without understanding what other options look like.

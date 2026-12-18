@@ -20,10 +20,10 @@ faqs:
     a: "Home value is the total estimated worth of the property. Home equity is only the portion of that value you actually own, meaning what's left after subtracting all debt secured by the home. A $500,000 home with a $400,000 mortgage has $100,000 in equity, not $500,000."
   - q: "Will my lender use the same value I calculated?"
     a: "Probably not exactly. When you apply for a loan, your lender orders an independent appraisal, and that number controls the transaction. If the appraisal comes in lower than your estimate, your borrowable equity shrinks accordingly. It's one of the most common sources of frustration in home equity borrowing, and it's why knowing your number in advance matters."
-author: "Robert Kim"
-author_slug: "robert-kim"
-author_title: "Refinancing"
-author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You probably already know you have equity in your home. What you might not know is exactly how much, or whether the number you're thinking of is accurate. That gap matters more than most people realize, especially if you're considering refinancing, taking out a home equity loan, or just trying to nail down your actual net worth.

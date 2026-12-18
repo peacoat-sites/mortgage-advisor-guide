@@ -20,10 +20,10 @@ faqs:
    a: "Usually yes, though some lenders qualify for appraisal waivers through automated valuation models (Fannie Mae's Collateral Underwriter, for example). Whether you get one depends on your equity level, loan type, and the lender's guidelines. If your neighborhood has seen value declines since you purchased, a required appraisal can come in lower than expected and derail the loan or change your pricing tier."
  - q: "Can I refinance if I've had a late payment in the past year?"
    a: "It depends on how recent and how severe. A single 30-day late from eight or nine months ago won't automatically disqualify you, but it will affect your credit score and possibly your rate tier. Most conventional programs get stricter with 60-day or 90-day lates, especially on the mortgage itself. FHA refinance programs can sometimes be more flexible, but they come with mortgage insurance that may offset the rate benefit."
-author: "Maria Santos"
-author_slug: "maria-santos"
-author_title: "First-Time Buyers"
-author_bio: "Maria Santos is the byline used at Mortgage Advisor Guide for articles on first-time buyer programs and the steps of a purchase. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people refinance at exactly the wrong time, for exactly the wrong reason. A common mistake is locking in a "great deal" without understanding the break-even math, which can cost an extra $14,000 or more over the life of the loan.

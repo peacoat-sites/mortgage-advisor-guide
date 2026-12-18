@@ -19,10 +19,10 @@ faqs:
    a: "Business debt that appears on your personal credit report is counted against your debt-to-income ratio. Business debt that is solely in your business name (with no personal guarantee reported to credit bureaus) typically is not. However, if you have an S-corp or LLC and personally guaranteed a business loan, expect it to show up in your DTI calculation. This is a common surprise that changes borrowers' qualifying amounts significantly."
  - q: "Should I choose a fixed or adjustable rate as a self-employed borrower?"
    a: "This is less about your employment type and more about your financial situation and timeline. Self-employed income can be variable, which makes many people lean toward the stability of a fixed rate. But if you have a strong cash flow, a realistic plan to pay down or refinance, and you're buying in a rate environment where adjustable rates offer meaningful savings, an ARM might make sense. Read through the comparison of fixed vs. adjustable rate mortgages before you decide. There's no universal right answer."
-author: "Maria Santos"
-author_slug: "maria-santos"
-author_title: "First-Time Buyers"
-author_bio: "Maria Santos is the byline used at Mortgage Advisor Guide for articles on first-time buyer programs and the steps of a purchase. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You run your own business, your accountant is brilliant at minimizing your taxable income, and you just got turned down for a mortgage. Sound familiar? This trap catches self-employed borrowers every single time. The same tax strategy that saves you thousands in April becomes the thing that kills your loan application in June. Experienced underwriters consistently find that self-employed borrowers aren't riskier than W-2 employees. They just need to understand a completely different rulebook before walking into a lender's office.

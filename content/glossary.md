@@ -3,8 +3,8 @@ title: "Mortgage Glossary: 47 Terms Explained in Plain English"
 date: 2026-07-15
 slug: "glossary"
 description: "Every mortgage term you keep running into, defined in plain English. 47 definitions, alphabetical, written for beginners."
-author: "Jennifer Walsh"
-author_slug: "jennifer-walsh"
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 

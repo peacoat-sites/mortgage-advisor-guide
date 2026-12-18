@@ -19,10 +19,10 @@ faqs:
    a: "Several factors affect escrow amounts: your specific insurance coverage and policy type, the exact assessed value of your property versus theirs, when each property was last reassessed, and whether either of you has any tax exemptions like a homestead exemption. Even two nearly identical houses on the same street can have different tax and insurance profiles. If you think your taxes are too high, you can appeal your property assessment through your county assessor's office."
  - q: "What is an escrow impound account, and is it different?"
    a: "These are the same thing. 'Impound account' is simply the term used more commonly in western states like California, while 'escrow account' is the term used in most of the country. Both refer to the same mechanism: a servicer-managed account that collects funds for taxes and insurance as part of your monthly mortgage payment."
-author: "Ethan Chen"
-author_slug: "ethan-chen"
-author_title: "Housing Market"
-author_bio: "Ethan Chen is the byline used at Mortgage Advisor Guide for articles on housing market data, rates and the buying process. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You close on your home, you're handed a stack of papers thicker than a phone book, and somewhere buried in there is a section about an escrow account that your loan officer breezes past in about forty-five seconds. A year later, your mortgage payment jumps by $180 a month and you have no idea why. Nobody warned you this could happen. Escrow confusion is one of the top reasons borrowers feel blindsided after closing, and it's almost entirely preventable with a little upfront understanding.

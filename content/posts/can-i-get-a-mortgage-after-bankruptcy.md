@@ -8,10 +8,10 @@ description: "Learn how to rebuild credit and qualify for a mortgage after bankr
 image: "/img/heroes/8303380.jpg"
 categories: ["Qualification"]
 tags: ["credit score", "mortgage approval"]
-author: "Maria Santos"
-author_slug: "maria-santos"
-author_title: "First-Time Buyers"
-author_bio: "Maria Santos is the byline used at Mortgage Advisor Guide for articles on first-time buyer programs and the steps of a purchase. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "can-i-get-a-mortgage-after-bankruptcy"
 affiliate_disclosure: true
 faqs:

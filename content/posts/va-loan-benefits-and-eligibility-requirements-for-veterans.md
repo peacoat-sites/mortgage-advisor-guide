@@ -19,10 +19,10 @@ faqs:
    a: "You can sell anytime. If you've paid off the loan, your entitlement is restored (you'll need to apply for that restoration). If someone assumes your VA loan, be careful: your entitlement stays tied up until the loan is paid off unless the assumptor is also a qualifying veteran who agrees to substitute their entitlement."
  - q: "Is a VA loan only for single-family homes?"
    a: "No. VA loans can be used for condos (the condo development must be VA-approved), manufactured homes, and new construction, in addition to standard single-family homes. The VA-approved condo list is a real constraint though. Check the VA's condo lookup tool before you fall in love with a specific unit."
-author: "Ethan Chen"
-author_slug: "ethan-chen"
-author_title: "Housing Market"
-author_bio: "Ethan Chen is the byline used at Mortgage Advisor Guide for articles on housing market data, rates and the buying process. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many veterans don't realize how strong their VA loan benefit is until they compare it to conventional options. Some spend months worrying about down payments or paying for PMI quotes they'd never needed. That frustration is avoidable with a clear understanding of the benefit upfront.

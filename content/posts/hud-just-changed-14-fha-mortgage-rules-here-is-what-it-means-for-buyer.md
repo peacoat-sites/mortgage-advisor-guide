@@ -6,10 +6,10 @@ description: "HUD has updated 14 FHA mortgage rules, impacting homebuyers nation
 image: "/img/heroes/7734569.jpg"
 categories: ["trending"]
 tags: ["fha loans", "federal regulations"]
-author: "Susan Taylor"
-author_slug: "susan-taylor"
-author_title: "Credit and Qualifying"
-author_bio: "Susan Taylor is the byline used at Mortgage Advisor Guide for articles on credit scores and mortgage qualification. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "hud-just-changed-14-fha-mortgage-rules-here-is-what-it-means-for-buyer"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z

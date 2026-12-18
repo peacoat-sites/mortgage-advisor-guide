@@ -19,10 +19,10 @@ faqs:
    a: "Not necessarily. Longer locks cost more, either through a slightly higher rate or explicit fees. If your closing timeline is reliable and your file is clean, a shorter lock period saves money. A longer lock is worth the cost when your timeline is uncertain, you're buying new construction, or your file has complexities that might slow underwriting."
  - q: "Should I lock before I find a house?"
    a: "Generally, no. Some lenders offer pre-lock programs, but without a purchase price and closing date, a lock doesn't have much meaning. Focus on getting pre-approved, knowing your loan program, and understanding the rate environment. Lock once you have a signed contract and a real closing date to anchor the decision."
-author: "Robert Kim"
-author_slug: "robert-kim"
-author_title: "Refinancing"
-author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most borrowers ask the wrong question. They spend hours watching rate trackers and refreshing mortgage news sites, waiting for the perfect moment to lock, as if they're trying to time the stock market. The real question isn't "when will rates be lowest?" It's "when do I need certainty, and what does certainty cost me?"

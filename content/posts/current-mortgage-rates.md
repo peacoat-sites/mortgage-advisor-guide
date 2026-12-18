@@ -6,12 +6,12 @@ slug: "current-mortgage-rates"
 description: "Live 30-year and 15-year mortgage rate benchmarks, refreshed monthly from Federal Reserve data, with a plain-English guide to reading them before you lock."
 image: "/img/heroes/8292885.jpg"
 categories: ["Rates"]
-author: "Jennifer Walsh"
-author_slug: "jennifer-walsh"
-author_title: "Loan Process"
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 tags: ["mortgage rates", "federal reserve"]
 lastmod: 2026-07-08
-author_bio: "Jennifer Walsh is the byline used at Mortgage Advisor Guide for articles on the mortgage process and what underwriters look at. It is a pen name, not a loan officer or underwriter; how articles are researched and checked is explained in our editorial standards."
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 ---
 
 Rate shopping starts with knowing the benchmark. The table below pulls the national average 30-year and 15-year fixed rates straight from the Federal Reserve's published series, updated at the start of every month. These are not lender quotes. They are the baseline the whole market prices against, and knowing where they sit tells you whether the offer in front of you is competitive or padded.
@@ -34,4 +34,4 @@ The benchmark also tells you which direction the wind is blowing. Mortgage rates
 
 Most rate pages online are either stale or quietly wired to a lead-generation form that shows you a teaser number to capture your contact details. This table is neither. It refreshes automatically from a public Federal Reserve dataset, it shows the same figure to everyone, and it links back to the source so you can verify it. Use it as a reference point, then get real quotes from at least three lenders before you commit.
 
-Jennifer Walsh writes about mortgage rates and home financing at Mortgage Advisor Guide, focused on helping borrowers read the market without the sales pitch.
+The Mortgage Advisor Guide Editorial Team writes about mortgage rates and home financing at Mortgage Advisor Guide, focused on helping borrowers read the market without the sales pitch.

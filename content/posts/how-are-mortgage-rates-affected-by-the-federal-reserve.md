@@ -6,10 +6,10 @@ description: "The Fed affects mortgage rates indirectly: it sets short-term rate
 image: "/img/heroes/36675777.jpg"
 categories: ["Rates"]
 tags: ["federal reserve", "mortgage rates"]
-author: "Maria Santos"
-author_slug: "maria-santos"
-author_title: "First-Time Buyers"
-author_bio: "Maria Santos is the byline used at Mortgage Advisor Guide for articles on first-time buyer programs and the steps of a purchase. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-are-mortgage-rates-affected-by-the-federal-reserve"
 affiliate_disclosure: true
 faqs:

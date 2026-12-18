@@ -20,10 +20,10 @@ faqs:
    a: "Technically 620, but practically speaking, you'll get significantly better pricing at 680 and above. The difference in rate and PMI cost between a 640 score and a 720 score can be meaningful over the life of a loan."
  - q: "Is FHA harder to get approved for than conventional?"
    a: "In some ways, FHA is actually more forgiving. It allows higher debt-to-income ratios and lower credit scores. However, the property condition requirements mean the home you're buying has to pass a stricter appraisal. So it's not harder, just different, and the friction shows up in different places depending on your situation."
-author: "Jennifer Walsh"
-author_slug: "jennifer-walsh"
-author_title: "Loan Process"
-author_bio: "Jennifer Walsh is the byline used at Mortgage Advisor Guide for articles on the mortgage process and what underwriters look at. It is a pen name, not a loan officer or underwriter; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most first-time buyers walk in thinking they already know the answer. FHA loans are for people with bad credit. Conventional loans are for people who have their act together. That's backwards, and it costs people thousands.

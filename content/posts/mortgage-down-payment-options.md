@@ -19,10 +19,10 @@ faqs:
    a: "They look at two to three months of bank statements and trace large deposits. This is called 'sourcing and seasoning.' If money appeared in your account recently from an unclear source, the lender will ask questions. Cash sitting under the mattress that you deposit right before applying is a problem. Money that's been in your account for at least 60 days is generally considered 'seasoned' and requires less documentation."
  - q: "Can I put down more than 20% if I want to?"
    a: "Absolutely, and some buyers choose to, especially if they want lower monthly payments, plan to stay long-term, or are buying in a high-cost market where the loan amount would otherwise be enormous. There's no cap on how much you can put down. Just make sure it doesn't compromise your liquid reserves or your other financial goals."
-author: "Jennifer Walsh"
-author_slug: "jennifer-walsh"
-author_title: "Loan Process"
-author_bio: "Jennifer Walsh is the byline used at Mortgage Advisor Guide for articles on the mortgage process and what underwriters look at. It is a pen name, not a loan officer or underwriter; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people believe you need 20% down to buy a house. That single myth keeps more qualified buyers on the sidelines than almost anything else. Many qualified borrowers with solid income, clean credit, and real savings have talked themselves out of homeownership because they were chasing a number they didn't actually need. Today's mortgage market offers down payment options ranging from zero to 20% and beyond, each with its own set of tradeoffs, costs, and qualifying requirements. Understanding those differences can mean the gap between buying a home this year and waiting three more years for a savings target you may not need.

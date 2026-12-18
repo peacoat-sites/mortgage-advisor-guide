@@ -20,10 +20,10 @@ faqs:
    a: "Forbearance pauses or reduces your payments for a defined period. A deferral typically moves the missed payments to the end of your loan as a non-interest-bearing balance due at payoff. Deferral is often the resolution offered after a forbearance period ends, if your financial situation has stabilized. They work in sequence, not as alternatives to each other."
  - q: "If I do a short sale, will I owe taxes on the forgiven debt?"
    a: "Possibly. Forgiven debt is generally treated as income by the IRS, which means it can trigger a tax bill. The Mortgage Forgiveness Debt Relief Act has been extended multiple times and may provide an exclusion for debt forgiven on a primary residence, but the rules have a history of expiring and being renewed, so you need to confirm current status with a tax professional before you close a short sale."
-author: "Maria Santos"
-author_slug: "maria-santos"
-author_title: "First-Time Buyers"
-author_bio: "Maria Santos is the byline used at Mortgage Advisor Guide for articles on first-time buyer programs and the steps of a purchase. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Being two months behind on your mortgage isn't a crisis yet. Three months is where lenders start the formal clock. Four months in with no contact, borrowers often lose options because they don't know what to request from their servicer.

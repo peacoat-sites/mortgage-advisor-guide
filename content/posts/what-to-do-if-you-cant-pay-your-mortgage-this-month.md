@@ -20,10 +20,10 @@ faqs:
    a: "This depends on your loan type and the specific forbearance agreement. For federally backed loans, lump-sum repayment at the end of forbearance is generally not required. You should have options to repay through a repayment plan, modification, or deferral. But you have to ask what the post-forbearance options are before you agree to anything, and get it in writing."
  - q: "What if I've already missed several payments and haven't contacted my servicer?"
    a: "Call today. Seriously. Even if you're three or four months behind, you're likely still within the window where loss mitigation options exist. The servicer cannot begin the formal foreclosure sale until a loss mitigation application submitted on time has been evaluated. A HUD-approved housing counselor can help you determine exactly where you stand and what's still available to you."
-author: "Ethan Chen"
-author_slug: "ethan-chen"
-author_title: "Housing Market"
-author_bio: "Ethan Chen is the byline used at Mortgage Advisor Guide for articles on housing market data, rates and the buying process. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 The call I dreaded most in my underwriting years wasn't from a loan officer or an auditor. It was the one that started, "I don't know what to do. I can't make this payment." I took a lot of those calls. And the single biggest mistake I watched borrowers make, over and over, was waiting too long to act because they were embarrassed or convinced things would work themselves out.

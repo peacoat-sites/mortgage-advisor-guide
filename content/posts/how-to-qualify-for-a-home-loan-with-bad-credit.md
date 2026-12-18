@@ -19,10 +19,10 @@ faqs:
    a: "Yes, in several ways. A larger down payment lowers your loan-to-value ratio, which reduces lender risk. It can also function as a compensating factor that some underwriters weigh favorably when credit is marginal. Reaching 10% down specifically matters for FHA applicants with scores between 500 and 579, since it's required at that score range. And a larger down payment reduces your monthly mortgage insurance cost on FHA loans."
  - q: "Should I wait to buy, or apply now with my current credit?"
    a: "This is genuinely a personal decision that depends on your local housing market, your financial stability, and how close you are to a score threshold that would meaningfully improve your terms. In some markets, waiting 12 months while improving your credit could mean paying significantly more for the same house. In others, the opposite might be true. Run the numbers for your specific situation, talk to a HUD-approved counselor, and don't let either a lender or a fear of waiting make that decision for you. The truth is, people qualify for mortgages every single day with credit histories that co"
-author: "Maria Santos"
-author_slug: "maria-santos"
-author_title: "First-Time Buyers"
-author_bio: "Maria Santos is the byline used at Mortgage Advisor Guide for articles on first-time buyer programs and the steps of a purchase. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Yes, it is often possible to get approved for a home loan with poor credit, but the loan program and lender set the real minimum score.** FHA allows scores as low as 500 with 10% down, or 580 with 3.5% down, though many lenders add stricter minimums. VA, USDA and non-QM loans have their own standards, and debt-to-income ratio, payment history and down payment also count.

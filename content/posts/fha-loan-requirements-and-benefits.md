@@ -19,10 +19,10 @@ faqs:
    a: "Yes, and for many borrowers this is actually part of the strategy. Once you've built enough equity (typically 20% or more), you can refinance into a conventional loan and eliminate the ongoing MIP. How long that takes depends on your home's appreciation and how much of the principal you've paid down. Run the numbers on a break-even timeline before assuming the refi will definitely make sense."
  - q: "Are FHA interest rates lower than conventional rates?"
    a: "Not necessarily. The interest rate gap between FHA and conventional loans is often small, and in some cases FHA rates come in slightly lower. The bigger cost difference comes from the mortgage insurance structure, since FHA charges a 1.75% upfront premium plus an annual premium that may last for the life of the loan. A borrower who qualifies for both should ask each lender for a Loan Estimate and compare the total monthly payment and total cost over their expected ownership period, not just the stated interest rate."
-author: "Susan Taylor"
-author_slug: "susan-taylor"
-author_title: "Credit and Qualifying"
-author_bio: "Susan Taylor is the byline used at Mortgage Advisor Guide for articles on credit scores and mortgage qualification. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-23T18:00:00Z
 ---
 You saved up $12,000, your credit score sits at 620, and the conventional loan officer just told you to come back when you have 20% down. Sound familiar? That scenario plays out in loan offices across the country every week, and it's exactly the situation FHA loans were designed to solve. But here's what most people miss: FHA loans aren't just a consolation prize for buyers who can't qualify for conventional financing. For the right borrower, they're a genuinely strategic choice. The key is understanding what you're actually getting, including the parts your loan officer might not volunteer.

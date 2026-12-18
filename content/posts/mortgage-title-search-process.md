@@ -19,10 +19,10 @@ faqs:
    a: "The closing doesn't automatically fall apart. Many title defects are resolvable: a lien can be paid off, a clerical error can be corrected with a new filing, a missing release can be obtained. The title company coordinates this process. If the defect is serious and can't be cleared, you typically have the right to cancel the contract under a standard title contingency."
  - q: "Can I do my own title search?"
    a: "Technically, public records are public. You could search them yourself. Practically, a self-conducted title search won't satisfy a lender, won't produce insurable title, and requires knowing exactly what to look for across multiple record systems. This is not a DIY project with a margin for error. Use a licensed title company or real estate attorney."
-author: "Robert Kim"
-author_slug: "robert-kim"
-author_title: "Refinancing"
-author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're three weeks from [closing](/how-to-read-a-closing-disclosure-before-signing/), the movers are booked, and your loan officer calls to say the title search turned up a lien from a contractor who worked on the house six years ago. The seller swears they never hired anyone by that name. Suddenly your closing date is a memory and you're learning, the hard way, what a title search actually does. Buyers often don't understand what a title search does until a problem surfaces during the closing process.

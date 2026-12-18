@@ -21,10 +21,10 @@ faqs:
    a: "Yes, they're different. Cash to close is the total amount you need to bring to closing, and it includes your down payment plus closing costs minus any credits (like a seller concession or earnest money already paid). Closing costs are just one component of that total number. Always ask for the cash to close figure early so you're planning against the right target."
  - q: "If I refinance, do I pay closing costs again?"
    a: "Yes. Refinancing involves an entirely new loan, which means a new appraisal, new title work, new origination fees, and new prepaids. Refinance closing costs typically run 2% to 5% of the new loan amount, similar to a purchase. The break-even calculation is essential: divide your closing costs by your monthly savings to find out how many months it takes to recoup the expense. If you're not planning to stay long enough to hit that break-even point, a refinance may cost you money even at a lower rate."
-author: "Susan Taylor"
-author_slug: "susan-taylor"
-author_title: "Credit and Qualifying"
-author_bio: "Susan Taylor is the byline used at Mortgage Advisor Guide for articles on credit scores and mortgage qualification. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 
 lastmod: 2026-11-16T16:00:00Z
 ---

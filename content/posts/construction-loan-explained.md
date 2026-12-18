@@ -8,10 +8,10 @@ description: "Learn how construction loans work, what the 20% down payment cover
 image: "/img/heroes/33405084.jpg"
 categories: ["Loan Types"]
 tags: ["construction loans", "down payment"]
-author: "Maria Santos"
-author_slug: "maria-santos"
-author_title: "First-Time Buyers"
-author_bio: "Maria Santos is the byline used at Mortgage Advisor Guide for articles on first-time buyer programs and the steps of a purchase. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "construction-loan-explained"
 affiliate_disclosure: true
 faqs:

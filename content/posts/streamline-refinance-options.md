@@ -20,10 +20,10 @@ faqs:
    a: "For FHA, VA, and USDA streamline refinances, the appraisal is generally waived, which means your current home value isn't a factor in qualifying. This is one of the primary advantages of streamline programs for borrowers in flat or declining markets who couldn't qualify for a conventional refinance due to insufficient equity."
  - q: "How long does a streamline refinance take to close?"
    a: "Faster than a standard refinance, but not instant. Most streamline refinances close in 20 to 30 days, compared to 45 to 60 days for a full conventional refinance. The reduced documentation requirements remove a major source of delays, but title work, lender capacity, and state recording requirements still take time. Don't let any lender promise you a two-week close without a good explanation for how they'll get there."
-author: "Robert Kim"
-author_slug: "robert-kim"
-author_title: "Refinancing"
-author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You already have the loan. You've been paying it for years. Your credit score has improved, rates have dropped, or both. So you think: refinance. Then you hit the wall. Paperwork, income verification, appraisals, the whole painful dance again. Here's what most coverage won't tell you: depending on your loan type, you might qualify for a streamline refinance that skips most of that friction. Not all of it, but most.

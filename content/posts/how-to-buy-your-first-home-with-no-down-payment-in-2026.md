@@ -19,10 +19,10 @@ faqs:
    a: "VA loans allow purchases of up to four units if you occupy one as your primary residence, which is one of the more powerful features of the program. USDA is single-family only. FHA allows two-to-four units with 3.5% down (not zero), so combined with a DPA program covering that 3.5%, it's technically possible. The underwriting on multi-unit purchases is more complex regardless of program."
  - q: "How long does the process take compared to a conventional purchase?"
    a: "USDA loans add a processing step because they require approval from the USDA itself, not just the lender. That can add two to four weeks to your closing timeline, sometimes more if the USDA office is backed up. VA and FHA with DPA programs run closer to a standard 30-45 day close, though DPA programs sometimes have their own funding timelines. If you're in a competitive market, understand that sellers know USDA closings take longer, and it can affect your offer's appeal."
-author: "Maria Santos"
-author_slug: "maria-santos"
-author_title: "First-Time Buyers"
-author_bio: "Maria Santos is the byline used at Mortgage Advisor Guide for articles on first-time buyer programs and the steps of a purchase. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Zero down sounds like a trick. It isn't, but it does come with trade-offs that most articles either bury in paragraph fourteen or skip entirely. Let's fix that.

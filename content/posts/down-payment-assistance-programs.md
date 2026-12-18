@@ -20,10 +20,10 @@ faqs:
    a: "If your assistance was structured as a forgivable loan with a five or ten-year forgiveness period and you sell before that period ends, you'll typically be required to repay a prorated portion of the assistance from your sale proceeds. The specific terms vary by program. Read your second mortgage agreement carefully before you sign, and factor this into your plans if you think there's any chance you'll move within the first several years."
  - q: "Are down payment assistance programs taxable?"
    a: "Generally, grant-based assistance that you don't repay may have tax implications, though the specifics depend on the program structure and how it's characterized. Forgivable loans are treated differently than outright grants in some cases. This is a question worth putting directly to a tax professional, not just your loan officer, before you close."
-author: "Robert Kim"
-author_slug: "robert-kim"
-author_title: "Refinancing"
-author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You saved $8,000 and thought you were finally close. Then you ran the actual numbers and realized that a 20% down payment on a median-priced home in your area looks more like $60,000 or $70,000. That gap can feel crushing.

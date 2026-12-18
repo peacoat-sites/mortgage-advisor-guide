@@ -20,10 +20,10 @@ faqs:
    a: "No. Paying or not paying points has no direct effect on your credit score. The mortgage itself will appear on your credit report and affect your score through on-time payments, balance owed, and account age. But the decision to pay points at closing has no credit impact."
  - q: "Is paying points worth it in a high-rate environment?"
    a: "It depends entirely on your time horizon and break-even calculation. In a high-rate environment, buyers sometimes pay points hoping to refinance when rates drop, but if they refinance, they lose the benefit of the points. The counter-argument is that paying points now gives you a manageable payment today, and if you never refinance, you've protected yourself long-term. There's no universal right answer. Run the math for your specific loan, not anyone else's."
-author: "Maria Santos"
-author_slug: "maria-santos"
-author_title: "First-Time Buyers"
-author_bio: "Maria Santos is the byline used at Mortgage Advisor Guide for articles on first-time buyer programs and the steps of a purchase. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A loan estimate may include a line for "Discount Points: 1.000 ($4,200)." A loan officer might mention it briefly, note that it'll lower your rate, then move on. It's easy to miss the significance: if you don't ask what that actually means for your loan, you could end up paying thousands of dollars without understanding what you're buying.

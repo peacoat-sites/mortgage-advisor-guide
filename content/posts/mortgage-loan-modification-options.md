@@ -19,10 +19,10 @@ faqs:
    a: "You don't legally need one, and many borrowers successfully navigate modifications on their own or with a HUD-approved counselor. An attorney makes sense if you're also navigating foreclosure proceedings simultaneously, if you believe your servicer is violating federal servicing rules, or if your loan situation is unusually complex. Free legal aid may also be available through your state's bar association if affordability is a concern."
  - q: "What happens if I can't sustain even the modified payment?"
    a: "It depends on whether you had a trial modification made permanent or not. If the modification was permanent and you default again, the servicer may pursue foreclosure, and re-modification is possible but not guaranteed. Some investor guidelines allow only one modification in the life of a loan. This is why it's critical to be realistic about what payment you can truly sustain before agreeing to a modification offer. Accepting a payment that's still too high just delays the problem."
-author: "Ethan Chen"
-author_slug: "ethan-chen"
-author_title: "Housing Market"
-author_bio: "Ethan Chen is the byline used at Mortgage Advisor Guide for articles on housing market data, rates and the buying process. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A job loss, medical crisis, or major change in household income can leave you unable to make your mortgage payment. When that happens, the fear is real. Lenders have far more tools to help than they voluntarily advertise. Loan modification is a formal process with rules, timelines, and outcomes. Understanding how it works before you call your servicer can mean the difference between keeping your home and losing it.

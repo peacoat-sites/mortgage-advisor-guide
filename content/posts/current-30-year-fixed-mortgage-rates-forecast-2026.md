@@ -19,10 +19,10 @@ faqs:
    a: "If you're closing within 60 days, locking is generally the lower-risk move. Floating only makes sense if you have strong reason to believe rates are falling soon and you're comfortable with the possibility they move against you. Most buyers aren't in a position to absorb a 0.25% to 0.5% upward move."
  - q: "What credit score do I need to get the best mortgage rate in 2026?"
    a: "Conventional lenders typically reserve their best pricing tiers for borrowers at 760 and above. You can qualify with a lower score, but you'll pay for it in rate, points, or both. Getting to 760 or higher before you apply is one of the highest-return moves a borrower can make."
-author: "Ethan Chen"
-author_slug: "ethan-chen"
-author_title: "Housing Market"
-author_bio: "Ethan Chen is the byline used at Mortgage Advisor Guide for articles on housing market data, rates and the buying process. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-23T18:00:00Z
 ---
 Nobody knows exactly where mortgage rates are going in 2026. Not me, not the Fed, not the economists at Goldman Sachs who get paid very well to be wrong on a regular basis. What I *can* do is walk you through what the forecasts actually say, why they disagree with each other, and, more practically, how to think about the timing question if you're trying to decide whether to buy, wait, or refinance in the next 12 to 18 months.

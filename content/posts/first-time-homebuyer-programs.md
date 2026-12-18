@@ -20,10 +20,10 @@ faqs:
    a: "Longer than a standard purchase, generally. The additional approval layers required by state agencies and DPA providers typically add one to three weeks to the process. In competitive markets where sellers want quick closings, this can put buyers using assistance at a disadvantage. Talk to your lender early about realistic timelines, and review the mortgage approval timeline guide to understand where delays typically occur."
  - q: "Can I combine a first-time buyer program with seller concessions?"
    a: "Sometimes. It depends on the loan type and how the program structures the assistance. FHA and conventional loans have limits on how much sellers can contribute toward closing costs based on your down payment percentage. Stacking seller concessions on top of DPA requires careful coordination to stay within those limits and avoid issues at the closing table. Your lender needs to map this out before you make an offer."
-author: "Ethan Chen"
-author_slug: "ethan-chen"
-author_title: "Housing Market"
-author_bio: "Ethan Chen is the byline used at Mortgage Advisor Guide for articles on housing market data, rates and the buying process. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You saved up for three years, kept your credit clean, and finally feel ready to buy a home. Then you sit down with a loan officer who rattles off a list of programs you've never heard of, hands you a stack of pamphlets, and sends you home more confused than when you walked in. That happens constantly, and it costs buyers real money. First-time homebuyer programs are among the most underused tools in residential lending. Some offer thousands of dollars in down payment assistance. Others knock a meaningful amount off your interest rate. But you have to know what exists, what you actually qualify for, and what strings come attached before you can use them wisely.

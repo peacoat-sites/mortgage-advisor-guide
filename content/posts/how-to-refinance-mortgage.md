@@ -19,10 +19,10 @@ faqs:
    a: "You'll typically need your two most recent years of federal tax returns and W-2s, your two most recent pay stubs, two to three months of bank and investment account statements, your current mortgage statement, and proof of homeowner's insurance. Self-employed borrowers may also need profit and loss statements and business bank records."
  - q: "Is a no-closing-cost refinance ever a good deal?"
    a: "It can be, particularly if you plan to sell or refinance again within a few years. Rolling costs into the rate or loan balance in exchange for not paying out of pocket limits your upfront risk when your time horizon is short. But if you'll stay in the home for 10 or more years, paying closing costs upfront and securing a lower rate will almost always cost you less overall."
-author: "Robert Kim"
-author_slug: "robert-kim"
-author_title: "Refinancing"
-author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your neighbor just mentioned she refinanced and cut her monthly payment by several hundred dollars. You're three years into a 30-year mortgage you took out when rates were near historic highs. Now you're wondering if you've been leaving money on the table.

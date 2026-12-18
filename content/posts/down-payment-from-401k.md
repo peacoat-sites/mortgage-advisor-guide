@@ -8,10 +8,10 @@ description: "Learn how to use your 401(k) for a down payment, including rules, 
 image: "/img/heroes/7937682.jpg"
 categories: ["Getting Started"]
 tags: ["retirement funds", "down payment", "tax deductions"]
-author: "Susan Taylor"
-author_slug: "susan-taylor"
-author_title: "Credit and Qualifying"
-author_bio: "Susan Taylor is the byline used at Mortgage Advisor Guide for articles on credit scores and mortgage qualification. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "down-payment-from-401k"
 affiliate_disclosure: true
 faqs:

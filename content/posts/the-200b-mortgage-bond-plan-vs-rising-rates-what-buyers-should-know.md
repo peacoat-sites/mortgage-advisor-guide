@@ -7,10 +7,10 @@ description: "The $200B mortgage bond plan aims to stabilize housing costs amid 
 image: "/img/heroes/11348120.jpg"
 categories: ["trending"]
 tags: ["mortgage rates", "federal reserve"]
-author: "Robert Kim"
-author_slug: "robert-kim"
-author_title: "Refinancing"
-author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "the-200b-mortgage-bond-plan-vs-rising-rates-what-buyers-should-know"
 affiliate_disclosure: true
 ---

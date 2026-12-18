@@ -20,10 +20,10 @@ faqs:
    a: "It's typically a fully amortizing payment: the remaining balance at the start of repayment is divided across the repayment term at the current interest rate, calculated to pay off the balance entirely by the end of the term. If your rate is variable, the payment recalculates as the rate changes."
  - q: "Can I renew or extend my HELOC before repayment starts?"
    a: "Some lenders allow a renewal or extension, but it's not guaranteed and usually requires a new application, updated appraisal, and credit review. Don't plan your finances around an extension you haven't been approved for yet."
-author: "Robert Kim"
-author_slug: "robert-kim"
-author_title: "Refinancing"
-author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 A HELOC looks simple on paper. You borrow against your home equity, pay interest while you draw, then pay it back. What loan officers rarely explain clearly is that the repayment phase can hit your budget like a wall, and a surprising number of borrowers don't see it coming until they're already in it.

@@ -20,10 +20,10 @@ faqs:
    a: "Leave room. Your income might fluctuate, your expenses will grow, and something in that house will break. The buyers who feel most comfortable over a five to ten year horizon are almost never the ones who maxed out their pre-approval. Buying 15% to 20% below your maximum qualification gives you breathing room for raises, additional savings, and surprises. Homes should build wealth. They shouldn't create chronic financial stress."
  - q: "Can I use bonuses or side income to qualify for a larger loan?"
    a: "Lenders can use bonus or self-employment income if it's documented and consistent over a two-year history. A single large bonus won't typically count. Variable income that's been consistent and appears on two years of tax returns can be averaged and included. Just be careful about qualifying based on income you aren't certain will continue. Lenders verify history. They can't verify the future. Only you know whether that bonus is truly reliable or whether it was a one-time event."
-author: "Jennifer Walsh"
-author_slug: "jennifer-walsh"
-author_title: "Loan Process"
-author_bio: "Jennifer Walsh is the byline used at Mortgage Advisor Guide for articles on the mortgage process and what underwriters look at. It is a pen name, not a loan officer or underwriter; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most buyers walk into a lender's office knowing exactly one number: the pre-approval amount. They treat it like scripture. A common mistake is treating a pre-approval amount as a target rather than a ceiling. Many buyers discover months later that the monthly payment strains their budget more than expected. A pre-approval tells you what a lender is willing to risk. It tells you almost nothing about what you can actually afford.

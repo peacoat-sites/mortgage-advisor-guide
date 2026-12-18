@@ -6,10 +6,10 @@ description: "First-time homebuyers are getting older. Discover why the average 
 image: "/img/heroes/4246012.jpg"
 categories: ["trending"]
 tags: ["first-time buyers", "down payment"]
-author: "Ethan Chen"
-author_slug: "ethan-chen"
-author_title: "Housing Market"
-author_bio: "Ethan Chen is the byline used at Mortgage Advisor Guide for articles on housing market data, rates and the buying process. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "why-the-typical-first-time-buyer-is-now-40-not-30"
 affiliate_disclosure: true
 ---

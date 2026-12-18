@@ -19,10 +19,10 @@ faqs:
    a: "Prequalification is a quick estimate based on unverified information you provide. Preapproval requires documentation, a credit pull, and a formal review. In practical terms, a prequalification tells you roughly what you might qualify for; a preapproval is a conditional commitment. If you're making offers on houses, prequalification won't cut it."
  - q: "What can disqualify me after preapproval?"
    a: "Plenty. A new credit account or large purchase that changes your DTI. A job change, especially from salaried to self-employed. A large unexplained deposit in your bank account. A low appraisal on the specific property. Or updated documents that show income lower than originally presented. Preapproval is conditional, and the conditions can change if your circumstances do. Keep your financial life stable from application through closing."
-author: "Maria Santos"
-author_slug: "maria-santos"
-author_title: "First-Time Buyers"
-author_bio: "Maria Santos is the byline used at Mortgage Advisor Guide for articles on first-time buyer programs and the steps of a purchase. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most preapproval guides tell you to "gather your documents and contact a lender." That's about as useful as telling someone to "buy low, sell high." What they skip is the sequence, the friction points, and the three or four places where borrowers quietly torpedo their own applications before they've even found a house.

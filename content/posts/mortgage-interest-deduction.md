@@ -7,10 +7,10 @@ description: "Learn how the mortgage interest deduction works, current $750,000 
 image: "/img/heroes/23224993.jpg"
 categories: ["Taxes"]
 tags: ["tax deductions", "federal regulations"]
-author: "Robert Kim"
-author_slug: "robert-kim"
-author_title: "Refinancing"
-author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "mortgage-interest-deduction"
 affiliate_disclosure: true
 faqs:

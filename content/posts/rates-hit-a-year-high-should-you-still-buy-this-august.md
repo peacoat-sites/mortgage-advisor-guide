@@ -8,10 +8,10 @@ description: "Mortgage rates reached their highest level in a year. Discover whe
 image: "/img/heroes/8293650.jpg"
 categories: ["trending"]
 tags: ["mortgage rates", "first-time buyers"]
-author: "Susan Taylor"
-author_slug: "susan-taylor"
-author_title: "Credit and Qualifying"
-author_bio: "Susan Taylor is the byline used at Mortgage Advisor Guide for articles on credit scores and mortgage qualification. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "rates-hit-a-year-high-should-you-still-buy-this-august"
 affiliate_disclosure: true
 ---

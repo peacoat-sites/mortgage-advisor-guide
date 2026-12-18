@@ -20,10 +20,10 @@ faqs:
    a: "This is where the FHA mortgage insurance earns its premium. HECMs are non-recourse loans, which means you or your estate can never owe more than the home's appraised value at the time of sale. If your loan balance is $300,000 and the home sells for $240,000, FHA makes up the difference to the lender. Your heirs won't be on the hook for the shortfall."
  - q: "Is a reverse mortgage ever actually a good idea?"
    a: "I'll be honest here too: yes, sometimes. For a borrower who is house-rich and cash-poor, has no heirs who need to inherit the home, wants to age in place, and fully understands the costs and obligations involved, a reverse mortgage can provide genuine financial relief and stability. The HECM line of credit strategy, in particular, has attracted serious attention from financial planners as a legitimate retirement income tool, not just a product of last resort. The key is that it has to be the right product for the right situation, with eyes fully open."
-author: "Jennifer Walsh"
-author_slug: "jennifer-walsh"
-author_title: "Loan Process"
-author_bio: "Jennifer Walsh is the byline used at Mortgage Advisor Guide for articles on the mortgage process and what underwriters look at. It is a pen name, not a loan officer or underwriter; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're 71, your house is paid off, and it's worth $420,000. Your Social Security check covers utilities and groceries, barely. Your neighbor mentions a reverse mortgage, and suddenly that late-night TV commercial product doesn't sound so sketchy anymore. Hold on though. Before you call that 800 number, you need to understand what you're actually signing, because a reverse mortgage is one of the most misunderstood financial products Americans encounter, and the gap between what borrowers think they're getting and what actually happens can be massive.

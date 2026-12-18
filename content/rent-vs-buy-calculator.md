@@ -5,8 +5,8 @@ date: 2026-06-10
 slug: "rent-vs-buy-calculator"
 description: "Compare the true cost of renting vs. buying a home over 5, 10, 15, or 20 years. Our calculator factors in equity, appreciation, taxes, and maintenance."
 categories: ["Home Buying"]
-author: "Susan Taylor"
-author_slug: "susan-taylor"
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
 image: "https://images.pexels.com/photos/27920274/pexels-photo-27920274.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
 ---
 

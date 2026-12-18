@@ -19,10 +19,10 @@ faqs:
     a: "Yes. The CFPB's loan estimate explainer and several lender websites provide closing cost calculators. These give you a reasonable ballpark, but don't treat any estimate as final until you have an actual Loan Estimate (which lenders are required to issue within three business days of a complete application). That document gives you the numbers you can actually hold them to. If you want to go deeper, this home-buying workbook can help you map out the full picture (note: this site may earn a commission on purchases made through that link)."
   - q: "Do closing costs vary a lot by state?"
     a: "Significantly. A CoreLogic/Bankrate analysis from 2021 found average closing costs ranging from under $2,000 in some Midwestern states to over $6,000 in New York, not counting taxes. When you factor in transfer taxes, the gap widens further. Pennsylvania, Maryland, New York, Delaware, and Washington DC are consistently among the most expensive states for buyers in terms of total closing costs. If you're relocating from a low-cost state to a high-cost one, this can catch you completely off guard."
-author: "Robert Kim"
-author_slug: "robert-kim"
-author_title: "Refinancing"
-author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Closing costs when buying a house typically run 2% to 5% of the loan amount**, and 3% to 4% is more realistic in most markets. On a $350,000 mortgage, the full range is roughly $7,000 to $17,500. The total depends on the state, loan type, lender and title company, and high-cost areas with transfer taxes, such as New York and Maryland, can exceed 5%.

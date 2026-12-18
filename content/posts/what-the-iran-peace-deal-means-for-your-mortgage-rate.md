@@ -6,10 +6,10 @@ description: "Discover how the Iran peace deal could impact U.S. mortgage rates,
 image: "/img/heroes/29998475.jpg"
 categories: ["trending"]
 tags: ["mortgage rates", "federal reserve"]
-author: "Robert Kim"
-author_slug: "robert-kim"
-author_title: "Refinancing"
-author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "what-the-iran-peace-deal-means-for-your-mortgage-rate"
 affiliate_disclosure: true
 lastmod: 2026-07-08

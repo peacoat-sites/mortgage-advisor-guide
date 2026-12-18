@@ -7,10 +7,10 @@ description: "Calculate your home loan refinance break even point instantly. See
 image: "/img/heroes/7578909.jpg"
 categories: ["Refinancing"]
 tags: ["refinancing", "closing costs"]
-author: "Ethan Chen"
-author_slug: "ethan-chen"
-author_title: "Housing Market"
-author_bio: "Ethan Chen is the byline used at Mortgage Advisor Guide for articles on housing market data, rates and the buying process. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "break-even-point-calculator-for-refinancing-a-home-loan"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z

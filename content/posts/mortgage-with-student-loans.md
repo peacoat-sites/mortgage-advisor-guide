@@ -19,10 +19,10 @@ faqs:
    a: "Absolutely. As covered above, the repayment plan determines which payment figure lenders use in your DTI calculation. An income-driven plan with a documented, active monthly payment is generally treated more favorably than a $0 payment or a deferred account. Make sure your repayment status is clearly documented because underwriters won't guess in your favor."
  - q: "Can I get a mortgage with a high student loan balance but low monthly payments?"
    a: "Yes, and this is exactly the scenario where IDR plans can help. A $150,000 loan balance is less of an obstacle if your documented monthly payment is $200 than if it's imputed at $1,500. High balance with low documented payment is workable. High balance with unclear repayment status is the scenario that creates the most underwriting headaches."
-author: "Jennifer Walsh"
-author_slug: "jennifer-walsh"
-author_title: "Loan Process"
-author_bio: "Jennifer Walsh is the byline used at Mortgage Advisor Guide for articles on the mortgage process and what underwriters look at. It is a pen name, not a loan officer or underwriter; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You sat down with a loan officer last spring, excited about finally buying a house, and walked out confused and deflated. Your income looked fine. Your credit score was decent. But those student loans kept coming up. The loan officer mentioned something about your "[debt-to-income ratio](/what-debt-to-income-ratio-do-you-need-for-a-home-loan/)" being too high, threw out a few numbers, and suddenly the house you'd been picturing felt a lot further away. If that sounds familiar, you're not alone. The situation is almost never as hopeless as it feels in that moment. But you do need to understand what's actually happening under the hood.

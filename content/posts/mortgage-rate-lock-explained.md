@@ -20,10 +20,10 @@ faqs:
     a: "No, and this is a critical distinction. A rate lock means the lender will honor that rate if the loan closes and meets all the conditions of the approval. It does not mean the loan is approved or that it will close. If underwriting finds a problem, the lender can still decline the loan even with a locked rate. The lock is a pricing commitment, not an approval commitment."
   - q: "Do rate locks work differently for new construction loans?"
     a: "Yes, significantly. New construction timelines are notoriously unpredictable. Many builders have preferred lenders who offer extended lock programs, sometimes 90 days to a year, built specifically for their construction timelines. These extended locks typically cost more, and some programs require you to re-lock or pay a fee if construction runs long. Always read the lock agreement in full on a new construction deal. The terms are almost always more complicated than a standard purchase lock."
-author: "Jennifer Walsh"
-author_slug: "jennifer-walsh"
-author_title: "Loan Process"
-author_bio: "Jennifer Walsh is the byline used at Mortgage Advisor Guide for articles on the mortgage process and what underwriters look at. It is a pen name, not a loan officer or underwriter; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You find your dream home, negotiate a great price, and lock in a 6.875% rate on a Tuesday. By Friday, rates jump to 7.25%. You just saved yourself roughly $180 a month on a $400,000 loan. That's not luck. That's a rate lock working exactly as it should. But I've also watched the opposite play out: borrowers who locked too early, paid extension fees they didn't budget for, and in a few cases, lost their locks entirely because they didn't understand the expiration rules. A rate lock is one of the most powerful tools in a mortgage transaction, and it's one of the least explained.

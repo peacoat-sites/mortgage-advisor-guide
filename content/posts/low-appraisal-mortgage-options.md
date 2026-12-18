@@ -20,10 +20,10 @@ faqs:
    a: "No. The lender's loan amount is capped at a percentage of the appraised value, not the purchase price. You can't borrow your way over the gap. The cash to cover it has to come from you."
  - q: "How common are low appraisals, and is this worth worrying about?"
    a: "More common than most buyers expect. Studies from CoreLogic have shown that in certain price ranges and markets, appraisal shortfalls can affect 10-15% of transactions, though that number shifts significantly with market conditions. It's worth understanding your options before you make an offer, not after the appraisal report lands in your inbox."
-author: "Ethan Chen"
-author_slug: "ethan-chen"
-author_title: "Housing Market"
-author_bio: "Ethan Chen is the byline used at Mortgage Advisor Guide for articles on housing market data, rates and the buying process. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A low appraisal doesn't kill a deal. It just changes the math in ways most buyers aren't prepared for, and that panic is exactly what sellers and listing agents count on.

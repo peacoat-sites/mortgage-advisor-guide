@@ -11,15 +11,9 @@ layout: "about-page"
 
 Mortgage Advisor Guide explains how mortgages work, from qualifying and choosing a loan type to closing and refinancing.
 
-## Who writes here
+## Who writes here
 
-Articles are published under pen names, each covering one part of the site:
-
-- **[Ethan Chen](/ethan-chen/)**: housing market data, rates and the buying process
-- **[Jennifer Walsh](/jennifer-walsh/)**: the mortgage process and what underwriters look at
-- **[Maria Santos](/maria-santos/)**: first-time buyer programs and the steps of a purchase
-- **[Robert Kim](/robert-kim/)**: refinancing math, rate strategy and closing costs
-- **[Susan Taylor](/susan-taylor/)**: credit scores and mortgage qualification
+Every article is published under one byline, the Mortgage Advisor Guide Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
 ## How we work
 

@@ -20,10 +20,10 @@ faqs:
    a: "They absolutely can. Student loans count toward your back-end DTI whether you're in repayment or in deferment. For deferred loans, lenders often use 1% of the outstanding balance as the assumed monthly payment. On a $100,000 student loan balance, that's $1,000 per month added to your DTI calculation, even if you aren't currently making payments."
  - q: "Is it possible to qualify with no down payment?"
    a: "Yes, through VA loans (for eligible veterans and active-duty service members) and USDA loans (for properties in eligible rural and suburban areas). Some state and local housing finance agencies also offer down payment assistance programs that can effectively get you to zero out of pocket. These programs are worth researching before assuming you need to wait years to save a full down payment."
-author: "Susan Taylor"
-author_slug: "susan-taylor"
-author_title: "Credit and Qualifying"
-author_bio: "Susan Taylor is the byline used at Mortgage Advisor Guide for articles on credit scores and mortgage qualification. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You fill out a mortgage application feeling reasonably confident. Good job, money in the bank, no major debt. Then the loan officer calls back and tells you that you don't qualify. No explanation that actually makes sense. Just a polite version of "no." This happens to thousands of people every year, and in most cases it's completely preventable. The problem isn't that borrowers are bad financial risks. The problem is that almost nobody explains what lenders are actually looking for before you apply.

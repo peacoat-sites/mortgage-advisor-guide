@@ -19,10 +19,10 @@ faqs:
    a: "You have a short window (typically 30 to 45 days per your policy's cancellation notice) to find a replacement policy. Notify your lender immediately. Don't wait until you have a new policy in hand. Lenders can move quickly toward force-placed insurance once they receive a cancellation notice, and you don't want to be scrambling on day 29. If you're in a high-risk area and the private market is dropping you, look into state-run FAIR Plan programs, which exist specifically for this situation."
  - q: "Can I get a lower deductible to satisfy my lender?"
    a: "Yes, if your lender's requirement and your budget allow. But going lower than the lender's maximum deductible isn't required, and a higher deductible generally lowers your premium. Just make sure your deductible stays within the lender's maximum threshold (often 5% of dwelling coverage for wind/hail, sometimes stricter for standard perils). Some borrowers choose a high-deductible policy to reduce premiums and self-insure the gap. That's a defensible strategy, but pair it with an emergency fund that can actually cover the deductible."
-author: "Robert Kim"
-author_slug: "robert-kim"
-author_title: "Refinancing"
-author_bio: "Robert Kim is the byline used at Mortgage Advisor Guide for articles on refinancing math, rate strategy and closing costs. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You close on your dream home in three days. The lender calls to confirm your homeowners insurance is in place. You give them the policy number, feeling prepared. Then they come back with a problem: your dwelling coverage limit is $180,000 but your loan balance is $340,000. The policy you bought doesn't meet their requirements, and closing is now in jeopardy. This situation is entirely avoidable once you understand what lenders actually require and why.

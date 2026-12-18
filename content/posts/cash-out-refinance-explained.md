@@ -20,10 +20,10 @@ faqs:
    a: "Only if the funds are used to buy, build, or substantially improve your primary or secondary residence. If you pull $60,000 out to renovate your kitchen, the interest on that portion may be deductible. If you use it to pay off car loans or take a vacation, it's generally not. Tax law is specific and your situation is unique, so consult a tax professional before assuming any deduction applies."
  - q: "How long does a cash-out refinance take to close?"
    a: "Typically 30 to 45 days from application to closing, though some lenders move faster and some take longer. Appraisal scheduling, title work, and underwriting volume are the biggest variables. Rushed timelines sometimes mean less thorough review, so don't let urgency push you into accepting terms you haven't fully evaluated."
-author: "Ethan Chen"
-author_slug: "ethan-chen"
-author_title: "Housing Market"
-author_bio: "Ethan Chen is the byline used at Mortgage Advisor Guide for articles on housing market data, rates and the buying process. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've been paying your mortgage for eight years. Your home is worth $120,000 more than you owe. And your kitchen still has the laminate countertops and fluorescent lighting from 1994. A cash-out refinance sounds like the obvious answer, and your loan officer is enthusiastic. But before you sign anything, you need to understand exactly what you're trading away, because this product has real costs that often get buried under the excitement of a big check.

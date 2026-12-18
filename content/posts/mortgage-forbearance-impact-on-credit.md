@@ -7,10 +7,10 @@ description: "Learn how mortgage forbearance affects your credit score, what len
 image: "/img/heroes/7014464.jpg"
 categories: ["Hardship Options"]
 tags: ["credit score", "foreclosure"]
-author: "Jennifer Walsh"
-author_slug: "jennifer-walsh"
-author_title: "Loan Process"
-author_bio: "Jennifer Walsh is the byline used at Mortgage Advisor Guide for articles on the mortgage process and what underwriters look at. It is a pen name, not a loan officer or underwriter; how articles are researched and checked is explained in our editorial standards."
+author: "Mortgage Advisor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "mortgage-forbearance-impact-on-credit"
 affiliate_disclosure: true
 faqs:
