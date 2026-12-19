@@ -1,0 +1,17 @@
+{
+ "steps": {
+  "title": "Find down payment programs",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Check your state HFA",
+   "Contact city or county housing",
+   "Talk to nonprofit housing counselors",
+   "Look at employer and community programs",
+   "Ask lenders about assistance"
+  ],
+  "watch": {
+   "1": "Funds run dry, so a program that was open last spring may be paused.",
+   "5": "Build in extra days, and don't sign a contract with a short closing date until you know the assistance is reserved."
+  }
+ }
+}
