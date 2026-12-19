@@ -1,5 +1,5 @@
 ---
-title: "How To Qualify For A Manufactured Home Mortgage"
+title: "How to Qualify for a Manufactured Home Mortgage"
 date: 2026-06-19T17:35:29.674805+00:00
 draft: false
 description: "Learn how manufactured home mortgages work, loan types available, lender requirements, and how to finance your manufactured home purchase with confidence."

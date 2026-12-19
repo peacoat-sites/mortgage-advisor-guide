@@ -1,5 +1,5 @@
 ---
-title: "Today's Mortgage Rates Explained: What You Need To Know"
+title: "Today's Mortgage Rates Explained: What You Need to Know"
 date: 2026-05-28T10:49:48.293673+00:00
 draft: false
 description: "Discover how mortgage rates work today, what drives them up or down, and how to secure the best rate for your home loan. Updated insights for smart borrowers."

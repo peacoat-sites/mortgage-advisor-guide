@@ -1,5 +1,5 @@
 ---
-title: "Lock In Your Rate: The Right Time To Act"
+title: "Lock in Your Rate: The Right Time to Act"
 date: 2026-06-07T16:59:50.538856+00:00
 draft: false
 description: "Lock in your mortgage rate when rates are rising, your closing date is set, and you feel financially secure. Learn the best timing strategies to save thousands."

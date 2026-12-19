@@ -1,5 +1,5 @@
 ---
-title: "How PMI Really Works On Your Mortgage"
+title: "How PMI Really Works on Your Mortgage"
 date: 2026-05-29T18:32:25.042407+00:00
 draft: false
 description: "Learn what PMI is, why lenders require it, how much it costs, and when you can cancel it to stop paying private mortgage insurance on your home loan."

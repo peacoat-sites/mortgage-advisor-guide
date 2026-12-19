@@ -1,5 +1,5 @@
 ---
-title: "Self-Employed? Here's How To Get Approved For A Mortgage"
+title: "Self-Employed? Here's How to Get Approved for a Mortgage"
 date: 2026-05-19T02:53:08.294316+00:00
 draft: false
 description: "Get approved for a mortgage as a self-employed borrower. Learn about income documentation, credit requirements, and lender options to secure your home loan."

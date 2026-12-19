@@ -1,5 +1,5 @@
 ---
-title: "What Happens at Your Mortgage Closing Appointment"
+title: "What Happens at Your Mortgage Closing Appointment?"
 date: 2026-11-18T22:44:21.654613+00:00
 draft: false
 description: "Learn what to expect at mortgage closing: documents you'll sign, costs to review, final walkthrough details, and how long the process takes."

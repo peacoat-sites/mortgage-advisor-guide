@@ -1,5 +1,5 @@
 ---
-title: "Virginia Condo Requirements: What Buyers Need To Know"
+title: "Virginia Condo Requirements: What Buyers Need to Know"
 date: 2026-07-14T16:57:10.535996+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false

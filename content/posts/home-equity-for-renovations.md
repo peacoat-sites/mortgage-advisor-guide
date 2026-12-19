@@ -1,5 +1,5 @@
 ---
-title: "Tap Your Home's Equity To Fund Major Renovations"
+title: "Tap Your Home's Equity to Fund Major Renovations"
 date: 2026-06-30T17:31:44.415953+00:00
 draft: false
 description: "Learn how to use home equity to fund renovations, boost property value, and choose the best loan option for your next home improvement project."

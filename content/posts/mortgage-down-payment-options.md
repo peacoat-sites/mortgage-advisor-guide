@@ -1,5 +1,5 @@
 ---
-title: "Down Payment Options Beyond The Traditional 20%"
+title: "Down Payment Options Beyond the Traditional 20%"
 date: 2026-05-21T02:04:16.273662+00:00
 draft: false
 description: "Explore mortgage down payment options including conventional, FHA, VA, and USDA loans. Learn how much you need and find programs to help you buy your home soone"

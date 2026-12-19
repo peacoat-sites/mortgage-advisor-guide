@@ -1,5 +1,5 @@
 ---
-title: "What Does an Underwriter Look For When Approving a Mortgage?"
+title: "What Does an Underwriter Look for When Approving a Mortgage?"
 date: 2026-07-10T17:31:26.491676+00:00
 lastmod: 2026-12-14T16:00:00Z
 draft: false
