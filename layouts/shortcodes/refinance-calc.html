@@ -88,11 +88,15 @@ function calc(){
   document.getElementById('rf-savings').textContent=fmt(savings)+'/mo';
   document.getElementById('rf-breakeven').textContent=Math.ceil(breakevenMos)+' mo';
   document.getElementById('rf-int-saved').textContent=fmt(intSaved);
+  document.getElementById('rf-int-saved').previousElementSibling&&(document.getElementById('rf-int-saved').previousElementSibling.textContent=intSaved<0?'Extra interest and costs':'Total interest saved');
 
   var v=document.getElementById('rf-verdict');
-  if(stay>breakevenYrs){
-    v.textContent='Refinancing makes sense — you\'ll break even in '+Math.ceil(breakevenMos)+' months and save '+fmt(intSaved)+' in total interest.';
+  if(stay>breakevenYrs&&intSaved>=0){
+    v.textContent='Refinancing looks worthwhile: you break even in '+Math.ceil(breakevenMos)+' months and save about '+fmt(intSaved)+' in interest and costs over the life of the loan.';
     v.className='calc-callout good';
+  } else if(stay>breakevenYrs){
+    v.textContent='Your payment drops and you break even in '+Math.ceil(breakevenMos)+' months, but the longer term means about '+fmt(-intSaved)+' more in interest and costs over the life of the loan. A shorter new term would cut that.';
+    v.className='calc-callout warn';
   } else {
     v.textContent='You\'d sell or move before breaking even ('+Math.ceil(breakevenMos)+' months needed). Refinancing costs more than you\'d save in that window.';
     v.className='calc-callout warn';

@@ -52,31 +52,14 @@
         </div>
       </div>
       <div class="calc-callout" id="ac-callout">
-        Lenders may approve up to 43% DTI — but staying under 36% keeps your budget healthy.
+        Lenders may approve up to 43% DTI, but staying under 36% keeps your budget healthy.
       </div>
       <p class="calc-note">Estimates for planning. Actual approval depends on credit score, loan type, and lender guidelines. Get pre-approved before house hunting.</p>
     </div>
   </div>
 </div>
 
-<style>
-.calc-wrap{margin:30px 0;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
-.calc-header{padding:15px 20px;background:var(--surface2,#f5f2ec);font-weight:800;font-size:1.1rem}
-.calc-body{padding:20px}
-.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px}
-.calc-label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted,#6b6860)}
-.calc-input{width:100%;padding:12px 13px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:10px;font-size:16px;color:var(--text,#1a1a18);background:var(--surface,#fff);box-sizing:border-box;font-family:inherit;transition:border-color .15s,box-shadow .15s}
-.calc-input:focus{outline:none;border-color:var(--accent,#c2410c);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent,#c2410c) 20%,transparent)}
-.results-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
-.calc-card{background:var(--surface2,#f5f2ec);border-radius:12px;padding:14px 16px;text-align:center}
-.card-label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted,#6b6860)}
-.card-value{display:block;font-size:1.7rem;font-weight:800;color:var(--accent,#c2410c);line-height:1.15;margin:2px 0}
-.calc-callout{margin-top:16px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--accent,#c2410c) 10%,#fff);border:1px solid color-mix(in srgb,var(--accent,#c2410c) 35%,transparent);font-size:.95rem;line-height:1.5}
-.calc-callout.good{background:color-mix(in srgb,#16a34a 10%,#fff);border-color:color-mix(in srgb,#16a34a 35%,transparent)}
-.calc-callout.warn{background:color-mix(in srgb,#ea580c 10%,#fff);border-color:color-mix(in srgb,#ea580c 35%,transparent)}
-.calc-note{margin:16px 0 0;font-size:12px;color:var(--stone,#a09c94)}
-@media(max-width:560px){.card-value{font-size:1.4rem}}
-</style>
+
 
 <script>
 (function(){
@@ -96,7 +79,7 @@ function calc(){
   var r=rate/12/100;
   var n=term*12;
   var monthlyIncome=income/12;
-  var taxMonthly=0; // placeholder — iterative solve
+  var taxMonthly=0; // placeholder, iterative solve
   var insMonthly=ins/12;
 
   // Iterative solve: home price affects tax & PMI

@@ -85,15 +85,15 @@ function calc(){
   var backDTI=monthlyInc>0?(totalDebts+mortgage)/monthlyInc*100:0;
 
   var frontThresh=[
-    {limit:28,color:'#16a34a',label:'Excellent — lenders love under 28%'},
-    {limit:31,color:'#ca8a04',label:'Good — within standard guidelines'},
-    {limit:36,color:'#ea580c',label:'High — may limit loan options'},
-    {limit:999,color:'#dc2626',label:'Too high — most lenders will decline'}
+    {limit:28,color:'#2f7a4f',label:'Comfortable: under the common 28% housing guideline'},
+    {limit:36,color:'#9a6b12',label:'Above 28%: often fine if total debt stays in range'},
+    {limit:999,color:'#a8432c',label:'High: the housing payment is a large share of income'}
   ];
   var backThresh=[
-    {limit:36,color:'#16a34a',label:'Excellent — strong financial position'},
-    {limit:43,color:'#ca8a04',label:'Good — meets conventional guidelines'},
-    {limit:999,color:'#dc2626',label:'High — limited to FHA/VA programs'}
+    {limit:36,color:'#2f7a4f',label:'Strong: well inside most lenders\' limits'},
+    {limit:45,color:'#9a6b12',label:'Workable: within the usual conventional ceiling of 45%'},
+    {limit:50,color:'#a8432c',label:'High: may need compensating factors such as strong credit or reserves'},
+    {limit:999,color:'#a8432c',label:'Very high: above most program limits; paying down debt helps'}
   ];
 
   function setGauge(valId,barId,labelId,pct,thresholds){

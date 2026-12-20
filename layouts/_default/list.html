@@ -1,6 +1,7 @@
 {{ define "main" }}
 {{- $label := partial "topic-label.html" .Title -}}
 {{- $isTerm := eq .Kind "term" -}}
+{{- $hub := false -}}{{- if $isTerm -}}{{- $hub = index (site.Data.hubs | default dict) (index (split (strings.TrimSuffix "/" .RelPermalink) "/") 2) -}}{{- end -}}
 <div class="dw-page dw-listpage">
   <header class="dw-sheet-head">
     <div class="dw-art-tb">
@@ -9,8 +10,8 @@
     </div>
     <div class="dw-art-main">
       <nav class="dw-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/posts/">All guides</a></nav>
-      <h1 class="dw-h1">{{ if $isTerm }}{{ $label }}{{ else if eq .Kind "taxonomy" }}{{ if eq .Data.Plural "tags" }}All tags{{ else }}All topics{{ end }}{{ else }}{{ .Title }}{{ end }}</h1>
-      {{ with .Description }}<p class="dw-lede">{{ . }}</p>{{ else }}{{ if $isTerm }}<p class="dw-lede">{{ len .Pages }} plain-English {{ cond (eq (len .Pages) 1) "answer" "answers" }} about {{ lower $label }}, newest first.</p>{{ end }}{{ end }}
+      <h1 class="dw-h1">{{ if $hub }}{{ $hub.h1 }}{{ else if $isTerm }}{{ $label }}{{ else if eq .Kind "taxonomy" }}{{ if eq .Data.Plural "tags" }}All tags{{ else }}All topics{{ end }}{{ else }}{{ .Title }}{{ end }}</h1>
+      {{ if $hub }}<p class="dw-lede">{{ $hub.intro }}</p>{{ else }}{{ with .Description }}<p class="dw-lede">{{ . }}</p>{{ else }}{{ if $isTerm }}<p class="dw-lede">{{ len .Pages }} plain-English {{ cond (eq (len .Pages) 1) "answer" "answers" }} about {{ lower $label }}, newest first.</p>{{ end }}{{ end }}{{ end }}
     </div>
   </header>
 
@@ -25,6 +26,38 @@
   {{ $top := slice }}
   {{ range partial "rank-posts.html" .Pages }}{{ if and (lt (len $top) 3) (gt (index $pop .RelPermalink | default 0) 0) }}{{ $top = $top | append . }}{{ end }}{{ end }}
   <div class="dw-page-body">
+    {{ with $hub }}
+    {{ if $.Content }}
+    <section class="hub-tool" aria-labelledby="hub-tool-h">
+      <h2 id="hub-tool-h">{{ .tool_heading }}</h2>
+      <div class="dw-prose">{{ $.Content }}</div>
+    </section>
+    {{ end }}
+    {{ with .tool_link }}
+    <aside class="dw-panel" aria-label="Related tool">
+      <div><h2 class="dw-panel-title">{{ .title }}</h2><p>{{ .text }}</p></div>
+      <a href="{{ .url }}" class="dw-btn">{{ .button }}</a>
+    </aside>
+    {{ end }}
+    <section class="hub-sec" aria-labelledby="hub-list-h">
+      <h2 id="hub-list-h">{{ .list_heading }}</h2>
+      {{ $tag := cond .ordered "ol" "ul" }}
+      {{ printf "<%s class=\"hub-items%s\">" $tag (cond .ordered " is-steps" "") | safeHTML }}
+        {{ range .items }}
+        <li>{{ if .url }}<a href="{{ .url }}">{{ end }}<h3>{{ .name }}</h3><p>{{ .text }}</p>{{ if .url }}<span class="hub-more">Read the guide</span></a>{{ end }}</li>
+        {{ end }}
+      {{ printf "</%s>" $tag | safeHTML }}
+    </section>
+    {{ with .compare }}
+    <section class="hub-sec" aria-labelledby="hub-cmp-h">
+      <h2 id="hub-cmp-h">{{ .caption }}</h2>
+      <div class="dw-prose"><table>
+        <thead><tr>{{ range .columns }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
+        <tbody>{{ range .rows }}<tr>{{ range $i, $c := . }}{{ if eq $i 0 }}<th scope="row">{{ $c }}</th>{{ else }}<td>{{ $c }}</td>{{ end }}{{ end }}</tr>{{ end }}</tbody>
+      </table></div>
+    </section>
+    {{ end }}
+    {{ end }}
     {{ if ge (len $top) 2 }}
     <section class="dw-listblock" aria-labelledby="dw-mp">
       <h2 id="dw-mp">Most read{{ if $isTerm }} in {{ $label }}{{ end }}</h2>
@@ -36,7 +69,7 @@
     </section>
     {{ end }}
     <section class="dw-listblock" aria-labelledby="dw-all">
-      <h2 id="dw-all">{{ if $isTerm }}Every {{ lower $label }} guide{{ else }}Every guide{{ end }}</h2>
+      <h2 id="dw-all">{{ if $hub }}All guides on this topic{{ else if $isTerm }}Every {{ lower $label }} guide{{ else }}Every guide{{ end }}</h2>
       <ol class="dw-rowlist">
         {{ range .Pages.ByPublishDate.Reverse }}
         <li data-path="{{ .RelPermalink }}">

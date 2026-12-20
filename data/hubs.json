@@ -1,0 +1,659 @@
+{
+ "closing": {
+  "h1": "Get ready to close on your home",
+  "intro": "You are getting from signed contract to keys in hand, and this page helps you work out what you will pay and what to check along the way. Use the calculator to estimate your costs, then follow the steps below.",
+  "tool_heading": "How much cash will you need at closing?",
+  "list_heading": "Steps to get through closing",
+  "ordered": true,
+  "items": [
+   {
+    "name": "Estimate your closing costs",
+    "text": "Closing costs typically run 2% to 5% of the loan amount, and 3% to 4% is more realistic in most markets. Lender fees, third-party charges and prepaids all add up, so budget for each group.",
+    "url": "/what-are-typical-closing-costs-for-a-home-buyer/"
+   },
+   {
+    "name": "Understand the title search",
+    "text": "A title search checks public records to confirm the seller can legally sell and that no hidden liens or claims come with the home. Your lender requires its own title policy, and an owner's policy that protects you is optional.",
+    "url": "/mortgage-title-search-process/"
+   },
+   {
+    "name": "Review your Closing Disclosure",
+    "text": "You get three business days to review it before closing, so use them. Start with the loan terms box on page 1, then compare every fee to your Loan Estimate and ask about anything that went up.",
+    "url": "/how-to-read-a-closing-disclosure-before-signing/"
+   },
+   {
+    "name": "Confirm your cash to close",
+    "text": "The Closing Disclosure shows the exact amount to bring, usually by wire transfer or cashier's check. Before wiring anything, call the title company on a number you found independently and confirm the account details.",
+    "url": "/what-happens-at-a-mortgage-closing-appointment/"
+   },
+   {
+    "name": "Do the final walk-through",
+    "text": "This visit usually happens within 24 hours before closing. It confirms the home is in the agreed condition and that promised repairs were done. Raise problems now, because your options narrow after you sign.",
+    "url": "/what-happens-at-a-mortgage-closing-appointment/"
+   },
+   {
+    "name": "Sign at the closing appointment",
+    "text": "Closing typically takes 1-2 hours, and you should bring a government-issued ID. Of the many documents you sign, the Promissory Note, Deed of Trust and Closing Disclosure matter most.",
+    "url": "/what-happens-at-a-mortgage-closing-appointment/"
+   }
+  ],
+  "meta": "Estimate your closing costs, then work through the title search, Closing Disclosure review, cash to close, walk-through and signing, step by step."
+ },
+ "cost-factors": {
+  "h1": "Understand your mortgage costs",
+  "intro": "You are trying to work out what you will really pay each month beyond principal and interest. This page helps you find the extra costs that apply to your loan and see which ones you can change.",
+  "tool_heading": "How much will PMI cost me each month?",
+  "list_heading": "Costs that add to your mortgage payment",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Private mortgage insurance (PMI)",
+    "text": "PMI usually applies to conventional loans with less than 20% down. It protects the lender if you default, not you, and it comes in several structures, such as borrower-paid, lender-paid, single-premium and split-premium.",
+    "url": "/pmi-explained-mortgage/"
+   },
+   {
+    "name": "What PMI costs each month",
+    "text": "Your premium depends on your down payment, credit score, loan type and the insurer your lender uses. The same loan amount can carry very different monthly PMI costs.",
+    "url": "/average-cost-of-private-mortgage-insurance-per-month/"
+   },
+   {
+    "name": "Dropping PMI",
+    "text": "Your lender must cancel borrower-paid PMI automatically when your balance reaches 78% of the original purchase price. You can request cancellation at 80%.",
+    "url": "/pmi-removal-tracker/"
+   },
+   {
+    "name": "Homeowners insurance",
+    "text": "Lenders require a policy with enough dwelling coverage, usually tied to replacement cost, and they must be listed as the mortgagee. If coverage lapses, the lender can buy costly force-placed insurance and bill you for it.",
+    "url": "/homeowners-insurance-mortgage-requirement/"
+   },
+   {
+    "name": "Flood insurance",
+    "text": "If your home sits in a FEMA Special Flood Hazard Area and your loan is federally backed, flood coverage is required to close. The required minimum may not cover your belongings or the full cost of rebuilding.",
+    "url": "/flood-insurance-mortgage-requirement/"
+   },
+   {
+    "name": "Escrow account",
+    "text": "Your servicer collects part of each payment and uses it to pay your property taxes and homeowners insurance when they come due. FHA, VA and USDA loans require escrow, while many conventional loans allow you to waive it with enough equity.",
+    "url": "/mortgage-escrow-account-explained/"
+   },
+   {
+    "name": "Escrow shortage",
+    "text": "A shortage happens when actual tax or insurance bills come in higher than your servicer estimated. You can usually pay it in one lump sum or spread it over 12 months in your payment.",
+    "url": "/escrow-shortage-explained/"
+   },
+   {
+    "name": "APR vs interest rate",
+    "text": "The interest rate sets your monthly payment, while the APR folds in certain fees so you can compare the total cost of offers. A bigger gap between the two usually means more upfront fees or points.",
+    "url": "/what-is-apr-vs-interest-rate/"
+   }
+  ],
+  "meta": "See what adds to your mortgage payment: PMI, homeowners and flood insurance, escrow and APR. Estimate your monthly PMI cost with the calculator."
+ },
+ "getting-started": {
+  "h1": "Get started buying a home",
+  "intro": "You want to move from thinking about a purchase to a real plan. Use the calculator to see what price range fits your budget, then work through the steps in order.",
+  "tool_heading": "How much home can you afford?",
+  "list_heading": "Steps to buying a home",
+  "ordered": true,
+  "items": [
+   {
+    "name": "Get preapproved",
+    "text": "Check your credit reports from all three bureaus first, then have a lender review your income, assets, and credit. A real preapproval is a conditional commitment, which is different from a prequalification based on answers typed into a calculator.",
+    "url": "/step-by-step-guide-to-getting-preapproved-for-a-mortgage/"
+   },
+   {
+    "name": "Decide how much to put down",
+    "text": "You don't need 20% down. VA and USDA loans allow 0% for eligible borrowers, and FHA allows 3.5% with a credit score of 580 or higher. The 20% mark mainly matters for avoiding private mortgage insurance on a conventional loan.",
+    "url": "/mortgage-down-payment-options/"
+   },
+   {
+    "name": "Look for down payment help",
+    "text": "Many programs called grants are really forgivable or deferred second loans, so check whether you would ever have to repay the money. Also compare the rate on the first mortgage, because assistance can come with a higher one.",
+    "url": "/mortgage-down-payment-grants/"
+   },
+   {
+    "name": "Gather your documents",
+    "text": "Expect to provide two years of W-2s, recent pay stubs, tax returns, and statements for every account you hold, with every page included. Any large deposit that isn't a paycheck will need a paper trail showing where it came from.",
+    "url": "/home-loan-application-checklist/"
+   },
+   {
+    "name": "Budget for closing costs",
+    "text": "Closing costs cover lender fees, title and escrow charges, government fees, and prepaid items. On a $400,000 purchase, the range is $8,000-$20,000 depending on your state, loan type, and lender.",
+    "url": "/closing-cost-estimator/"
+   },
+   {
+    "name": "Understand your mortgage contingency",
+    "text": "This clause lets you walk away and keep your earnest money if the financing falls through on the terms in your contract. It has a deadline, often 21 to 45 days, and missing it can cost you that protection.",
+    "url": "/mortgage-contingency-explained/"
+   },
+   {
+    "name": "Get through underwriting",
+    "text": "The underwriter checks your credit, your ability to repay, and the property itself, and will usually ask for more documents along the way. Once every condition is cleared, you get a Clear to Close and can move to settlement.",
+    "url": "/mortgage-underwriting-process/"
+   }
+  ],
+  "meta": "Start your home purchase with an affordability calculator and clear steps: preapproval, down payment, documents, closing costs, contingencies, and underwriting."
+ },
+ "hardship-options": {
+  "h1": "Get help when you can't pay",
+  "intro": "You are trying to find a way through a mortgage you can no longer afford, or sort out who keeps the house after a life change. This page helps you tell the options apart so you know what to ask your servicer for.",
+  "list_heading": "Your hardship options",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Forbearance",
+    "text": "A temporary pause or reduction in your payments while you get back on your feet. Nothing is erased, so the skipped payments still have to be repaid through a lump sum, repayment plan, deferral, or modification.",
+    "url": "/how-does-a-mortgage-forbearance-agreement-work/"
+   },
+   {
+    "name": "Loan modification",
+    "text": "A permanent change to your existing loan, such as a lower rate, a longer term, or part of the balance set aside, so the payment becomes manageable. The debt is not forgiven, and servicers expect documented hardship and enough income to support the new payment.",
+    "url": "/mortgage-loan-modification-options/"
+   },
+   {
+    "name": "Short sale",
+    "text": "You sell the home for less than you owe, with the lender's approval. It needs a buyer and typically takes 3 to 6 months, and the remaining shortfall is typically forgiven.",
+    "url": null
+   },
+   {
+    "name": "Deed in lieu of foreclosure",
+    "text": "You voluntarily hand the title to the lender in exchange for release from the mortgage, with no foreclosure sale. Get any deficiency waiver in writing, and check for junior liens and possible tax on forgiven debt first.",
+    "url": "/deed-in-lieu-mortgage/"
+   },
+   {
+    "name": "Divorce mortgage buyout",
+    "text": "One spouse pays the other their share of the equity and refinances the loan into their own name. Keeping the house does not remove an ex from the mortgage, and the staying spouse has to qualify on one income.",
+    "url": "/mortgage-divorce-buyout/"
+   },
+   {
+    "name": "Quitclaim deed",
+    "text": "A deed that transfers ownership but does not move the debt, so you can still owe the loan after signing it away. It can also trigger a due-on-sale clause, so talk to your lender before recording one.",
+    "url": "/quitclaim-deed-mortgage/"
+   }
+  ],
+  "compare": {
+   "caption": "Hardship options compared by fit and main catch",
+   "columns": [
+    "Option",
+    "Who it suits",
+    "What changes",
+    "Main catch"
+   ],
+   "rows": [
+    [
+     "Forbearance",
+     "Short-term hardship expected to pass",
+     "Payments paused or reduced temporarily",
+     "Skipped payments must still be repaid"
+    ],
+    [
+     "Loan modification",
+     "Longer-term hardship, with some income",
+     "Loan terms permanently changed",
+     "Full application; no income likely means no approval"
+    ],
+    [
+     "Short sale",
+     "Underwater, with a buyer lined up",
+     "Home sold; shortfall typically forgiven",
+     "Needs buyer approval; takes months"
+    ],
+    [
+     "Deed in lieu",
+     "Underwater, other options exhausted",
+     "Title goes to lender, no foreclosure sale",
+     "Junior liens and tax on forgiven debt"
+    ],
+    [
+     "Divorce buyout",
+     "One spouse keeping the home",
+     "Refinance into one name, equity paid out",
+     "Must qualify on a single income"
+    ],
+    [
+     "Quitclaim deed",
+     "Moving ownership between people",
+     "Ownership moves, loan stays in place",
+     "Does not remove you from the mortgage"
+    ]
+   ]
+  },
+  "meta": "Compare mortgage hardship options: forbearance, loan modification, short sale, deed in lieu, divorce buyout and quitclaim deeds, and what each one really changes."
+ },
+ "home-equity": {
+  "h1": "Borrow against your home equity",
+  "intro": "You want to turn the equity in your home into cash, or fix a home equity loan or line you already have. This page helps you choose the right product, estimate how much you can access, and avoid payment surprises.",
+  "list_heading": "What to work out before you borrow",
+  "ordered": false,
+  "items": [
+   {
+    "name": "HELOC or home equity loan",
+    "text": "A home equity loan is a lump sum at a fixed rate. A HELOC is a line you draw from as needed, usually at a variable rate. Match the product to whether your costs are one-time or spread out.",
+    "url": "/heloc-vs-home-equity-loan-which-should-i-choose/"
+   },
+   {
+    "name": "How much you can borrow",
+    "text": "Most lenders cap your first mortgage plus the new line at 80% to 85% of your home's appraised value, and a few go to 90%. Your credit line is the room left after subtracting what you owe.",
+    "url": "/how-much-can-i-borrow-for-a-heloc/"
+   },
+   {
+    "name": "The draw period and what follows",
+    "text": "During the draw period you can borrow repeatedly, often paying interest only. When repayment starts you pay principal too, so the payment can jump. Calculate that higher payment before you borrow.",
+    "url": "/heloc-draw-period-explained/"
+   },
+   {
+    "name": "Using equity for renovations",
+    "text": "Renovation bills arrive in stages, which is why a line you draw from often fits better than a lump sum. A fixed-scope project with a locked contractor price can suit a fixed-rate loan.",
+    "url": "/home-equity-for-renovations/"
+   },
+   {
+    "name": "Refinancing a HELOC you already have",
+    "text": "You can move a HELOC into a new HELOC, a fixed-rate home equity loan, or a new first mortgage. Doing it before the draw period ends usually gives you more options.",
+    "url": "/can-i-refinance-a-heloc/"
+   },
+   {
+    "name": "Cash-out refinance as an alternative",
+    "text": "A cash-out refinance replaces your whole first mortgage, not just the part you want to borrow against. That can be a costly trade if your current mortgage rate is low.",
+    "url": null
+   },
+   {
+    "name": "Rate risk and your own limit",
+    "text": "HELOC rates usually move with the prime rate, so payments can rise without any action from you. Borrow for a specific purpose, and check you could afford the payment if the rate were a few points higher.",
+    "url": "/how-much-can-i-borrow-for-a-heloc/"
+   }
+  ],
+  "compare": {
+   "caption": "Three ways to borrow against your home equity",
+   "columns": [
+    "Option",
+    "Rate type",
+    "How you get the money",
+    "Main catch"
+   ],
+   "rows": [
+    [
+     "HELOC",
+     "Usually variable",
+     "Draw as needed",
+     "Payment can jump when repayment begins"
+    ],
+    [
+     "Home equity loan",
+     "Fixed",
+     "Lump sum upfront",
+     "Costs that run over need separate financing"
+    ],
+    [
+     "Cash-out refinance",
+     "Fixed or ARM",
+     "Lump sum upfront",
+     "Replaces the rate on your whole first mortgage"
+    ]
+   ]
+  },
+  "meta": "Compare HELOCs, home equity loans and cash-out refinances, estimate how much you can borrow, and plan for the payment change when repayment begins."
+ },
+ "loan-types": {
+  "h1": "Choose a loan type",
+  "intro": "You are trying to match the way you earn, the property you want and the cash you have to a mortgage that will actually approve you. Use the list and table below to narrow down which loan types fit before you talk to a lender.",
+  "list_heading": "The main loan types",
+  "ordered": false,
+  "items": [
+   {
+    "name": "FHA loan",
+    "text": "A lender makes the loan and the Federal Housing Administration insures it, which allows 3.5% down with a credit score of 580 or above. It carries mortgage insurance, and the home must be your primary residence.",
+    "url": "/fha-loan-requirements-and-benefits/"
+   },
+   {
+    "name": "VA loan",
+    "text": "For eligible veterans, service members and some surviving spouses, a VA loan needs no down payment and no private mortgage insurance. There is a one-time funding fee unless you qualify for a waiver.",
+    "url": "/va-loan-benefits-and-eligibility-requirements-for-veterans/"
+   },
+   {
+    "name": "USDA loan",
+    "text": "USDA guaranteed loans allow zero down in eligible rural areas, but your household income has to fall under a ceiling for your area. The home must be your primary residence.",
+    "url": "/what-is-a-usda-rural-development-home-loan-and-who-qualifies/"
+   },
+   {
+    "name": "High-balance conforming loan",
+    "text": "If you borrow more than the standard limit but stay within your high-cost county's limit, Fannie Mae and Freddie Mac still buy the loan. Expect a slightly higher rate than a standard conforming loan.",
+    "url": "/high-balance-conforming-loan/"
+   },
+   {
+    "name": "Bank statement loan",
+    "text": "Self-employed borrowers can document income with 12 or 24 months of bank statements instead of tax returns. These loans cost more than conventional ones and come from non-QM or portfolio lenders.",
+    "url": "/bank-statement-mortgage-loans/"
+   },
+   {
+    "name": "Portfolio loan",
+    "text": "The lender keeps this loan on its own books, so it can approve files that conforming guidelines reject. The tradeoff is usually a higher rate and terms that vary, sometimes including a prepayment penalty.",
+    "url": "/portfolio-loan-mortgage/"
+   },
+   {
+    "name": "Investment property loan",
+    "text": "Rental purchases need more down, carry a higher rate than a primary home and usually require cash reserves. FHA and VA loans do not work for a pure investment purchase.",
+    "url": "/investment-property-mortgage/"
+   },
+   {
+    "name": "Manufactured home loan",
+    "text": "How the home is titled matters most. A home on land you own, permanently affixed, can get real property financing, while chattel loans usually cost 1.5 to 3 percentage points more.",
+    "url": "/manufactured-home-mortgage/"
+   },
+   {
+    "name": "One-time close construction loan",
+    "text": "Building a home with this loan means one approval and one closing, with your permanent rate locked at the start. Your builder also has to be approved by the lender.",
+    "url": "/one-time-close-construction-loan/"
+   }
+  ],
+  "compare": {
+   "caption": "Loan types compared by who they suit, down payment and main catch",
+   "columns": [
+    "Loan type",
+    "Who it suits",
+    "Down payment",
+    "Main catch"
+   ],
+   "rows": [
+    [
+     "FHA",
+     "Buyers with limited savings or credit",
+     "3.5% with a 580 score",
+     "Mortgage insurance, primary residence only"
+    ],
+    [
+     "VA",
+     "Eligible veterans and service members",
+     "None required",
+     "One-time funding fee"
+    ],
+    [
+     "USDA",
+     "Moderate-income buyers in eligible rural areas",
+     "None required",
+     "Income ceiling and location limits"
+    ],
+    [
+     "High-balance conforming",
+     "Buyers in high-cost counties",
+     "Can be 10% if you qualify",
+     "Rate slightly above standard conforming"
+    ],
+    [
+     "Bank statement",
+     "Self-employed with heavy write-offs",
+     "10-20% typical",
+     "Higher rates, fewer lenders"
+    ],
+    [
+     "Portfolio",
+     "Buyers conventional lenders turn down",
+     "Set by the lender",
+     "Higher rate, possible prepayment penalty"
+    ],
+    [
+     "Investment property",
+     "Rental property buyers",
+     "15% minimum, 20% to 25% preferred",
+     "Higher rate, six months of reserves"
+    ],
+    [
+     "Manufactured home",
+     "Buyers of manufactured housing",
+     "Conventional typically 5% at minimum",
+     "Chattel loans cost much more"
+    ],
+    [
+     "One-time close construction",
+     "People building a new home",
+     "3.5% FHA, 0% VA or USDA, 5 to 20% conventional",
+     "Fewer lenders, approved builder required"
+    ]
+   ]
+  },
+  "meta": "Compare FHA, VA, USDA, high-balance, bank statement, portfolio, investment property, manufactured home and construction loans to find the right fit."
+ },
+ "qualification": {
+  "h1": "Check if you qualify for a mortgage",
+  "intro": "You want to know whether lenders are likely to approve you and what could hold you back. Start with your debt-to-income ratio, then look at the other factors that shape an approval.",
+  "tool_heading": "What is your debt-to-income ratio?",
+  "list_heading": "What lenders weigh when you qualify",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Debt-to-income ratio",
+    "text": "This is your monthly debt payments, including the new housing payment, divided by your gross monthly income. For conventional loans the usual ceiling is 45%, and up to 50% is possible with compensating factors.",
+    "url": "/what-debt-to-income-ratio-do-you-need-for-a-home-loan/"
+   },
+   {
+    "name": "Credit score",
+    "text": "There is no single definition of bad credit, because the loan program and the lender set the real minimum. FHA allows scores as low as 500 with 10% down, or 580 with 3.5% down, though many lenders add stricter minimums.",
+    "url": "/how-to-qualify-for-a-home-loan-with-bad-credit/"
+   },
+   {
+    "name": "Self-employment income",
+    "text": "Lenders look at what you earned after business deductions, not your gross revenue, and average it over two years. If your income dropped from one year to the next, most lenders use the lower year.",
+    "url": "/mortgage-for-self-employed-borrowers/"
+   },
+   {
+    "name": "Student loan payments",
+    "text": "Student loans count in your debt-to-income ratio, and the payment a lender uses is not always your actual bill. FHA, for example, uses 0.5% of the outstanding balance per month when the payment is $0 or not documented.",
+    "url": "/mortgage-with-student-loans/"
+   },
+   {
+    "name": "Down payment size",
+    "text": "A larger down payment lowers the lender's risk and can unlock approvals that would not happen at the minimum. It also reduces your loan-to-value ratio.",
+    "url": "/mortgage-down-payment-options/"
+   },
+   {
+    "name": "Payment history, reserves and employment",
+    "text": "Underwriters look at your recent payment history separately from the score. Cash left over after closing and steady employment also signal stability.",
+    "url": "/what-do-mortgage-underwriters-look-for/"
+   },
+   {
+    "name": "VA loan standards",
+    "text": "The VA sets no official minimum credit score, so approved lenders set their own, typically around 580 to 620. There is no hard DTI ceiling, and residual income can help a borrower with a higher ratio.",
+    "url": "/va-loan-benefits-and-eligibility-requirements-for-veterans/"
+   },
+   {
+    "name": "Application paperwork",
+    "text": "Having your documents ready speeds things up, and self-employed borrowers need more of them, such as two years of tax returns and business bank statements. A checklist keeps everything in one place.",
+    "url": "/home-loan-application-checklist/"
+   }
+  ],
+  "meta": "Check your debt-to-income ratio and see what else lenders weigh: credit score, income type, student loans, down payment and paperwork."
+ },
+ "rates": {
+  "h1": "Check today's mortgage rates",
+  "intro": "You want to know where rates stand and whether the offer in front of you is fair. This page gives you a benchmark to compare against and helps you decide when to lock.",
+  "tool_heading": "Is my rate quote competitive?",
+  "list_heading": "What to know before you lock a rate",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Benchmark rate vs. your quote",
+    "text": "The benchmark is the national average for well-qualified borrowers, not a lender quote. Your own rate can land above or below it depending on credit score, loan-to-value ratio, points paid and the day you lock. A quarter point over is normal for average credit.",
+    "url": "/current-mortgage-rates/"
+   },
+   {
+    "name": "15-year vs. 30-year and ARMs",
+    "text": "A 15-year fixed loan usually carries a lower rate than a 30-year but a higher monthly payment. An adjustable-rate loan often starts lower than a fixed one, with the risk that the rate can rise later.",
+    "url": "/mortgage-rates-today-explained/"
+   },
+   {
+    "name": "Interest rate vs. APR",
+    "text": "The interest rate is the base cost of borrowing. The APR adds lender fees, origination charges and points into one annualized figure, so two lenders with the same rate can have different APRs. Compare APR, not just the rate.",
+    "url": "/what-is-apr-vs-interest-rate/"
+   },
+   {
+    "name": "What the Fed does and doesn't control",
+    "text": "The Fed sets an overnight rate between banks, not your mortgage rate. Mortgage rates follow longer-term yields, especially the 10-year Treasury, so they can rise, fall or hold steady against what the Fed does.",
+    "url": "/how-are-mortgage-rates-affected-by-the-federal-reserve/"
+   },
+   {
+    "name": "Rate forecasts",
+    "text": "Nobody knows exactly where rates are heading, and forecasters often disagree. Treat a forecast as context for your planning, not as a reason to wait.",
+    "url": "/current-30-year-fixed-mortgage-rates-forecast/"
+   },
+   {
+    "name": "When to lock",
+    "text": "A lock holds your rate for a set period, typically 30, 45 or 60 days. Lock once you have a signed purchase contract and a closing date you trust, and get the confirmation in writing. Extending an expired lock costs money.",
+    "url": "/when-should-i-lock-in-my-mortgage-rate/"
+   },
+   {
+    "name": "Comparing lenders",
+    "text": "Get Loan Estimates from at least three lenders within a 45-day window. Credit bureaus treat multiple mortgage inquiries in that window as a single hard pull, so shopping around should not cost you credit points.",
+    "url": "/best-mortgage-lenders-for-first-time-home-buyers/"
+   }
+  ],
+  "meta": "See current 30-year and 15-year benchmark mortgage rates, learn what moves them, and decide when to lock and how to compare lender quotes."
+ },
+ "refinancing": {
+  "h1": "Refinance your mortgage",
+  "intro": "You want to replace your current mortgage with a better one, or tap the equity you have built. Use the calculator to see if a refinance pays off, then pick the path that fits your loan.",
+  "tool_heading": "Will refinancing pay off?",
+  "list_heading": "Your refinance paths",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Rate-and-term refinance",
+    "text": "This changes your interest rate, your loan term, or both, and your loan balance stays the same. It is the usual choice if you simply want a cheaper or shorter loan.",
+    "url": "/how-to-refinance-mortgage/"
+   },
+   {
+    "name": "Cash-out refinance",
+    "text": "You borrow more than you owe and keep the difference, so your loan balance goes up. Lenders typically want a full appraisal and full income documentation.",
+    "url": null
+   },
+   {
+    "name": "Refinancing an FHA loan",
+    "text": "You can move into another FHA loan through a Streamline or cash-out, or switch to a conventional loan. A Streamline generally needs 210 days since closing and at least six on-time payments.",
+    "url": "/can-i-refinance-an-fha-loan/"
+   },
+   {
+    "name": "Refinancing an adjustable-rate mortgage",
+    "text": "You can swap an ARM for a fixed rate if you qualify, which ends the uncertainty of future adjustments. Start shopping 6 to 12 months before your first adjustment, not after.",
+    "url": "/can-i-refinance-an-arm-mortgage/"
+   },
+   {
+    "name": "Refinancing with lower credit",
+    "text": "Streamline refinances on FHA, VA, or USDA loans are lighter on documentation, which helps if your credit is damaged. Otherwise, fixing errors on your credit reports first can improve your pricing.",
+    "url": "/bad-credit-mortgage-refinance/"
+   },
+   {
+    "name": "Closing costs and break-even",
+    "text": "Refinancing typically costs somewhere between 2% and 5% of the loan balance. Divide your closing costs by your monthly savings to see how many months it takes to recoup them.",
+    "url": "/how-to-refinance-mortgage/"
+   },
+   {
+    "name": "Timeline to funding",
+    "text": "On a primary residence, a three business day right of rescission follows signing, so funding typically comes about four days later. The full process runs 30 to 60 days for most borrowers.",
+    "url": "/how-long-does-a-mortgage-refinance-take-from-start-to-finish/"
+   }
+  ],
+  "meta": "Check whether a refinance will pay off, then compare rate-and-term, cash-out, FHA, ARM, and lower-credit options, plus costs and timing."
+ },
+ "taxes": {
+  "h1": "Work out your mortgage tax benefits",
+  "intro": "You want to know which mortgage-related tax breaks you can actually use. This page helps you decide whether itemizing is worth it and which costs count.",
+  "list_heading": "What to check for mortgage tax breaks",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Itemizing vs. the standard deduction",
+    "text": "Most mortgage deductions only help if your itemized deductions on Schedule A add up to more than the standard deduction. The standard deduction changes every year, so compare against the current IRS figure for your filing status.",
+    "url": "/mortgage-tax-benefits/"
+   },
+   {
+    "name": "Mortgage interest deduction",
+    "text": "You can deduct interest on up to $750,000 of mortgage debt for loans originated after December 15, 2017. Older loans keep the $1,000,000 limit.",
+    "url": "/mortgage-interest-deduction/"
+   },
+   {
+    "name": "Property taxes and the SALT cap",
+    "text": "Property taxes are deductible only as part of the state and local tax deduction, capped at $40,400 per household in 2026. This area keeps changing, so confirm current rules with a tax professional.",
+    "url": "/mortgage-tax-benefits/"
+   },
+   {
+    "name": "Points on a purchase loan",
+    "text": "Points are prepaid interest and are often deductible in full in the year you pay them when the loan is on your primary residence. Seller-paid points can also be deductible for the buyer.",
+    "url": "/points-deduction-mortgage/"
+   },
+   {
+    "name": "Points on a refinance",
+    "text": "Refinance points usually have to be spread over the life of the loan, so on a 30-year loan you deduct 1/360th each month. Any unspent balance can usually be deducted if you sell or refinance again.",
+    "url": "/points-deduction-mortgage/"
+   },
+   {
+    "name": "Closing fees that do not count",
+    "text": "Charges for services such as underwriting or document preparation are not deductible. Check the origination charges on your Closing Disclosure to separate real points from service fees.",
+    "url": "/how-to-read-a-closing-disclosure-before-signing/"
+   },
+   {
+    "name": "Capital gains exclusion when you sell",
+    "text": "If you lived in the home as your primary residence for at least two of the five years before the sale, you can exclude up to $250,000 of gain, or $500,000 for married couples filing jointly.",
+    "url": "/mortgage-tax-benefits/"
+   },
+   {
+    "name": "Mortgage insurance premiums",
+    "text": "The rules for deducting PMI or FHA mortgage insurance premiums have changed several times. Confirm whether the deduction applies for your tax year with a tax professional before counting on it.",
+    "url": "/mortgage-tax-benefits/"
+   }
+  ],
+  "meta": "See which mortgage tax breaks may apply to you: interest, property taxes, points, closing costs and the home sale exclusion, and when itemizing pays off."
+ },
+ "underwriting": {
+  "h1": "Get through mortgage underwriting",
+  "intro": "Underwriting is where a lender decides whether your file fits the loan program. This page helps you see what gets checked, get your documents ready, and avoid the mistakes that slow a file down.",
+  "list_heading": "What underwriters check and what to expect",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Credit",
+    "text": "The underwriter reads your credit history to see whether you paid people back on time. Most conventional lenders want at least a 620, and some lenders set a higher bar than the program minimum.",
+    "url": "/what-do-mortgage-underwriters-look-for/"
+   },
+   {
+    "name": "Capacity (debt-to-income ratio)",
+    "text": "This asks whether your income covers the payment after your existing debts. The standard cutoff for a conventional loan is 45% back-end DTI, and some automated systems approve up to 50% with compensating factors such as strong credit or reserves.",
+    "url": "/what-do-mortgage-underwriters-look-for/"
+   },
+   {
+    "name": "Capital (savings after closing)",
+    "text": "Underwriters want to see that closing will not wipe you out. They typically look for 2 to 6 months of mortgage payments in accessible accounts after closing.",
+    "url": "/what-do-mortgage-underwriters-look-for/"
+   },
+   {
+    "name": "Collateral (the appraisal)",
+    "text": "An independent appraiser sets the home's value, and the underwriter checks that the loan amount makes sense against it. If the appraisal comes in low, the numbers on your loan change.",
+    "url": "/what-do-mortgage-underwriters-look-for/"
+   },
+   {
+    "name": "Source of funds for large deposits",
+    "text": "Every large deposit needs a paper trail, including gifts, which require a signed gift letter. Moving money between accounts creates transfers the underwriter has to trace, so tell your loan officer before you do it.",
+    "url": "/what-not-to-do-before-closing-on-a-house/"
+   },
+   {
+    "name": "How long underwriting takes",
+    "text": "Underwriting typically takes about 3 to 10 business days, depending on the loan type and how complete your file is. Repeated rounds of conditions can push any file past three weeks.",
+    "url": "/how-long-does-mortgage-underwriting-take/"
+   },
+   {
+    "name": "What to avoid before closing",
+    "text": "Your lender keeps checking your credit, employment and bank statements until funding. New credit, a job change or big purchases can raise your DTI, delay verification or put the loan at risk.",
+    "url": "/what-not-to-do-before-closing-on-a-house/"
+   },
+   {
+    "name": "What to do if you are denied",
+    "text": "A denial usually comes down to a specific item, such as credit score, DTI, employment history, reserves, the property or a recent bankruptcy or foreclosure. Once the lender names it, you can often fix it and reapply.",
+    "url": "/why-was-my-mortgage-application-denied/"
+   }
+  ],
+  "meta": "Know what mortgage underwriters check, how long underwriting takes, and what to avoid before closing. Print a document checklist and get your file ready.",
+  "tool_link": {
+   "title": "Get your documents in order",
+   "text": "A printable checklist of the ID, income, asset, debt and property paperwork lenders typically ask for.",
+   "url": "/mortgage-document-checklist/",
+   "button": "Open the checklist"
+  }
+ }
+}
