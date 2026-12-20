@@ -19,7 +19,7 @@ faqs:
   - q: "Does title insurance cover me if my neighbor claims part of my yard?"
     a: "Boundary disputes can be covered, particularly if the issue stems from an error in the legal description of the property in the deed or a survey error that existed before closing. Enhanced policies often provide broader coverage for encroachment issues. This is exactly the kind of scenario worth asking about before you purchase your policy."
   - q: "Where can I get unbiased guidance if I'm unsure what coverage I need?"
-    a: "HUD-approved housing counselors can help you understand your options without trying to sell you anything. They're a genuinely useful resource, especially for first-time buyers who are processing a lot of new information at once. A real estate attorney in your state is also a strong option if the property history is complicated."
+    a: "HUD-approved housing counselors can help you understand your options without trying to sell you anything. They're a useful resource, especially for first-time buyers who are processing a lot of new information at once. A real estate attorney in your state is also a strong option if the property history is complicated."
 author: "Mortgage Advisor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -83,7 +83,7 @@ Title insurance handles the past. For future issues, you need homeowner's insura
 
 ## How Much It Costs and Who Pays
 
-Title insurance is a one-time premium, paid at closing. There's no annual renewal. The cost varies by state, by purchase price, and by the title company, and I can't quote you a universal figure because the range is genuinely wide depending on where you're buying and what coverage level you choose.
+Title insurance is a one-time premium, paid at closing. There's no annual renewal. The cost varies by state, by purchase price, and by the title company, and I can't quote you a universal figure because the range is wide depending on where you're buying and what coverage level you choose.
 
 Lender's title insurance is generally cheaper than owner's title insurance, because it only covers the loan amount, not your full equity. Many title companies offer a simultaneous issue discount if you purchase both policies at closing, so it's worth asking specifically about that.
 

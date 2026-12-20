@@ -41,7 +41,7 @@ Page one is the summary: loan amount, interest rate, monthly payment, and estima
 
 Don't stop there.
 
-Page two is where the money is. It breaks closing costs into two buckets: fees you shop for (like [title insurance](/title-insurance-explained/) and settlement services) and fees you can't shop for (like government recording fees). The CFPB mandated this distinction because lenders used to bury padded fees in the "can't change" column. Now, any fee listed under "Services You Can Shop For" means you can call around and get a cheaper provider. Buyers can often save $400 to $800 on title insurance by doing 20 minutes of comparison shopping.
+Page two is where the money is. It breaks closing costs into two buckets: fees you shop for (like [title insurance](/what-are-typical-closing-costs-for-a-home-buyer/) and settlement services) and fees you can't shop for (like government recording fees). The CFPB mandated this distinction because lenders used to bury padded fees in the "can't change" column. Now, any fee listed under "Services You Can Shop For" means you can call around and get a cheaper provider. Buyers can often save $400 to $800 on title insurance by doing 20 minutes of comparison shopping.
 
 Page three has the APR, the "Total Interest Percentage" (TIP), and a comparison table showing what you'd owe after five years across the loan's life. The TIP number especially tends to shock people. On a $350,000 mortgage at 7%, you might see a TIP somewhere in the 70%+ range. That's not a scam. That's just math over 30 years. But seeing it written out plainly has a way of making people reconsider whether they want to put more money down.
 
@@ -76,7 +76,7 @@ But her break-even was around month 54. If she sold or refinanced before that, L
 
 Rate lock expiration. Your Loan Estimate will show whether your rate is locked and the lock period, often 30, 45, or 60 days. If closing drags and your lock expires, you might pay a fee to extend it (typically 0.125% to 0.25% of the loan per extension) or you might renegotiate at a worse rate. As of July 2026, with rates still elevated and refinance timelines stretching, lock expirations are causing real pain for buyers. Check the expiration date and ask your lender about extension costs upfront.
 
-Balloon payments and adjustable-rate terms. Page one of the Loan Estimate has a section called "Loan Terms" that tells you in plain language whether your rate can rise, by how much, and when. An ARM might show something like "can go up to 9.5% at most." I once worked with a buyer who genuinely didn't realize his 5/1 ARM would start adjusting until I pointed to that box. He thought the rate was fixed. It was not.
+Balloon payments and adjustable-rate terms. Page one of the Loan Estimate has a section called "Loan Terms" that tells you in plain language whether your rate can rise, by how much, and when. An ARM might show something like "can go up to 9.5% at most." I once worked with a buyer who didn't realize his 5/1 ARM would start adjusting until I pointed to that box. He thought the rate was fixed. It was not.
 
 The loan type itself. Conventional, FHA, VA, USDA: they're all listed on page one, and they carry different insurance costs, qualification rules, and long-term implications. FHA loans have mortgage insurance for the life of the loan in most cases, which matters a lot if you plan to stay long-term. That detail won't save you if you're not looking for it.
 
@@ -93,7 +93,3 @@ The loan type itself. Conventional, FHA, VA, USDA: they're all listed on page on
 The Loan Estimate isn't perfect documentation of what you'll pay, and I won't pretend it is. Prepaids shift, closing dates move, insurance quotes change. But it's the best standardized tool buyers have, and most people don't use it. Get two of them. Read page two. Check the lock expiration. That's honestly 80% of what separates the buyers who felt good about their closing from the ones who didn't.
 
 *Photo: [Jakub Zerdzicki](https://www.pexels.com/@jakubzerdzicki) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

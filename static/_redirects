@@ -4,7 +4,6 @@
 /are-mortgage-interest-payments-tax-deductible-in-2026/ /mortgage-interest-deduction/ 301
 /best-mortgage-lenders-for-first-time-home-buyers-2026/ /best-mortgage-lenders-for-first-time-home-buyers/ 301
 /current-30-year-fixed-mortgage-rates-forecast-2026/ /current-30-year-fixed-mortgage-rates-forecast/ 301
-/how-to-buy-your-first-home-with-no-down-payment-in-2026/ /how-to-buy-your-first-home-with-no-down-payment-in/ 301
 
 # 2026-07-18 structural cleanup 301s
 /author/ /about/ 301
@@ -56,15 +55,14 @@
 /tags/hard / 301
 /tags/payments/ /mortgage-payment-calculator/ 301
 /tags/payments /mortgage-payment-calculator/ 301
-/tags/respa/ /what-is-escrow-balance/ 301
-/tags/respa /what-is-escrow-balance/ 301
+/tags/respa/ /mortgage-escrow-account-explained/ 301
+/tags/respa /mortgage-escrow-account-explained/ 301
 /tags/rising/ / 301
 /tags/rising / 301
 # 2026-12-10: trailing-slash variants (Cloudflare matches the slash exactly)
 /are-mortgage-interest-payments-tax-deductible-in-2026 /mortgage-interest-deduction/ 301
 /best-mortgage-lenders-for-first-time-home-buyers-2026 /best-mortgage-lenders-for-first-time-home-buyers/ 301
 /current-30-year-fixed-mortgage-rates-forecast-2026 /current-30-year-fixed-mortgage-rates-forecast/ 301
-/how-to-buy-your-first-home-with-no-down-payment-in-2026 /how-to-buy-your-first-home-with-no-down-payment-in/ 301
 /author /about/ 301
 /categories/affordability /categories/cost-factors/ 301
 /categories/can-i-get-a-mortgage /categories/qualification/ 301
@@ -104,8 +102,8 @@
 /categories/cost-factors/page/2 / 301
 /dti-ratio-calculator/ /debt-to-income-calculator/ 301
 /dti-ratio-calculator /debt-to-income-calculator/ 301
-/early-mortgage-payoff-benefits/ /mortgage-tax-benefits/ 301
-/early-mortgage-payoff-benefits /mortgage-tax-benefits/ 301
+/early-mortgage-payoff-benefits/ /mortgage-interest-deduction/ 301
+/early-mortgage-payoff-benefits /mortgage-interest-deduction/ 301
 /fha-condo-approval/ /condo-mortgage-requirements/ 301
 /fha-condo-approval /condo-mortgage-requirements/ 301
 /gift-funds-for-down-payment-rules/ /mortgage-down-payment-options/ 301
@@ -184,8 +182,8 @@
 /tags/timeline / 301
 /tags/worth/ / 301
 /tags/worth / 301
-/the-200b-mortgage-bond-plan-vs-rising-rates-what-buyers-should-know/ /mortgage-rates-today-explained/ 301
-/the-200b-mortgage-bond-plan-vs-rising-rates-what-buyers-should-know /mortgage-rates-today-explained/ 301
+/the-200b-mortgage-bond-plan-vs-rising-rates-what-buyers-should-know/ /current-mortgage-rates/ 301
+/the-200b-mortgage-bond-plan-vs-rising-rates-what-buyers-should-know /current-mortgage-rates/ 301
 /the-cfpb-just-asked-the-public-to-rewrite-mortgage-rules/ /new-cfpb-fair-lending-rule-takes-effect-what-mortgage-applicants-need/ 301
 /the-cfpb-just-asked-the-public-to-rewrite-mortgage-rules /new-cfpb-fair-lending-rule-takes-effect-what-mortgage-applicants-need/ 301
 /trump-blocked-the-housing-bill-what-happens-to-buyers-now/ /the-road-to-housing-act-just-passed-what-it-means-for-buyers/ 301
@@ -234,8 +232,8 @@
 /how-to-set-up-biweekly-mortgage-payments-to-pay-off-faster /how-to-refinance-mortgage/ 301
 /low-appraisal-mortgage-options/ / 301
 /low-appraisal-mortgage-options / 301
-/mortgage-insurance-vs-life-insurance/ /average-cost-of-private-mortgage-insurance-per-month/ 301
-/mortgage-insurance-vs-life-insurance /average-cost-of-private-mortgage-insurance-per-month/ 301
+/mortgage-insurance-vs-life-insurance/ /pmi-explained-mortgage/ 301
+/mortgage-insurance-vs-life-insurance /pmi-explained-mortgage/ 301
 /mortgage-points-explained/ /points-deduction-mortgage/ 301
 /mortgage-points-explained /points-deduction-mortgage/ 301
 /mortgage-qualification-requirements/ /what-do-mortgage-underwriters-look-for/ 301
@@ -291,8 +289,8 @@
 # auto 2026-12-20: old URLs still requested (GA4 404 report)
 /conventional-loan-requirements/ /mortgage-document-checklist/ 301
 /conventional-loan-requirements /mortgage-document-checklist/ 301
-/down-payment-assistance-programs/ /mortgage-down-payment-grants/ 301
-/down-payment-assistance-programs /mortgage-down-payment-grants/ 301
+/down-payment-assistance-programs/ /mortgage-down-payment-options/ 301
+/down-payment-assistance-programs /mortgage-down-payment-options/ 301
 /financing-contingency-real-estate/ /mortgage-contingency-explained/ 301
 /financing-contingency-real-estate /mortgage-contingency-explained/ 301
 /how-much-are-mortgage-origination-fees-on-a-300k-loan/ /what-is-apr-vs-interest-rate/ 301
@@ -310,3 +308,21 @@
 /rates-hit-a-year-high-should-you-still-buy-this-august /a-december-fed-hike-looks-likely-what-buyers-should-do-now/ 301
 /record-home-prices-meet-rising-rates-what-buyers-must-know-now/ /a-december-fed-hike-looks-likely-what-buyers-should-do-now/ 301
 /record-home-prices-meet-rising-rates-what-buyers-must-know-now /a-december-fed-hike-looks-likely-what-buyers-should-do-now/ 301
+/categories/mortgage-basics/ /categories/qualification/ 301
+/categories/home-buying/ /categories/getting-started/ 301
+/mortgage-rates-today-explained/ /current-mortgage-rates/ 301
+/mortgage-rates-today-explained /current-mortgage-rates/ 301
+/average-cost-of-private-mortgage-insurance-per-month/ /pmi-explained-mortgage/ 301
+/average-cost-of-private-mortgage-insurance-per-month /pmi-explained-mortgage/ 301
+/what-is-escrow-balance/ /mortgage-escrow-account-explained/ 301
+/what-is-escrow-balance /mortgage-escrow-account-explained/ 301
+/mortgage-tax-benefits/ /mortgage-interest-deduction/ 301
+/mortgage-tax-benefits /mortgage-interest-deduction/ 301
+/mortgage-underwriting-process/ /what-do-mortgage-underwriters-look-for/ 301
+/mortgage-underwriting-process /what-do-mortgage-underwriters-look-for/ 301
+/mortgage-down-payment-grants/ /mortgage-down-payment-options/ 301
+/mortgage-down-payment-grants /mortgage-down-payment-options/ 301
+/how-to-buy-your-first-home-with-no-down-payment-in-2026/ /mortgage-down-payment-options/ 301
+/how-to-buy-your-first-home-with-no-down-payment-in-2026 /mortgage-down-payment-options/ 301
+/home-loan-application-checklist/ /mortgage-document-checklist/ 301
+/home-loan-application-checklist /mortgage-document-checklist/ 301

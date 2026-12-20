@@ -23,7 +23,7 @@ faqs:
   - q: "How long does a divorce buyout refinance typically take?"
     a: "Budget 45 to 75 days from application to closing, assuming no complications. The appraisal scheduling alone can add 1 to 3 weeks depending on your market. If you're on a court-ordered deadline, start the lender process the day your settlement is signed, not after."
   - q: "Does a divorce buyout trigger capital gains tax?"
-    a: "Usually not at the time of the buyout itself, because transfers between spouses as part of a divorce are generally not taxable events under IRS rules. But your tax basis in the home can shift, which affects what you owe when you eventually sell. A tax professional familiar with real estate is worth the $200 to $400 consultation fee here, because the answer genuinely depends on your specific situation."
+    a: "Usually not at the time of the buyout itself, because transfers between spouses as part of a divorce are generally not taxable events under IRS rules. But your tax basis in the home can shift, which affects what you owe when you eventually sell. A tax professional familiar with real estate is worth the $200 to $400 consultation fee here, because the answer depends on your specific situation."
 ---
 
 **A divorce mortgage buyout means one spouse pays the other their share of the home equity and refinances the loan into their own name, so both ownership and the debt change hands.** Keeping the house does not remove an ex from the mortgage. The lender is not bound by the divorce decree, and both borrowers stay liable until the loan is refinanced or released in writing. Whether a buyout works depends mainly on whether the staying spouse can qualify for the new loan on one income.
@@ -70,7 +70,7 @@ Get pre-qualified with a lender before you agree to a buyout number in your divo
 
 Once the refinance is complete, your ex needs to sign a quitclaim deed, which transfers their ownership interest in the property to you. This is different from the mortgage. The mortgage is debt; the deed is ownership. You need both resolved.
 
-The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) has good plain-language resources on this, and it's one area where spending $500 on a real estate attorney is genuinely worth it. The quitclaim deed needs to be filed with your county recorder's office, and if you skip this step (or do it out of order), you can have a situation where you've refinanced but your ex is still technically on the title. That causes problems when you eventually sell.
+The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) has good plain-language resources on this, and it's one area where spending $500 on a real estate attorney is worth it. The quitclaim deed needs to be filed with your county recorder's office, and if you skip this step (or do it out of order), you can have a situation where you've refinanced but your ex is still technically on the title. That causes problems when you eventually sell.
 
 Order of operations matters: refinance first, then sign and file the quitclaim deed. Some attorneys do them simultaneously at closing, which is cleaner.
 
@@ -95,8 +95,4 @@ For example, if spouses agree to offset one person's equity share against the ot
 
 ---
 
-If you're working through the financial side of this, a home-buying or financial planning workbook can help you organize the numbers before you sit down with a lender or attorney. (Amazon affiliate links may apply.) The situation is genuinely hard, and anyone who tells you it's straightforward hasn't done it. But it's survivable, and knowing the mechanics puts you in a much stronger position than walking in blind.
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
+If you're working through the financial side of this, a home-buying or financial planning workbook can help you organize the numbers before you sit down with a lender or attorney. (Amazon affiliate links may apply.) The situation is hard, and anyone who tells you it's straightforward hasn't done it. But it's survivable, and knowing the mechanics puts you in a much stronger position than walking in blind.

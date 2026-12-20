@@ -2,115 +2,149 @@
 title: "How PMI Really Works on Your Mortgage"
 date: 2026-05-29T18:32:25.042407+00:00
 draft: false
-description: "Learn what PMI is, why lenders require it, how much it costs, and when you can cancel it to stop paying private mortgage insurance on your home loan."
+description: "PMI explained: who it protects, what it costs per month, what sets your rate, the four PMI types, and how to cancel it or avoid it."
 image: "/img/heroes/32641816.jpg"
 categories: ["Cost Factors"]
 tags: ["mortgage insurance", "down payment"]
 slug: "pmi-explained-mortgage"
 affiliate_disclosure: true
-faqs:
- - q: "Is PMI tax deductible?"
-   a: "It has been at various points, depending on Congressional action, but the deduction has not been permanently established in the tax code and its availability has changed year to year. Don't plan your finances around this deduction being available. Talk to a tax professional about your specific situation."
- - q: "Does PMI ever go away on an FHA loan?"
-   a: "Not always. For FHA loans originated after June 2013 with less than 10% down, mortgage insurance premium (MIP) lasts for the life of the loan. If you put down 10% or more on an FHA loan, MIP cancels at 11 years. This is one of the most important distinctions between FHA and conventional loans and it's frequently misunderstood."
- - q: "Can I negotiate a lower PMI rate?"
-   a: "Not directly with the PMI provider. But because different lenders use different PMI companies, shopping multiple lenders is effectively how you find a better rate. You can also work to improve your credit score before applying, since that's one of the main drivers of your PMI rate."
- - q: "What happens to PMI if I refinance?"
-   a: "When you refinance, the original loan is paid off and a new loan is originated. If your new loan is at 80% LTV or below, you won't have PMI. If you refinance into another loan above 80% LTV, you'll have PMI again on the new loan, potentially at a different rate."
- - q: "How do I formally request PMI cancellation?"
-   a: "Send a written request to your loan servicer (the company you send your payment to, which may not be your original lender). Include your loan number, a statement that you're requesting cancellation under the Homeowners Protection Act, and evidence that your balance has reached the 80% threshold. Keep a copy. Follow up in writing if you don't receive confirmation within 30 days. PMI is a cost of entry for many buyers, and there's nothing inherently wrong with using it to purchase a home before you've saved 20%. What is wrong is paying it longer than you have to, or paying it without understandi"
 author: "Mortgage Advisor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+faqs:
+ - q: "How much does PMI cost per month?"
+   a: "PMI is quoted as an annual percentage of your original loan amount, commonly 0.5% to 1.5%, paid monthly. On a $350,000 loan that works out to about $146 a month at 0.5% and about $438 a month at 1.5%. Your down payment, credit score, property type, and insurer decide where you land."
+ - q: "Does PMI protect me if I can't pay my mortgage?"
+   a: "No. PMI reimburses the lender for part of its loss if you default. You still lose the home and take the credit damage, and the premiums you paid are not returned to you."
+ - q: "When does PMI automatically end?"
+   a: "Under the Homeowners Protection Act, your lender must automatically cancel borrower-paid PMI when your balance is scheduled to reach 78% of the original purchase price, provided you are current on payments. You can request cancellation in writing earlier, once your balance reaches 80% of the original value."
+ - q: "Can I remove PMI sooner if my home has gone up in value?"
+   a: "Often yes. Many lenders let you request cancellation based on current value if an appraisal (typically $400 to $600) shows you have reached 80% LTV. Most require you to have held the loan for at least two years, and some require five, so check your servicer's policy."
+ - q: "Is lender-paid PMI a better deal than borrower-paid PMI?"
+   a: "It depends. Lender-paid PMI avoids a separate monthly charge but raises your interest rate for the life of the loan, and it cannot be cancelled unless you refinance. Compare the extra monthly interest against the BPMI premium and how long BPMI would last, using your expected time in the home."
+ - q: "How can I avoid PMI altogether?"
+   a: "Options include putting 20% down, using an 80-10-10 piggyback loan, using a state down payment assistance program to reach a lower LTV, or qualifying for a VA or USDA loan. Each has trade-offs, so compare total costs before choosing."
+lastmod: 2026-12-20T12:00:00Z
 ---
-You're sitting at the closing table, flipping through a stack of documents, and you spot a line item you don't recognize: "PMI premium, $187/month." Nobody mentioned this during your pre-approval call. Your loan officer brushes past it like it's nothing. But over the next seven years? That's more than $15,000 leaving your pocket for a product that protects the lender, not you. That's the reality of private mortgage insurance, and it catches buyers off guard every single day.
+A closing document line reading PMI premium, $187 a month, adds up to more than $15,000 over seven years. That money buys a product that protects the lender, not you. Private mortgage insurance catches many first-time buyers off guard because it rarely gets as much attention as the interest rate.
 
-## What PMI Actually Is (and Who It Really Protects)
+This guide covers what PMI is, what it costs per month, what drives your price, the four ways it can be structured, and how to get rid of it.
 
-Let's clear up the biggest misconception right away. PMI does not protect you if you can't make your mortgage payments. It protects your lender.
+## What PMI Is and Who It Protects
 
-If you default on your loan, the PMI provider reimburses the lender for a portion of their loss. You still lose the house. Your credit takes a serious hit. You walk away with nothing. The insurance policy you're paying for every month? It has zero benefit to you in that scenario.
+PMI does not protect you if you can't make your mortgage payments. It protects your lender.
 
-So why does PMI exist at all? Lenders see loans with less than 20% down as higher risk. The data backs this up: borrowers with less equity in the game default at higher rates, especially when markets turn and equity evaporates overnight. PMI lets lenders transfer that risk to an insurance company instead of absorbing it themselves. And they pass the cost directly to you.
+If you default, the PMI provider reimburses the lender for a portion of the loss. You still lose the house, your credit takes a serious hit, and the premiums you paid give you nothing back.
 
-PMI typically applies to conventional loans. FHA loans have their own version called mortgage insurance premium (MIP). VA and USDA loans use different fee structures entirely. If you're taking out a conventional loan and putting down less than 20%, you're almost certainly going to carry PMI.
+Lenders treat loans with less than 20% down as higher risk, because borrowers with less equity default more often, especially when home values fall. PMI lets the lender transfer that risk to an insurer. The cost is passed to you.
 
-## How Much PMI Costs and What Drives the Price
+PMI applies to conventional loans. FHA loans have their own version, called mortgage insurance premium (MIP). VA and USDA loans use different fee structures. If you take out a conventional loan with less than 20% down, expect to carry PMI.
 
-PMI isn't one flat rate. It's calculated based on several variables, and the difference between the cheapest and most expensive scenarios is substantial.
+## What PMI Costs Per Month
 
-Your loan-to-value ratio (LTV) and credit score are the two big drivers. Lenders and PMI providers use these together to determine your rate. LTV is simple math: loan amount divided by the home's appraised value. Put down 10%, and your LTV is 90%. Put down 5%, and your LTV is 95%.
+PMI is not a flat fee. It is quoted as an annual percentage of your original loan amount and paid monthly. The range most often quoted is 0.5% to 1.5% per year, though some quotes fall outside it, from roughly 0.2% at the low end to 2% at the high end. Where you land depends on your down payment, credit score, loan type, property type, and the insurer your lender uses.
 
-Annual PMI premiums typically run somewhere between 0.2% and 2% of your original loan amount, though your actual rate depends on your specific lender, credit profile, and the PMI provider they choose. On a $350,000 loan at 0.5% annually, you're looking at $1,750 per year, or about $146 a month. Jump to 1.5% and that same loan costs $5,250 per year. That's $437 monthly stacked on top of principal, interest, taxes, and homeowners insurance.
+Here is what that looks like on a $350,000 loan:
 
-Borrowers with credit scores below 680 putting down only 5% sit at the expensive end of that range. A borrower with a 760+ score putting down 15% pays considerably less. The CFPB's [owning a home resources](https://www.consumerfinance.gov/owning-a-home/) include tools that show how your credit score affects loan costs across the board, including PMI. Spend some time with them before you start shopping.
+- At 0.5%: $1,750 per year, or $145.83 per month
+- At 1.0%: $3,500 per year, or $291.67 per month
+- At 1.5%: $5,250 per year, or $437.50 per month
 
-Here's something most borrowers miss: PMI rates vary between lenders because they use different PMI providers, and those providers file their own rate tables. Shop one lender, you see one PMI rate. Shop three or four lenders, you might find meaningfully different monthly costs.
+The gap between the low and high ends is nearly $300 a month, or $3,500 a year, on the same loan. That payment sits on top of principal, interest, taxes, and homeowners insurance.
 
-## The Four Types of PMI You Might Encounter
+## What Drives the Price
 
-| PMI Type | How You Pay | Cancelable | Best For | Key Trade-off |
+### Loan-to-value ratio
+
+Loan-to-value (LTV) is the loan amount divided by the home's appraised value. Put down 10% and your LTV is 90%. Put down 5% and it is 95%. A higher LTV means a higher premium, and an LTV above 90% (a down payment under 10%) pushes you toward the expensive end of the range.
+
+### Credit score
+
+Credit score and LTV are the two biggest drivers, and insurers price them together. The tiers below are typical pricing buckets. Insurers draw the lines slightly differently, so treat them as a guide.
+
+| Credit score | Pricing tier | Typical annual rate | Monthly cost on a $350,000 loan |
+| --- | --- | --- | --- |
+| Below 640 | Highest | 1.25% and up | $365 and up |
+| 640 to 679 | Expensive | 1.0% to 1.25% | $291 to $365 |
+| 680 to 719 | Moderate | 0.75% to 1.0% | $219 to $291 |
+| 720 to 759 | Better | 0.55% to 0.75% | $160 to $219 |
+| 760 and up | Best available | 0.5% to 0.60% | $145 to $175 |
+
+From the top tier to the bottom, the difference exceeds $200 a month on this loan. Even a move between adjacent tiers can change the payment by tens of dollars a month, which makes the weeks before you apply a good time to pay down card balances and check your credit reports.
+
+### Property type and down payment
+
+Condos and investment properties tend to price higher. A single-family primary residence, strong credit, and a down payment between 10% and 19.99% tend to price lower.
+
+### The insurer behind your loan
+
+MGIC, Radian, Essent, and Arch MI each price risk a little differently, and each files its own rate tables. Your lender usually works with one or two of them and does not necessarily shop for the cheapest rate on your behalf. You can ask which insurer is being used and request its rate card. Comparing loan estimates from three or four lenders can also surface meaningfully different monthly PMI costs.
+
+The CFPB's [owning a home resources](https://www.consumerfinance.gov/owning-a-home/) explain how PMI is priced and how your credit score affects loan costs. They are worth reading before you start shopping.
+
+## The Four Types of PMI
+
+Your loan officer may offer several structures or default to one without mentioning the others.
+
+| PMI type | How you pay | Can it be removed? | Best for | Key trade-off |
 | --- | --- | --- | --- | --- |
-| Borrower-paid PMI (BPMI) | Monthly premium added to mortgage payment | Yes, at 20% equity | Borrowers planning to stay 5+ years | Higher monthly payment |
-| Lender-paid PMI (LPMI) | Rolled into higher interest rate | No | Short-term holders (under 5 years) | Permanent rate increase for life of loan |
-| Single-premium PMI | Full cost paid upfront at closing | Not refundable | Borrowers with cash to deploy | Loss of prepaid insurance if you sell/refinance early |
-| Split-premium PMI | Partial upfront + smaller monthly premium | Yes | Borrowers with some cash but limited monthly budget | Moderate monthly payment with upfront cost |
+| Borrower-paid (BPMI) | Monthly premium added to your payment | Yes, once you reach 20% equity | Borrowers planning to stay 5+ years | Higher monthly payment |
+| Lender-paid (LPMI) | Built into a higher interest rate | No, unless you refinance | Short-term holders (under 5 years) | Permanent rate increase |
+| Single-premium | Paid in full at closing | Nothing to cancel, but not refundable | Borrowers with cash to deploy | Lost prepaid insurance if you sell or refinance early |
+| Split-premium | Part upfront, smaller monthly premium | Yes, for the monthly portion | Borrowers with some cash but a tight monthly budget | Upfront cost plus a moderate payment |
 
-PMI doesn't come in just one flavor. Your loan officer may offer options, or they may default to one type without explaining the others exist.
+**Borrower-paid PMI (BPMI)** is the standard structure. You pay a monthly premium that can be removed once you build enough equity, which makes it the most flexible choice for people who will stay long enough to do that.
 
-**Borrower-paid PMI (BPMI):** The standard structure. You pay a monthly premium added to your mortgage payment. It's cancelable once you hit 20% equity, making it the most flexible option for borrowers who plan to stay long enough to build real equity.
+**Lender-paid PMI (LPMI)** means the lender covers the premium in exchange for a higher interest rate. It is sometimes marketed as no PMI, and it is true that no separate line item appears on your statement. You still pay for the insurance, but through a rate increase that lasts for the life of the loan. Unlike BPMI, it cannot be cancelled. Your only way out is to refinance or sell.
 
-**Lender-paid PMI (LPMI):** The lender pays the PMI premium upfront. In exchange, you get a higher interest rate on the loan. The name "lender-paid" sounds generous. It isn't. You're paying it through a permanent rate increase that lasts the life of the loan. You can't cancel it like BPMI. Stay in your home longer than five or six years, and LPMI often costs you more in total.
+**Single-premium PMI** is paid in full at closing, in cash or rolled into the loan. The monthly PMI charge disappears, but if you sell or refinance within a few years, you have prepaid for coverage you no longer need, with no refund.
 
-**Single-premium PMI:** You pay the entire PMI cost upfront at closing, either in cash or rolled into the loan. The monthly PMI line item disappears, which appeals to a lot of people. But sell or refinance within a few years and you've prepaid insurance you no longer need. No refund.
+**Split-premium PMI** combines the two: part upfront and a smaller monthly premium. It suits buyers who have some cash available but want a lower ongoing payment.
 
-**Split-premium PMI:** A hybrid. You pay part upfront and a smaller monthly premium. Makes sense if you have some cash available but want to shrink the ongoing monthly hit.
+### Comparing BPMI and LPMI with numbers
 
-Most borrowers fall into BPMI without realizing alternatives exist. Ask your loan officer to quote all four structures and show total cost under each scenario based on how long you actually plan to hold the loan.
+Take a $380,000 loan with 10% down and a 7.0% base rate. Assume BPMI is quoted at 0.85%, which is $269 a month. Assume LPMI raises the rate by 0.375 point to 7.375%, which adds roughly $96 a month in interest for as long as you keep the loan.
 
-## How to Get PMI Removed: The Rules That Actually Matter
+If BPMI cancels after 8 years, it costs about $25,800 in total, then stops. The LPMI rate increase takes about 22 years to add up to the same amount. In this scenario LPMI looks better for a long time, because the rate increase is small relative to the BPMI premium.
 
-The Homeowners Protection Act of 1998 is the federal law that governs PMI cancellation on conventional loans. Most borrowers have never heard of it, and that ignorance costs them real money.
+A larger rate increase changes that quickly. The break-even depends on three inputs: the BPMI premium, the size of the LPMI rate increase, and how long until BPMI would cancel. Ask for both quotes in writing and run the comparison against how long you realistically expect to keep the loan.
 
-Here's how cancellation works:
+## How to Get PMI Removed
 
-**Step 1: Automatic cancellation at 78% LTV.**
-By law, your lender must automatically cancel BPMI when your loan balance reaches 78% of the original purchase price. You don't have to ask. But two details matter: it's 78%, not 80%, and it's based on the original purchase value, not current market value.
+The Homeowners Protection Act of 1998 ([12 U.S.C. § 4901 et seq.](https://www.law.cornell.edu/uscode/text/12/chapter-49)) governs PMI cancellation on conventional loans. Servicers do not advertise these rights loudly, so many borrowers pay longer than they need to.
 
-**Step 2: Request cancellation at 80% LTV.**
-You can request cancellation in writing when your balance hits 80% of the original value. Lenders can require good payment history and proof the property hasn't declined in value, but they can't simply refuse a legitimate request.
+**Step 1: Automatic cancellation at 78% LTV.** Your lender must automatically cancel BPMI when your balance is scheduled to reach 78% of the original purchase price, as long as you are current on payments. It is 78%, not 80%, and it is based on the original value, not today's market value.
 
-**Step 3: Cancellation based on appreciated value.**
-This is where things get interesting. If your home appreciated significantly, you might reach 80% LTV of current value well before scheduled amortization gets you there. Most lenders allow this, but they'll require a formal appraisal (your expense, typically $400 to $600) and you usually need to have held the loan at least two years. Some lenders demand five. Read your loan documents carefully.
+**Step 2: Request cancellation at 80% LTV.** You can ask in writing once your balance reaches 80% of the original value. Lenders can require a good payment history and proof that the property has not declined in value, but they cannot simply refuse a legitimate request.
 
-**Step 4: Refinancing.**
-Built enough equity through appreciation or principal paydown to qualify for a new loan at 80% LTV or below? Refinancing kills PMI. Whether the math works depends on the rate you'd qualify for, your current rate, closing costs, and how long you'll stay. Run the numbers carefully before assuming a refinance makes sense.
+**Step 3: Cancellation based on appreciated value.** If your home has gained significant value, you may reach 80% LTV of the current value well before scheduled payments get you there. Most lenders allow this, but they require a new appraisal at your expense (typically $400 to $600), and you usually need to have held the loan for at least two years. Some lenders require five. Check your loan documents and ask your servicer for its specific policy.
 
-Freddie Mac's [My Home resources](https://myhome.freddiemac.com/) walk through the equity-building process in plain language and work especially well for first-time buyers trying to think long-term about homeownership.
+**Step 4: Refinance.** If appreciation or principal paydown has put you at 80% LTV or below, a new loan carries no PMI. Whether it pays off depends on the new rate, your current rate, closing costs, and how long you will stay. The Freddie Mac Primary Mortgage Market Survey 30-year fixed average was 7.15% on Dec 17, 2026, and the Federal Reserve raised its target range by 0.25 point to 4.00% to 4.25% on Dec 9, 2026, with the median FOMC projection pointing to further increases in 2027. If your current rate is lower than today's market, giving it up to drop PMI can cost more than the premium saves. Run the full numbers before assuming a refinance makes sense.
+
+If you want free guidance on your options, [HUD-approved housing counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) can walk through them with you. Freddie Mac's [My Home resources](https://myhome.freddiemac.com/) explain equity building in plain language.
 
 ## Alternatives to Paying PMI
 
-PMI isn't inevitable. If the idea of paying for coverage that doesn't benefit you makes your skin crawl, here are the realistic alternatives.
+**Save to 20% down.** This is the cleanest route: no PMI, a lower rate, a lower payment, and more equity from day one. The cost is time, which might mean renting for another two to four years depending on your market and savings rate. In flat or declining markets, that is not always a bad trade.
 
-**Save to 20% down.** The cleanest solution. No PMI, lower rate, lower monthly payment, more equity immediately. The tradeoff is time. Depending on your market and savings rate, this could mean renting for another two to four years. Not always a bad choice, especially in flat or declining markets.
+**Piggyback loan (80-10-10).** You take a first mortgage for 80% of the price, a second mortgage (often a home equity line or fixed second) for 10%, and put down 10% yourself. The first loan carries no PMI because its LTV is 80%. You pay interest on the second loan instead. It can beat PMI depending on the second loan's rate, but it is more complex and the second loan may have a variable rate. Do the math before committing.
 
-**Piggyback loan (80-10-10 structure).** First mortgage for 80% of the purchase price, second mortgage (usually a home equity line or fixed second) for 10%, you put down 10% yourself. The first mortgage carries no PMI because LTV is 80%. You pay interest on the second loan instead. This can beat PMI depending on that second loan's rate, but it's more complex and the second loan might have a variable rate. This approach requires careful math to confirm it actually saves money compared to PMI.
+**Down payment assistance.** Many state housing finance agencies offer programs that can help you reach 20% down or lower your effective LTV. Eligibility varies widely by state, income, and property location. Your loan officer may know what is available, but research it yourself too, since not every loan officer stays current on these programs.
 
-**Down payment assistance programs.** Many state housing finance agencies offer programs that can help you reach 20% down or reduce your effective LTV. They vary dramatically by state, income limits, and property location. Your loan officer should know what's available in your area, but do your own research too. Not every loan officer stays current on these programs.
+**VA and USDA loans.** Active-duty service members, veterans, and qualifying surviving spouses can buy with zero down and no PMI through a VA loan. USDA loans offer similar benefits in eligible rural areas. If you qualify, compare these loans first.
 
-**VA and USDA loans.** Eligible for a VA loan? Active duty, veteran, or qualifying surviving spouse? You can purchase with zero down and zero PMI. USDA loans offer similar benefits in eligible rural areas. These programs are genuinely underused. If you qualify, you should almost certainly be using one.
+## Further Reading
 
-Before talking to a lender, work through how all these options compare. A home buying financial planning workbook can help you organize the numbers before your first conversation. (This site may earn a commission on qualifying purchases.)
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
+Borrowers who want to dig deeper into the math before talking to a lender can look at the [*Mortgage Encyclopedia* by Jack Guttentag](https://www.amazon.com/dp/007145926X?tag=contentportfo-20), a dense but accurate reference. (This site may earn a commission on purchases through this link.)
 
 ---
 
 ## Sources
 
-- [owning a home resources](https://www.consumerfinance.gov/owning-a-home/)
-- [My Home resources](https://myhome.freddiemac.com/)
+- [CFPB Owning a Home](https://www.consumerfinance.gov/owning-a-home/): Federal consumer resource explaining PMI types, costs, and borrower rights under the Homeowners Protection Act.
+- [Freddie Mac My Home](https://myhome.freddiemac.com/): Plain-language guidance on homeownership and building equity.
+- [Urban Institute Housing Finance Policy Center](https://www.urban.org/policy-centers/housing-finance-policy-center): Research on mortgage insurance pricing, risk-based premium structures, and access to credit.
+- [MGIC](https://www.mgic.com): One of the largest private mortgage insurers; rate cards and actuarial materials provide real-world pricing reference points.
+- [Homeowners Protection Act of 1998, 12 U.S.C. § 4901 et seq.](https://www.law.cornell.edu/uscode/text/12/chapter-49): Federal statute governing PMI cancellation rights for borrowers.
+- [HUD Housing Counseling Program](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Free and low-cost counseling resources for homebuyers.

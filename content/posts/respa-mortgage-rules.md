@@ -87,7 +87,7 @@ Sounds tidy. In practice, servicers routinely miscalculate property tax projecti
 
 A lot of older guides still reference the HUD-1 Settlement Statement as the RESPA disclosure document at closing. That form was replaced in October 2015 by the Closing Disclosure. If someone hands you a HUD-1 in 2026, something has gone sideways (it's still used in certain reverse mortgage and cash transactions, but not for standard purchase or refinance loans).
 
-The Closing Disclosure is more readable than the HUD-1, which was genuinely difficult to parse. But "more readable than the HUD-1" is a low bar. Page two, Section B, lists lender origination charges. Page two, Section C, covers services the lender required but you couldn't shop. Page two, Section H, is where junk fees tend to hide. Start there.
+The Closing Disclosure is more readable than the HUD-1, which was difficult to parse. But "more readable than the HUD-1" is a low bar. Page two, Section B, lists lender origination charges. Page two, Section C, covers services the lender required but you couldn't shop. Page two, Section H, is where junk fees tend to hide. Start there.
 
 ## When RESPA Actually Gets Violated (And What Happens)
 
@@ -108,7 +108,3 @@ For borrowers, RESPA's private right of action is more limited than most people 
 - [Freddie Mac My Home](https://myhome.freddiemac.com/): Consumer-facing guides on the mortgage process, closing costs, and settlement disclosures.
 - CFPB TRID Final Rule (2015): The regulation that integrated TILA and RESPA disclosures into the Loan Estimate and Closing Disclosure format still in use today.
 - RESPA, 12 U.S.C. § 2601 et seq.: The statute itself, particularly Sections 8 (kickbacks), 9 (title insurance), and 10 (escrow accounts).
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

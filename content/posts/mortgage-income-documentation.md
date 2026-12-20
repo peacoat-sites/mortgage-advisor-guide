@@ -26,7 +26,7 @@ author_title: "Editorial team"
 author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-You filled out the application. You answered every question. You uploaded what felt like half your filing cabinet. And then the loan processor came back asking for something else, something you didn't expect, and now you're wondering if this whole process is designed to make you feel like you're doing it wrong. It's not. Mortgage income documentation is genuinely one of the most confusing parts of buying a home, and the confusion is rarely your fault. Lenders are required by law to verify that you can repay what you're borrowing, which sounds simple until you realize that "proving income" looks completely different depending on how you earn it.
+You filled out the application. You answered every question. You uploaded what felt like half your filing cabinet. And then the loan processor came back asking for something else, something you didn't expect, and now you're wondering if this whole process is designed to make you feel like you're doing it wrong. It's not. Mortgage income documentation is one of the most confusing parts of buying a home, and the confusion is rarely your fault. Lenders are required by law to verify that you can repay what you're borrowing, which sounds simple until you realize that "proving income" looks completely different depending on how you earn it.
 
 ## Why Lenders Care So Much About Income Documentation
 
@@ -102,7 +102,7 @@ Getting your documentation in order before you apply makes the entire process sm
 
 **Step 6: Don't change jobs or income structure during the process.** This is the step people forget. Starting a new job, going from W-2 to self-employed, or taking a pay cut after your application is submitted can send your loan back to underwriting or kill it entirely.
 
-Working with a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) before you apply is one of the most underused and genuinely valuable resources available to home buyers. They're free or low-cost and can help you understand what's on your financial profile before a lender sees it.
+Working with a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) before you apply is one of the most underused and valuable resources available to home buyers. They're free or low-cost and can help you understand what's on your financial profile before a lender sees it.
 
 ## When Your Income Documentation Has Gaps or Complications
 
@@ -119,8 +119,6 @@ The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) oversees guid
 The mortgage process can feel rigged. But understanding what lenders actually need, and why they need it, takes away most of the anxiety. You're not proving you're a good person. You're building a paper record that tells a coherent, honest story about your finances. Get the documents organized, understand how your income type is evaluated, and don't be afraid to ask questions. The loan officer works for you. Use that.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

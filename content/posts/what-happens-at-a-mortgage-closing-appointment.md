@@ -43,7 +43,7 @@ Remote closings are increasingly common. Some lenders and title companies allow 
 
 This is where people tune out and just start initialing. Don't. You won't understand every page, and that's okay, but you should understand the ones that actually control your financial life.
 
-**The Closing Disclosure (CD):** You should have received this at least three business days before closing. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) publishes a free, annotated sample of this form on its website, and reading it ahead of time is genuinely useful. The CD spells out your loan amount, interest rate, monthly payment, and all closing costs. At closing, you're confirming the numbers match what you agreed to. If they don't match your Loan Estimate, ask why before you sign.
+**The Closing Disclosure (CD):** You should have received this at least three business days before closing. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) publishes a free, annotated sample of this form on its website, and reading it ahead of time is useful. The CD spells out your loan amount, interest rate, monthly payment, and all closing costs. At closing, you're confirming the numbers match what you agreed to. If they don't match your Loan Estimate, ask why before you sign.
 
 **The Promissory Note:** This is your legal IOU to the lender. It says how much you borrowed, the interest rate, the repayment schedule, and what happens if you default. Read it.
 
@@ -103,7 +103,3 @@ For a refinance, there's a mandatory 3-business-day "right of rescission" window
 ---
 
 *Photo: [Vitaly Gariev](https://www.pexels.com/@silverkblack) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

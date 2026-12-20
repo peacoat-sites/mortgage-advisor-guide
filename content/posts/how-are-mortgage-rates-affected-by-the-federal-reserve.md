@@ -103,7 +103,3 @@ For example, a borrower who waited until 2021 for the Fed to formally adjust its
 - [Federal Reserve Board of Governors Policy Announcements](https://www.federalreserve.gov/): Primary source for federal funds rate decisions and monetary policy guidance.
 - [Consumer Financial Protection Bureau (CFPB) Mortgage Resources](https://www.consumerfinance.gov/owning-a-home/): Guides and tools for understanding mortgage rate factors and shopping practices.
 - [U.S. Treasury Yield Curve Data](https://www.treasury.gov/): Real-time and historical yields on Treasury securities, particularly the 10-year yield, which correlates directly to mortgage rates.
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

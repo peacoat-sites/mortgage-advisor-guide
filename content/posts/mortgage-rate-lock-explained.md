@@ -83,7 +83,7 @@ Float-down provisions come in different forms. Some lenders offer a one-time opt
 
 Before paying for a float-down, do the math honestly. If you're paying 0.25% more in rate to get the float-down option, and rates would have to drop at least 0.25% for you to break even, is that trade worth it? For most borrowers with a 45-day window, it's not.
 
-Ask your lender these specific questions before agreeing to any float-down product: What's the minimum rate drop required to trigger it? Can I only use it once, or does it reset? What documentation do I need to submit? What's the deadline for exercising it? The answers will tell you quickly whether the option is genuinely flexible or mostly marketing.
+Ask your lender these specific questions before agreeing to any float-down product: What's the minimum rate drop required to trigger it? Can I only use it once, or does it reset? What documentation do I need to submit? What's the deadline for exercising it? The answers will tell you quickly whether the option is flexible or mostly marketing.
 
 ## Step-by-Step: How to Lock Your Rate the Right Way
 
@@ -101,7 +101,7 @@ This is the sequence I'd recommend for any purchase borrower. Follow it and you'
 
 **Step 6: Keep your finances stable until you close.** Don't open new credit accounts. Don't quit your job. Don't buy a car. Don't make large unexplained deposits into your bank accounts. Any of these can trigger a re-underwrite, which can put your lock at risk even if the expiration date hasn't arrived.
 
-If you're comparing loan products and wondering how your lock strategy should differ between a fixed-rate and adjustable-rate loan, the [breakdown of fixed vs. adjustable rate mortgages](/fixed-vs-adjustable-rate-mortgage/) is worth reading before you decide. And if you haven't yet confirmed what baseline qualifications you need to lock anything at all, reviewing [conventional loan requirements](/conventional-loan-requirements/) will give you a solid foundation.
+If you're comparing loan products and wondering how your lock strategy should differ between a fixed-rate and adjustable-rate loan, the [breakdown of fixed vs. adjustable rate mortgages](/can-i-refinance-an-arm-mortgage/) is worth reading before you decide. And if you haven't yet confirmed what baseline qualifications you need to lock anything at all, reviewing [conventional loan requirements](/mortgage-document-checklist/) will give you a solid foundation.
 
 A rate lock isn't complicated, but it does require you to pay attention at a moment when buyers are usually overwhelmed with everything else happening in a transaction. Take an hour to understand the terms before you sign anything. Ask your loan officer direct questions and expect direct answers. The borrowers who end up surprised by rate lock problems aren't usually the ones who asked too many questions. They're the ones who assumed it would all work out.
 

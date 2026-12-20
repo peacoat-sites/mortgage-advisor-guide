@@ -70,7 +70,3 @@ The research here is still early on just how many buildings will fail the new st
 - [Condo Review Changes: What Happens After August 3, 2026?, Condo Approval Professionals](https://www.condo-approval.com/2026/06/16/fannie-mae-freddie-mac-condo-review-changes-2026-2/) (June 17, 2026)
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

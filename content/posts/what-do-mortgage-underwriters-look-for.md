@@ -1,9 +1,8 @@
 ---
 title: "What Does an Underwriter Look for When Approving a Mortgage?"
 date: 2026-07-10T17:31:26.491676+00:00
-lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Underwriters review credit, income, savings and the home's appraised value. Limits vary by loan type and lender, so see what each factor means for approval."
+description: "Underwriters weigh credit, capacity, capital and collateral. See what they check, the five stages of underwriting, DTI limits, and why files get delayed."
 image: "/img/heroes/8292888.jpg"
 categories: ["Underwriting"]
 tags: ["underwriting", "mortgage approval", "credit score"]
@@ -14,98 +13,132 @@ author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for ever
 slug: "what-do-mortgage-underwriters-look-for"
 affiliate_disclosure: true
 faqs:
-  - q: "How long does underwriting usually take?"
-    a: "For a straightforward file (W-2 income, strong credit, clean bank statements), underwriting typically takes 3 to 5 business days. Add complexity, like self-employment or a short sale in your credit history, and it can stretch to 2 to 3 weeks. Conditions add time on top of that."
-  - q: "Can I get approved with student loan debt?"
-    a: "Yes, and this is one area where the rules have evolved. Conventional loans and FHA loans treat student loans differently, particularly income-driven repayment plans. As of 2026, most conventional lenders count 1% of your student loan balance as a monthly obligation if the actual payment is deferred, though some will use the documented payment if you're on an active repayment plan. This is worth asking your loan officer about specifically."
-  - q: "Will changing jobs hurt my application?"
-    a: "It depends on whether you're staying in the same field. Moving from one employer to another in the same industry, especially for more money, is generally fine. Switching industries or going from salaried to self-employed during the application process can genuinely complicate things and may require you to wait 1 to 2 years before qualifying."
-  - q: "What credit score do I actually need?"
-    a: "A 620 is the floor for most conventional loans. FHA goes down to 580 with a 3.5% down payment, and some FHA lenders will go to 500 with 10% down (though finding one willing to do it is harder than it sounds). The higher your score, the better your rate. The difference between a 680 and a 740 score isn't just approval odds; it can affect the rate you're offered on a $350,000 loan by a meaningful margin over 30 years."
-  - q: "What does 'compensating factors' mean when they're applied?"
-    a: "Compensating factors are financial strengths that offset a weakness in your file. If your DTI is at 48% (normally too high for conventional), but you have 18 months of reserves in the bank, a 760 credit score, and a 20% down payment, the underwriter may still approve because the rest of your profile is solid. There's no formal list; it varies by loan type and whether the file went through automated underwriting or manual review."
+ - q: "What are the four C's of mortgage underwriting?"
+   a: "Credit, capacity, capital and collateral. Credit is your repayment history, capacity is whether your income supports the payment (measured by DTI), capital is your savings and reserves after closing, and collateral is the home's appraised value relative to the loan amount."
+ - q: "What debt-to-income ratio do underwriters allow?"
+   a: "It depends on the loan type. Fannie Mae allows up to 50% total DTI through Desktop Underwriter, and 45% is a common ceiling for manually underwritten conventional loans. FHA, VA, USDA and jumbo loans have their own guidelines, and compensating factors such as strong credit or reserves can matter."
+ - q: "How long does mortgage underwriting take?"
+   a: "It can take anywhere from a few days to several weeks. The timeline depends on lender volume, how complex your file is (self-employment and recent job changes add steps), and how quickly you respond to conditions."
+ - q: "What is a condition in underwriting?"
+   a: "A condition is a request for more information or documentation before the loan can move forward. Common examples include a letter explaining a bank deposit, updated pay stubs or bank statements, or proof of homeowners insurance. Almost every file receives at least one."
+ - q: "Why do underwriters ask about large bank deposits?"
+   a: "They must source every dollar of your down payment and reserves. An unexplained deposit could be a loan, which would change your debt picture, so you will need to document where the money came from. Avoid moving money between accounts in the 60 days before applying."
+ - q: "What happens if my loan is denied in underwriting?"
+   a: "You can ask the lender for the specific reason in writing. From there you may be able to fix the issue, such as paying down debt or correcting credit report errors, and reapply. A HUD-approved housing counselor can help you review the reasons and plan next steps, often at no cost."
+lastmod: 2026-12-20T12:00:00Z
 ---
+**An underwriter looks at four things: credit, capacity, capital and collateral.** They check your credit history, whether your income covers the payment (measured by debt-to-income ratio), what savings you have left after closing, and whether the appraised value of the home supports the loan amount. Exact limits depend on the loan type, the lender and your situation, such as being self-employed.
 
-**An underwriter looks at four things: credit, capacity, capital and collateral.** They check your credit history, whether your income covers the payment (measured by debt-to-income ratio), what savings you have left after closing, and whether the appraised value of the home supports the loan amount. Exact limits depend on the loan type, the lender and the borrower's situation, such as being self-employed.
+Underwriting is the stage where a trained reviewer takes everything you submitted and verifies it. The underwriter confirms your identity, your income, your assets and the property's value. The whole exercise answers one question: if the lender makes this loan for this property, will it be repaid? This guide covers what gets reviewed, how the process runs from file submission to clear to close, and what commonly causes delays.
 
-## The Four Things That Actually Drive the Decision
+## The Four C's Behind Every Decision
 
-Underwriters don't look at your application and have a gut feeling. There's a framework. You'll hear it called "the four C's" in the industry, which sounds like a catchy slogan, but it genuinely describes how the analysis works: Credit, Capacity, Capital, and Collateral.
+Underwriters work from a framework, often called the four C's: credit, capacity, capital and collateral. Every document you submit feeds into one of them.
 
-**Credit** is your track record. Did you pay people back? Were you late? Have you defaulted? The underwriter pulls your credit report (sometimes from all three bureaus, Equifax, Experian, and TransUnion) and reads it like a history book. A 680 credit score versus a 740 might seem like a small gap, but it can mean the difference between getting approved on a conventional loan or being steered toward FHA. As of mid-2026, most conventional lenders want to see at least a 620, and some have tightened that since rates elevated the stakes for both borrowers and investors.
+**Credit** is your track record. The underwriter reads the actual credit report (sometimes from all three bureaus: Equifax, Experian and TransUnion), not just the three-digit score. A 680 score with a long, clean history reads very differently from a 680 with two late payments in the last 18 months and a recent collection account. Recent lates, collections and high revolving balances can sink a file with a strong score, while a steady history can support a file with a modest one. A score of 620 is a common minimum for conventional loans, but a score alone does not guarantee approval or rule it out. The gap between a 680 and a 740 can also decide whether a conventional loan or an FHA loan is the better fit.
 
-Medical collections can affect mortgage approval, but treatment varies. Many scoring models now ignore paid medical collections entirely. If you have one on your report, ask your loan officer specifically how their guidelines handle it. Don't assume it's disqualifying.
+Medical collections are treated differently depending on the lender and scoring model. If you have one on your report, ask your loan officer how their guidelines handle it rather than assuming it disqualifies you.
 
-**Capacity** is whether you can afford the payment. This is where your income documentation goes, and where the debt-to-income ratio (DTI) calculation lives. The underwriter is asking: of all the money you earn every month, how much is already promised to debt, and how much will be promised after you take this loan? The standard cutoff for a conventional loan is 45% back-end DTI, though some automated systems will approve up to 50% with compensating factors (good credit score, significant reserves). FHA loans can technically go higher.
+**Capacity** is whether you can afford the payment. The underwriter calculates your debt-to-income ratio (DTI): your total monthly debt payments divided by your gross monthly income. Fannie Mae allows up to 50% total DTI through Desktop Underwriter, and 45% is a common ceiling when a file is underwritten manually. Higher ratios generally require compensating factors such as a strong credit score or significant reserves. For more detail, see [how DTI affects your mortgage eligibility](/what-debt-to-income-ratio-do-you-need-for-a-home-loan/).
 
-Overtime and bonus income don't count the same way as base salary. If you've been earning a $12,000 annual bonus for two years and your employer says it's "likely to continue," the underwriter can typically use an average of the last two years. But if you just started getting it, or your employer writes "not guaranteed" on the verification form, it may not count at all.
+Not all income counts the same way. Overtime and bonus income are usually averaged over the last two years, and only if the employer indicates it is likely to continue. If you only recently started receiving it, or the employer writes that it is not guaranteed, it may not count at all.
 
-**Capital** means what you have left after closing. It's not just the down payment. The underwriter wants to know you're not completely wiped out after you write that check. They'll look at bank statements (usually two months' worth), retirement accounts, investment accounts. What they're checking for is "reserves": typically, do you have 2 to 6 months of mortgage payments sitting somewhere accessible after closing?
+**Capital** is what you have left after closing. Beyond the down payment, the underwriter wants to see that closing does not wipe you out. They review bank statements (usually two months), retirement accounts and investment accounts, and they look for reserves: often 2 to 6 months of mortgage payments in accessible funds.
 
-**Collateral** is the house itself. This is where the appraisal comes in. The underwriter doesn't just take your word that the property is worth what you're paying. An independent appraiser assesses the value, and the underwriter reviews that appraisal to confirm the loan amount makes sense relative to the property's value. If you're buying a $400,000 home with 10% down, your loan is $360,000. If the appraisal comes back at $385,000, the math changes, and not in your favor.
+**Collateral** is the home. An independent appraiser estimates its value, and the underwriter reviews that appraisal to confirm the value supports the loan amount and that the property meets the lender's guidelines. A single-family home in a stable neighborhood is simple collateral. A condo in a building with pending litigation, or a rural property with no nearby comparable sales, is more complicated and slower to approve.
 
-## What Your Documents Are Actually Telling Them
+Here is how a low appraisal plays out. Suppose you buy a $400,000 home with 10% down, so the loan is $360,000. If the appraisal comes in at $385,000, the loan is generally sized on the lower value. At the same 90% loan-to-value, the loan drops to $346,500, and you would need about $13,500 more in cash, negotiate the price, or dispute the appraisal.
 
-The document checklist feels like punishment. Two years of W-2s, two months of bank statements, pay stubs, tax returns, letters explaining this and that. Here's why it's not arbitrary.
+## The Five Stages of Underwriting
 
-The underwriter is building a picture of your financial life, and they need the documents to tell a consistent story. If your pay stubs show $7,500 a month but your tax returns show $62,000 a year, those two things don't match, and the underwriter has to figure out why. (That's about $5,167 a month, if you're doing the math. A $2,300 gap is going to generate a question.)
+Underwriting is a sequence, and knowing which stage your file is in explains why things take time.
 
-Bank statements are particularly revealing. Underwriters look for large deposits that can't be explained. This is called "source of funds" verification. If $15,000 appeared in your account two months ago, you need to show where it came from, because if it's a loan (even from a family member), it changes your debt picture. Freddie Mac's homebuyer guidance actually addresses this directly, and it's worth reading before you go into the process. You can find it through [Freddie Mac's homebuyer resources at MyHome](https://myhome.freddiemac.com/).
+1. **File submission.** Your loan officer sends the complete package to underwriting: application, credit report, income documents, asset statements, appraisal, title search and more. Missing documents here cause delays before review even begins.
+2. **Initial review.** The underwriter reads the file front to back, flagging inconsistencies and missing items. A file can be marked Suspended at this point if critical information is missing.
+3. **Conditions issued.** Almost every file gets conditions, which are requests for more information. Examples include a letter explaining a bank deposit, pay stubs that are now more than 30 days old, or proof of homeowners insurance. Some conditions must be met before approval, and others only before closing.
+4. **Re-review.** You or your loan officer submit the documents, and the underwriter checks them against each condition. If one falls short, expect a follow-up request.
+5. **Clear to Close.** Once all prior-to-approval conditions are satisfied, the underwriter issues a Clear to Close (CTC). The lender is satisfied, and the loan moves toward the closing disclosure and settlement.
 
-The thing nobody warns you about: avoid moving money around between accounts in the 60 days before applying. Underwriters see transfers and want to trace every dollar. What looks like simple account management to you looks like unexplained funds to them.
+The process can take anywhere from a few days to several weeks, depending on lender volume, file complexity and how quickly you respond to conditions.
 
-## How Employment Type Changes Everything
+## Automated vs. Manual Underwriting
 
-<div class="stat-chart"><div class="sc-title">Months of income documentation typically required by employment type</div><div class="sc-row"><span class="sc-label">W-2 Employee</span><span class="sc-track"><span class="sc-bar" style="width:6%"></span></span><span class="sc-val">2 months</span></div><div class="sc-row"><span class="sc-label">Salaried + Bonus</span><span class="sc-track"><span class="sc-bar" style="width:67%"></span></span><span class="sc-val">24 months</span></div><div class="sc-row"><span class="sc-label">Self-Employed</span><span class="sc-track"><span class="sc-bar" style="width:67%"></span></span><span class="sc-val">24 months</span></div><div class="sc-row"><span class="sc-label">Commission-Only</span><span class="sc-track"><span class="sc-bar" style="width:67%"></span></span><span class="sc-val">24 months</span></div><div class="sc-row"><span class="sc-label">Seasonal Worker</span><span class="sc-track"><span class="sc-bar" style="width:67%"></span></span><span class="sc-val">24 months</span></div><div class="sc-row"><span class="sc-label">Newly Self-Employed</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">36 months</span></div><div class="sc-src">Source: Industry underwriting guidelines, July 2026</div></div>
+Most applications go through an automated underwriting system (AUS) first. Fannie Mae uses Desktop Underwriter (DU) and Freddie Mac uses Loan Product Advisor (LPA). These systems run your credit, income and asset data against their guidelines and return a finding such as Approve/Eligible, Refer, or Refer with Caution.
 
-Self-employed borrowers, I want to talk to you specifically for a moment because the process is harder and a lot of advice out there is incomplete.
+An Approve/Eligible finding streamlines the process and can reduce documentation requirements. A Refer finding sends the file to manual underwriting, where a person evaluates it without the AUS and applies more conservative standards. Manual review is not a death sentence. Loans with past credit issues or non-traditional income close this way regularly. But it takes longer, requires more documentation, and often comes with stricter DTI caps, such as 43% for manual FHA files without strong compensating factors. [Freddie Mac's homebuyer resources](https://myhome.freddiemac.com/) explain how these findings affect eligibility.
 
-When you're self-employed, the underwriter doesn't use your gross revenue. They use your net income from your tax returns, after all deductions. If you're a freelance designer who grossed $120,000 last year but wrote off $40,000 in expenses and deducted a home office and equipment, your qualifying income might be closer to $72,000. That's the number the DTI calculation uses.
+## What Your Documents Tell the Underwriter
 
-A lot of self-employed people maximize deductions for good reason; it reduces taxable income. But it also reduces qualifying income for a mortgage. I don't have a clean answer to this tradeoff because it genuinely depends on your situation and tax strategy. What I do know is that you should have a conversation with both your accountant and your loan officer before you file your next return if you're planning to buy in the near future.
+The document checklist is not arbitrary. The underwriter is building a picture of your finances, and the documents have to tell one consistent story.
 
-Scenario one: Marco is a salaried engineer earning $110,000 a year. His file is straightforward. Two years of W-2s, recent pay stubs, DTI at 38%. Approved in 12 business days.
+**Income documentation.** For W-2 employees, this typically means two years of W-2s, recent pay stubs and two years of federal tax returns. If your pay stubs show $7,500 a month but your tax returns show $62,000 a year (about $5,167 a month), that gap of roughly $2,300 a month will generate a question. Underwriters often average income over 24 months and subtract unreimbursed employee expenses listed on your tax return.
 
-Scenario two: Elena runs a small landscaping business, grosses $160,000, nets $88,000 after legitimate business deductions. Her qualifying income is $88,000. Her DTI was fine at 41%, but underwriting took 28 days because they needed a year-to-date profit and loss statement, a CPA letter, and an explanation for a revenue dip in her second year of tax returns.
+**Asset statements.** Every dollar of your down payment and reserves must be sourced. Statements for the past 60 days are typical, and large deposits that are not payroll get flagged. A $15,000 deposit with no explanation can delay or derail approval, and if it turns out to be a loan, even from a family member, it changes your debt picture. Gift funds have their own rules, including a gift letter and sometimes proof the money came from the donor's account. Avoid moving money between accounts in the 60 days before applying, because underwriters want to trace every transfer.
 
-Scenario three: James had just started a new job two months before applying. Same industry, higher salary. Underwriting required a letter from his employer confirming the position was not probationary. He got approved, but only after a 10-day delay waiting on that letter.
+**Employment verification.** Most lenders complete a verbal verification of employment (VVOE) shortly before closing, not just at application. If you change jobs between application and closing without telling your loan officer, the underwriter will likely find out, and the loan can be re-evaluated or denied.
 
-## A Realistic Look at DTI Thresholds
+## How Employment Type Changes the Review
 
-| Loan Type | Max Front-End DTI | Max Back-End DTI | Notes |
+A salaried W-2 employee with a steady history has the simplest file. Other situations add documentation:
+
+- **Salaried with bonus, commission or seasonal income:** expect two years of history so the underwriter can average the variable portion.
+- **Self-employed:** expect two years of tax returns, and often a year-to-date profit and loss statement or a letter from a CPA.
+- **Recent job change:** the underwriter may ask for an employer letter confirming the position is permanent and not probationary, which can add days if the employer is slow to respond.
+
+Self-employed borrowers face the hardest version of this. The underwriter does not use gross revenue. They use net income from your tax returns after all deductions, and they look for year-over-year trends. For example, if gross revenue is $120,000 and total deductions (including a home office and equipment) come to $48,000, the qualifying income is about $72,000, and that is the number the DTI calculation uses. A business showing declining income two years in a row is a red flag even if last year's figure looks adequate alone.
+
+Maximizing deductions lowers your tax bill but also lowers your qualifying income. If you plan to buy soon, talk to both your accountant and your loan officer before you file your next return.
+
+## DTI Thresholds by Loan Type
+
+| Loan Type | Front-End DTI | Back-End DTI | Notes |
 |---|---|---|---|
-| Conventional (Fannie/Freddie) | 28% | 45% (up to 50% with AUS) | Automated underwriting may allow higher |
-| FHA | 31% | 43% (up to 57% in some cases) | More flexible with compensating factors |
+| Conventional (Fannie Mae/Freddie Mac) | 28% (guideline) | 45% manual ceiling; up to 50% through Desktop Underwriter | Automated underwriting may allow higher with compensating factors |
+| FHA | 31% | 43%, up to 57% in some cases | More flexible with compensating factors |
 | VA | No hard limit | 41% guideline | Residual income calculation also applies |
 | USDA | 29% | 41% | Income limits apply by area |
-| Jumbo | 36-43% | 43-45% | Varies significantly by lender |
+| Jumbo | 36% to 43% | 43% to 45% | Varies significantly by lender |
 
-Front-end DTI is just your housing costs (principal, interest, taxes, insurance, HOA if applicable) divided by gross monthly income. Back-end includes all of that plus every other monthly debt payment: car loans, student loans, credit cards (minimum payments), and anything else showing on your credit report.
+Front-end DTI is your housing costs (principal, interest, taxes, insurance and HOA if applicable) divided by gross monthly income. Back-end DTI adds every other monthly debt on your credit report, such as car loans, student loans and minimum credit card payments.
 
-Current as of July 2026, these thresholds haven't shifted dramatically from prior years, though some lenders are applying manual underwriting guidelines more conservatively given where rates have been.
+Jumbo loans are those above the conforming loan limit. For 2027, FHFA set that limit at $855,400 for one-unit homes in most areas, with a high-cost ceiling of $1,283,100.
 
-## The Stuff Nobody Explains: Conditions and Suspensions
+Rates also affect capacity. The Freddie Mac 30-year fixed average was 7.15% on Dec 17, 2026, and the Federal Reserve raised its target range to 4.00%-4.25% on Dec 9, 2026, with the median FOMC projection pointing to further increases in 2027. At higher rates, the same loan amount carries a larger payment, which pushes DTI up.
 
-You might be wondering: what happens after the underwriter reviews everything and it's not a clean yes or no?
+## Conditions, Suspensions and Denials
 
-Most approvals come with conditions. This is normal. A condition is just a request for more information or documentation before the loan can close. Common ones include a letter explaining a credit inquiry from six months ago, updated bank statements because yours are now 70 days old, or an appraisal addendum if the appraiser flagged something.
+A clean yes or no is rare. Most approvals come with conditions, and that is normal. Common ones include a letter explaining a credit inquiry, updated bank statements because yours have aged past the lender's limit, or an appraisal addendum if the appraiser flagged something.
 
-A suspension is different and more serious. It means underwriting can't make a decision because critical information is missing. This is usually fixable, but it adds time.
+A **suspension** means underwriting cannot decide because critical information is missing. It is usually fixable but adds time.
 
-A denial is what happens when the file doesn't meet the guidelines. If this happens to you, you have the right to a specific reason, and you should ask for it in writing. [HUD-approved housing counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) can help you understand denial reasons and figure out a path forward, often at no cost. They are one of the most underused resources in the process, so consider booking a session before you reapply.
+A **denial** means the file does not meet guidelines. You are entitled to the specific reason, and you should ask for it in writing. [HUD-approved housing counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) can help you understand denial reasons and plan next steps, often at no cost.
+
+## Common Reasons Files Stall or Fail
+
+- **DTI too high.** The most common cause of a conditional denial. Sometimes paying down a small balance before closing fixes it, but not always.
+- **Low appraisal.** You can renegotiate the price, increase your down payment, dispute the appraisal with comparable sales, or walk away if your contract allows.
+- **Undisclosed or new debt.** Lenders refresh your credit close to closing. A new account, inquiry or balance can change your DTI and trigger a re-review.
+- **Title issues.** Liens, unpaid judgments and chain-of-title problems must be resolved before closing. They are more common with foreclosure purchases and inherited properties.
+- **Inconsistent documentation.** A name spelled differently on your ID and bank statements, or mismatched addresses, produces conditions that slow the file.
+
+## How to Move Through Underwriting With Fewer Delays
+
+1. **Get pre-approved, not just pre-qualified.** Pre-approval means someone has reviewed your documents. See the [mortgage pre-approval process](/step-by-step-guide-to-getting-preapproved-for-a-mortgage/) before you start shopping.
+2. **Assemble a complete package upfront.** Gather two years of tax returns (all pages and schedules), W-2s, two months of bank statements and recent pay stubs before your loan officer asks.
+3. **Pull your own credit reports.** annualcreditreport.com is the free source. Check for recent lates, collections and errors.
+4. **Write letters of explanation early.** Cover late payments, employment gaps, large deposits, inquiries and address changes before the underwriter asks.
+5. **Pause major financial moves.** No new credit, no co-signing, no large non-payroll deposits, no job changes and no big purchases on existing cards until closing.
+6. **Answer conditions within 24 hours.** Delays add days to your timeline, and your file may lose its place in the underwriter's queue.
+7. **Ask for conditions in writing.** Ask your loan officer exactly what is needed each time. Vague conditions lead to resubmissions.
+
+Underwriting protects both the lender and you, since it verifies that you can afford what you are buying. Walking in with organized documents and responding quickly to conditions are the habits that most often separate smooth closings from stressful ones.
 
 ## Sources
 
 - [Freddie Mac MyHome](https://myhome.freddiemac.com/): Official homebuyer education and loan documentation guidance
 - [HUD Housing Counseling Program](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Free and low-cost counseling for homebuyers and those facing denial
-- [CFPB, What is a debt-to-income ratio?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-why-is-the-43-debt-to-income-ratio-important-en-1791/): Official CFPB explainer on debt-to-income ratios.
-- [Fannie Mae Selling Guide](https://selling-guide.fanniemae.com/): Fannie Mae requirements for qualifying income, documentation, and underwriting of conventional loans.
-- [HUD, FHA Single Family Housing Policy Handbook 4000.1](https://www.hud.gov/hud-partners/single-family-handbook-4000-1): Official HUD handbook for FHA underwriting and policy.
-
----
-
-If you're preparing to apply, the single most useful thing you can do before you talk to anyone is pull your own credit reports (annualcreditreport.com is free, not the paid kind), gather two years of tax returns and W-2s, and get two months of bank statements together. Walk in with that and you're ahead of many applicants who start with missing paperwork. The process doesn't have to feel like a black box. Now you know what's inside it.
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
+- [CFPB, What is a debt-to-income ratio?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-why-is-the-43-debt-to-income-ratio-important-en-1791/): Official CFPB explainer on debt-to-income ratios
+- [Fannie Mae Selling Guide](https://selling-guide.fanniemae.com/): Fannie Mae requirements for qualifying income, documentation and underwriting of conventional loans
+- [HUD, FHA Single Family Housing Policy Handbook 4000.1](https://www.hud.gov/hud-partners/single-family-handbook-4000-1): Official HUD handbook for FHA underwriting and policy
+- [CFPB, Mortgage closing process](https://www.consumerfinance.gov/owning-a-home/process/close/): Explains underwriting steps and borrower guidance during closing
+- [HUD, FHA loan requirements](https://www.hud.gov/buying/loans): Government guidelines for FHA mortgage underwriting criteria

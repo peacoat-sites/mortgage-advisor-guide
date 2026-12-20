@@ -17,7 +17,7 @@ affiliate_disclosure: true
 
 Everyone's been blaming [student loans](/mortgage-with-student-loans/) for killing first-time buyers' mortgage dreams. Turns out, the real culprit is sitting in the driveway.
 
-A HomeLight survey of loan officers at 57 lending companies, fielded June 10–23, 2026, found that 47% of loan officers named auto loans as the debt type most likely to block a first-[time buyer](/how-to-get-a-mortgage-first-time-buyer/) from qualifying for a mortgage. Credit cards came in second at 27%. Student loans, the usual suspect, landed at just 15%. That gap isn't close. And it matters right now because Gen Z, a generation that came of age during a used-car price explosion and 84-month loan terms, just hit a record 20% of all purchase mortgage locks in Q2 2026.
+A HomeLight survey of loan officers at 57 lending companies, fielded June 10–23, 2026, found that 47% of loan officers named auto loans as the debt type most likely to block a first-[time buyer](/best-mortgage-lenders-for-first-time-home-buyers/) from qualifying for a mortgage. Credit cards came in second at 27%. Student loans, the usual suspect, landed at just 15%. That gap isn't close. And it matters right now because Gen Z, a generation that came of age during a used-car price explosion and 84-month loan terms, just hit a record 20% of all purchase mortgage locks in Q2 2026.
 
 This isn't abstract bad news. With the 30-[year fixed](/current-30-year-fixed-mortgage-rates-forecast/) rate sitting at 6.69% as of August 12, 2026, and the median monthly mortgage payment at $2,191 according to the Mortgage Bankers Association, buyers are already stretching. A $650 car payment on top of that can be the difference between approved and denied, and most buyers don't see it coming until they're already in the lender's chair.
 
@@ -80,7 +80,3 @@ The broader point is this: buyers are walking into lender offices focused on the
 - [Mortgage Rate Predictions for August 2026](https://www.lendingtree.com/home/mortgage/rates/mortgage-interest-rates-forecast/) (August 2026)
 
 *Photo: [Jakub Zerdzicki](https://www.pexels.com/@jakubzerdzicki) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

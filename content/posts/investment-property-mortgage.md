@@ -42,7 +42,7 @@ Down payments are where a lot of first-time investors get caught. Conventional l
 
 A strong credit score does not guarantee approval for an investment property loan. The qualifying criteria are just different enough from primary home underwriting to trip people up.
 
-**Credit score.** You'll typically need a minimum of 680 to qualify for conventional investment property financing. 720 or above gets you meaningfully better pricing. Below 680, your options narrow fast, and you're likely looking at portfolio lenders or hard money, which I'll get to.
+**Credit score.** You'll typically need a minimum of 680 to qualify for conventional investment property financing. 720 or above gets you meaningfully better pricing. Below 680, your options narrow fast, and you're likely looking at portfolio lenders or hard money, which are covered below.
 
 **Reserves.** This is the one that surprises people most. Most conventional investors are required to show six months of housing payment reserves for the investment property after closing, sometimes more if you already own other financed properties. That means liquid assets sitting in a verifiable account. Retirement funds sometimes count (at a discount), but the money needs to actually exist. A common mistake is scraping together just enough for the down payment and closing costs without accounting for reserve requirements, which can kill a deal.
 
@@ -61,7 +61,7 @@ A strong credit score does not guarantee approval for an investment property loa
 
 Conventional financing through Fannie Mae or Freddie Mac is still the most common path for individual investors buying 1-4 unit residential properties. [Freddie Mac's home buyer resources](https://myhome.freddiemac.com/) can give you a clearer picture of how conforming loans work, even for investment purposes.
 
-DSCR loans (Debt Service Coverage Ratio loans) have become genuinely popular over the last several years, and I think the appeal is understandable. Rather than qualifying you based on your personal income, these loans qualify the property based on whether the rental income covers the debt. A DSCR of 1.0 means the rent equals the payment; most lenders want 1.1 to 1.25. These are non-QM (non-qualified mortgage) products, which means higher rates, typically larger down payments, and fewer consumer protections. But for self-employed borrowers or investors whose personal income is complicated, they can be a legitimate tool. Just know what you're buying.
+DSCR loans (Debt Service Coverage Ratio loans) have become popular over the last several years, and the appeal is understandable. Rather than qualifying you based on your personal income, these loans qualify the property based on whether the rental income covers the debt. A DSCR of 1.0 means the rent equals the payment; most lenders want 1.1 to 1.25. These are non-QM (non-qualified mortgage) products, which means higher rates, typically larger down payments, and fewer consumer protections. But for self-employed borrowers or investors whose personal income is complicated, they can be a legitimate tool. Just know what you're buying.
 
 Hard money loans serve a specific purpose: fast acquisition, usually for fix-and-flip or properties in poor condition that won't qualify for conventional appraisal. The rates (often 9-13% currently) and short terms (12-24 months) make them dangerous as a long-term hold strategy. Use them for what they're designed for, then refinance out if you're holding the property.
 
@@ -80,8 +80,6 @@ Having multiple financed properties complicates everything. Fannie Mae's guideli
 If you want to go deeper on the financial modeling side before you start shopping for properties, a resource like [The Book on Rental Property Investing by Brandon Turner](https://www.amazon.com/Book-Rental-Property-Investing-Intelligent/dp/099071179X?tag=contentportfo-20) covers the analysis side well. (The site may earn a small commission on purchases made through that link.) The mortgage piece is only part of the picture. Whether the deal actually cash flows, after taxes, maintenance, vacancy, and a real management cost, is the question worth obsessing over before you ever talk to a lender.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

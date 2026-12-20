@@ -42,7 +42,7 @@ That's the population this really matters for. FHA loans allow down payments as 
 
 ## What the Fine Print Actually Says Right Now
 
-Here's where I want to slow down, because this is the part loan officers will likely gloss over in their enthusiasm to close deals.
+This is the part that deserves a closer look, because loan officers will likely gloss over it in their enthusiasm to close deals.
 
 FHA INFO 2026-11 confirmed the policy direction, but implementation timelines and detailed lender guidance have not been published yet as of this writing. The announcement says that guidance is expected later in 2026. That means right now, in June 2026, no lender is yet underwriting FHA loans using VantageScore 4.0 or FICO 10T. The systems, overlays, and operational frameworks aren't in place. You cannot walk into a lender today and ask them to use your VantageScore to qualify for an FHA loan.
 
@@ -50,9 +50,9 @@ If you're planning to buy this summer, you're still operating under Classic FICO
 
 ## What Borrowers With Thin Files Should Actually Do Right Now
 
-The temptation is to wait for implementation and then apply with a potentially higher score under the new models. I understand that instinct. But waiting has its own costs, especially in a market where rates could move in either direction and inventory stays constrained.
+The temptation is to wait for implementation and then apply with a potentially higher score under the new models. That instinct is understandable. But waiting has its own costs, especially in a market where rates could move in either direction and inventory stays constrained.
 
-A more useful approach: pull your credit reports from all three bureaus at AnnualCreditReport.com and check whether you have any scoreable history at all under Classic FICO. If you're genuinely credit invisible, that's important to know. You can also check your VantageScore through services like Credit Karma or your bank's credit monitoring tool. If your VantageScore is substantially higher than your Classic FICO, that gap is worth documenting. When FHA implementation guidance does drop, that documentation will help you move quickly.
+A more useful approach: pull your credit reports from all three bureaus at AnnualCreditReport.com and check whether you have any scoreable history at all under Classic FICO. If you're credit invisible, that's important to know. You can also check your VantageScore through services like Credit Karma or your bank's credit monitoring tool. If your VantageScore is substantially higher than your Classic FICO, that gap is worth documenting. When FHA implementation guidance does drop, that documentation will help you move quickly.
 
 Also talk to a HUD-approved housing counselor, not just a loan officer. Loan officers are paid to close loans. Housing counselors are paid to help you understand your options. For borrowers who haven't been through this process before, that distinction matters more than most people realize. You can find approved counselors at the HUD website.
 
@@ -66,7 +66,3 @@ This is a genuine shift, and for the right borrower it could be the thing that g
 - [FHFA News Releases, Joint HUD/FHFA Announcement on Mortgage Competition](https://www.fhfa.gov/news/news-release) (April 22, 2026)
 - [Freddie Mac Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) (June 18, 2026)
 - [NerdWallet, June Mortgage Outlook 2026](https://www.nerdwallet.com/mortgages/news/mortgage-outlook-june-2026) (June 2026)
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

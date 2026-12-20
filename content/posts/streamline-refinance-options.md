@@ -58,7 +58,7 @@ Here's the hard truth: FHA streamlines don't eliminate mortgage insurance premiu
 
 ## VA IRRRL: The Cleanest Option on the Market
 
-If you have a VA loan, the IRRRL is genuinely one of the most borrower-friendly refinance products available. No appraisal. No income verification. No employment check. You need a Certificate of Eligibility for the original VA loan, but you don't need a new one for the IRRRL.
+If you have a VA loan, the IRRRL is one of the most borrower-friendly refinance products available. No appraisal. No income verification. No employment check. You need a Certificate of Eligibility for the original VA loan, but you don't need a new one for the IRRRL.
 
 The requirements are tight but straightforward. The home must be your primary residence, though an exception exists if it was your primary residence when you originally obtained the VA loan and you've since moved. You must certify prior occupancy, not current occupancy. You need to demonstrate a net tangible benefit, typically a lower interest rate or a move from an ARM to a fixed rate. The new loan must reduce your monthly payment unless you're moving from an ARM to a fixed, in which case VA allows a payment increase.
 
@@ -90,7 +90,7 @@ Here's a practical way to evaluate whether a streamline refinance makes sense:
 
 **Step 4: Check total interest paid.** Lowering your monthly payment by restarting a 30-year loan when you have 22 years left can cost you more in total interest than you save. Use an online mortgage calculator to compare total interest paid over the remaining life of both scenarios. (An amortization calculator like those found in [home finance guides on Amazon](https://www.amazon.com/s?k=mortgage+refinance+guide&tag=contentportfo-20)) can make this visual and fast. Note that this site may earn a commission on purchases.)
 
-**Step 5: Compare at least two lenders.** Even with streamline programs, rates vary by lender. Shopping two to three lenders on the same day and comparing Loan Estimates side by side is the single most reliable way to avoid overpaying. The CFPB's loan comparison tools are free and genuinely helpful here.
+**Step 5: Compare at least two lenders.** Even with streamline programs, rates vary by lender. Shopping two to three lenders on the same day and comparing Loan Estimates side by side is the single most reliable way to avoid overpaying. The CFPB's loan comparison tools are free and helpful here.
 
 ## Comparison: FHA vs. VA IRRRL vs. USDA Streamlined Assist
 
@@ -113,7 +113,3 @@ Streamline refinances exist because the federal government recognized that makin
 - [VA, Interest Rate Reduction Refinance Loan](https://www.va.gov/housing-assistance/home-loans/loan-types/interest-rate-reduction-loan/), Official VA IRRRL program details and borrower requirements
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

@@ -29,7 +29,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Hard money loans get a bad reputation they only half deserve.
 
-Yes, they're expensive. Yes, they can wreck you if you misuse them. Hard money loans can save deals that [conventional financing](/conventional-loan-requirements/) would have killed, and borrowers can use them intelligently to build serious real estate portfolios. The problem isn't the product. The problem is that most people walking into a hard money loan don't fully understand what they're agreeing to until they're already committed.
+Yes, they're expensive. Yes, they can wreck you if you misuse them. Hard money loans can save deals that [conventional financing](/mortgage-document-checklist/) would have killed, and borrowers can use them intelligently to build serious real estate portfolios. The problem isn't the product. The problem is that most people walking into a hard money loan don't fully understand what they're agreeing to until they're already committed.
 
 Let me fix that.
 
@@ -168,7 +168,3 @@ Start your deal analysis with a solid understanding of what DSCR loans require s
 - Burke, Brian. *The Hands-Off Investor*. BiggerPockets Publishing, 2020: Practitioner framework for evaluating short-term financing in real estate acquisitions.
 - [HUD Housing Counselor Locator](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Federally approved resource for pre-loan housing counseling, including alternative financing education.
 - Blomquist, Daren. Auction.com Market Reports and Interviews (2023-2025): Data and commentary on investor financing timelines and return compression.
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

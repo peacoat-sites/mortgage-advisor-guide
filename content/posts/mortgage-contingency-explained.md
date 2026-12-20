@@ -28,9 +28,9 @@ lastmod: 2026-07-08
 
 Most buyers don't think about their mortgage contingency until they're in the middle of a deal and a loan officer says something like, "we might need to waive that." Then, suddenly, it matters enormously.
 
-If you're under contract right now, or close to it, you might be wondering what this clause actually does and whether giving it up is as dangerous as it sounds. A mortgage contingency is one of the few places in a purchase contract where the law is genuinely on the buyer's side. Understanding it fully is worth your time.
+If you're under contract right now, or close to it, you might be wondering what this clause actually does and whether giving it up is as dangerous as it sounds. A mortgage contingency is one of the few places in a purchase contract where the law is on the buyer's side. Understanding it fully is worth your time.
 
-Let me back up and explain what you're actually looking at.
+To start, here is what is actually being shown.
 
 ## What a Mortgage Contingency Actually Does
 
@@ -73,7 +73,7 @@ That said, even a fully pre-underwritten buyer faces risk if the appraisal comes
 
 For example, a buyer in a Phoenix suburb in early 2025 might waive her mortgage contingency after receiving a thorough pre-underwriting letter from her lender. Her offer is accepted. The appraisal comes in $22,000 below the purchase price. The seller refuses to reduce the price. She had two options: bring an extra $22,000 in cash to closing (which she had saved) or walk and lose her $8,000 earnest deposit. She closed. But that outcome required a significant cash reserve she'd planned as a buffer. Not everyone has that cushion.
 
-This won't work for everyone. And I'd be skeptical of any agent who tells you waiving is "no big deal" without walking you through exactly what you're exposed to.
+This won't work for everyone. And skepticism is warranted toward any agent who says waiving is "no big deal" without walking through exactly what the buyer is exposed to.
 
 ## How to Use the Contingency Strategically
 
@@ -93,7 +93,3 @@ Worked example: A first-time buyer in Denver shortened his contingency window fr
 - [U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Free housing counseling referral program for homebuyers, including guidance on purchase contracts and loan terms.
 - [American Land Title Association (ALTA)](https://www.alta.org/): Industry association for the title and settlement sector.
 - [CFPB, Buying a House](https://www.consumerfinance.gov/archive/blog/buying-a-house-the-homebuyers-trusted-resource/): CFPB homebuyer resources on the mortgage process and buyer rights.
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

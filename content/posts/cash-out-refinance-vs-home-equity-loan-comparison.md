@@ -67,7 +67,7 @@ Lenders sometimes push cash-out refis in situations where a home equity loan wou
 
 **A cash-out refinance makes more sense when:**
 
-Your current rate is already at or near today's market rate, so you're not sacrificing much by replacing it. Or when you have a specific reason to restructure your mortgage term. Maybe you're 8 years into a 30-year and want to reset to a 20-year with a lower overall rate. Or when you're consolidating substantial high-interest debt and the total interest savings genuinely outweigh the closing costs. Or when you want the simplicity of one payment instead of two.
+Your current rate is already at or near today's market rate, so you're not sacrificing much by replacing it. Or when you have a specific reason to restructure your mortgage term. Maybe you're 8 years into a 30-year and want to reset to a 20-year with a lower overall rate. Or when you're consolidating substantial high-interest debt and the total interest savings outweigh the closing costs. Or when you want the simplicity of one payment instead of two.
 
 **A home equity loan makes more sense when:**
 
@@ -103,11 +103,9 @@ Talk to someone with no stake in what you choose. A [HUD-approved housing counse
 
 Know your equity position precisely, not approximately. Order a current payoff statement from your existing servicer. Get a realistic sense of your home's current value through comparable sales, not just Zillow. The spread between those two numbers is what both lenders will be working from.
 
-And get quotes from multiple lenders on each product before you decide. Sometimes a regional credit union offers home equity loan terms that a national bank can't match. Sometimes a mortgage broker finds a cash-out refi product with reduced closing costs through a lender credit. The market is genuinely competitive if you shop it.
+And get quotes from multiple lenders on each product before you decide. Sometimes a regional credit union offers home equity loan terms that a national bank can't match. Sometimes a mortgage broker finds a cash-out refi product with reduced closing costs through a lender credit. The market is competitive if you shop it.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

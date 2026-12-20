@@ -84,7 +84,7 @@ One common piece of advice worth questioning is simply waiting out the clock and
 
 Chapter 13 is the repayment plan version. You keep your assets and pay creditors back over 3-5 years. The weird twist: you can sometimes qualify for an FHA or VA loan while you're still in the repayment plan, if you've made 12 months of on-time payments to the trustee and the bankruptcy court approves.
 
-That's genuinely unusual. A lot of people don't know it's possible, and a lot of loan officers don't mention it because the paperwork is more complex. You'll need court permission (called a Motion to Incur Debt) before you can close on a house. The trustee has to sign off. It's not a fast process, but it can shave a year or more off your timeline.
+That's unusual. A lot of people don't know it's possible, and a lot of loan officers don't mention it because the paperwork is more complex. You'll need court permission (called a Motion to Incur Debt) before you can close on a house. The trustee has to sign off. It's not a fast process, but it can shave a year or more off your timeline.
 
 For example, someone who files Chapter 13 in 2022 and enters a 5-year repayment plan could, by month 14 of that plan, have consistent payments, a 601 credit score, and stable employment. If they find a $210,000 FHA-eligible home, obtain court approval to take on the mortgage debt, and close while still inside the repayment plan, the combined mortgage and trustee payments may be tight but manageable, and they avoid an additional year or more of renting.
 
@@ -107,7 +107,3 @@ The path back to homeownership after bankruptcy is longer and requires more docu
 Borrowers in situations like Diane's, if given accurate guidance, could potentially buy a home a full year earlier. That's a year of building equity she didn't get. Don't let that be you.
 
 *Photo: [AI25.Studio  AI GENERATIVE](https://www.pexels.com/@ai25studio) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

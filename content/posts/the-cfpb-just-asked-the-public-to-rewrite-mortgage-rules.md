@@ -15,7 +15,7 @@ slug: "the-cfpb-just-asked-the-public-to-rewrite-mortgage-rules"
 affiliate_disclosure: true
 ---
 
-Most people assume [mortgage rules](/hud-just-changed-14-fha-mortgage-rules-here-is-what-it-means-for-buyer/) exist to protect them. Some do. But a lot of them, I'll be honest, protect the system, and they come with real costs that get quietly passed down to borrowers in the form of higher rates, stricter approvals, and fewer lenders willing to play ball. That's exactly the tension sitting at the center of a genuinely unusual move the Consumer Financial Protection Bureau made on July 9, 2026: they published a formal Request for Information asking lenders, consumer advocates, and regular people to tell them which mortgage regulations are costing too much or blocking creditworthy buyers from getting loans. The agency is essentially asking the public to help rewrite the rulebook. That doesn't happen often.
+Most people assume [mortgage rules](/hud-just-changed-14-fha-mortgage-rules-here-is-what-it-means-for-buyer/) exist to protect them. Some do. But a lot of them, I'll be honest, protect the system, and they come with real costs that get quietly passed down to borrowers in the form of higher rates, stricter approvals, and fewer lenders willing to play ball. That's exactly the tension sitting at the center of a unusual move the Consumer Financial Protection Bureau made on July 9, 2026: they published a formal Request for Information asking lenders, consumer advocates, and regular people to tell them which mortgage regulations are costing too much or blocking creditworthy buyers from getting loans. The agency is essentially asking the public to help rewrite the rulebook. That doesn't happen often.
 
 This RFI didn't come out of nowhere. It's a direct response to Executive Order 14393, "Promoting Access to [Mortgage Credit](/fha-now-accepts-new-credit-scores-what-buyers-need-to-know/)," which President Trump signed on March 13, 2026. The order specifically targets community banks under $30 billion in assets and smaller regional banks under $100 billion, based on the argument that compliance costs have pushed many of these institutions out of the mortgage market entirely. Fewer lenders means less competition, which generally means worse deals for borrowers. The CFPB's RFI is the formal mechanism for figuring out which rules, specifically, are causing that problem.
 
@@ -39,7 +39,7 @@ EO 14393 puts a number on the problem: banks under $30 billion in assets and und
 
 Of everything on the CFPB's plate, the one that hits borrowers most directly is a planned final rule overhauling loss mitigation procedures under Regulation X. Loss mitigation is the process your loan servicer is supposed to follow if you fall behind on payments, things like loan modifications, repayment plans, and forbearance. Right now those procedures are complicated, inconsistent, and, depending on who services your loan, can feel like trying to get help from a wall.
 
-According to the National Law Review's analysis of the CFPB's 2026 regulatory agenda, mortgage-related rulemakings are the bureau's dominant priority for the rest of this year. The Regulation X changes are specifically aimed at servicers, the companies that collect your payments every month (which is often not the company that gave you the loan in the first place). If you've ever been through a financial hardship and tried to work with your servicer, you know how badly this process can go. A cleaner, more standardized loss mitigation rule could genuinely matter, especially if rates stay elevated and more borrowers hit rough patches.
+According to the National Law Review's analysis of the CFPB's 2026 regulatory agenda, mortgage-related rulemakings are the bureau's dominant priority for the rest of this year. The Regulation X changes are specifically aimed at servicers, the companies that collect your payments every month (which is often not the company that gave you the loan in the first place). If you've ever been through a financial hardship and tried to work with your servicer, you know how badly this process can go. A cleaner, more standardized loss mitigation rule could matter, especially if rates stay elevated and more borrowers hit rough patches.
 
 ## Rates Are High and That Context Matters Here
 
@@ -51,13 +51,13 @@ What does that have to do with a regulatory RFI? More than you'd think. When rat
 
 ## What the Deregulation Critics Are Watching
 
-I want to be fair here. The research on whether deregulation actually helps borrowers is genuinely mixed. The argument for loosening rules is straightforward: fewer compliance costs mean more lenders, more competition, lower costs for buyers. The argument against is equally real: some of these rules exist because of what happened in 2008, when lenders put people into loans they couldn't afford and the whole system collapsed. The rules that feel annoying and expensive often have a reason behind them, even if that reason got buried under 200 pages of federal register text.
+I want to be fair here. The research on whether deregulation actually helps borrowers is mixed. The argument for loosening rules is straightforward: fewer compliance costs mean more lenders, more competition, lower costs for buyers. The argument against is equally real: some of these rules exist because of what happened in 2008, when lenders put people into loans they couldn't afford and the whole system collapsed. The rules that feel annoying and expensive often have a reason behind them, even if that reason got buried under 200 pages of federal register text.
 
 Consumer advocates will be watching the RFI responses closely. The Troutman Pepper Locke consumer financial services newsletter from July 14, 2026 flagged the CFPB's agenda shift as one of the most significant regulatory pivots affecting mortgage lenders and servicers in years. The concern isn't that the rules will be reviewed. It's about which voices dominate the comment process. Lenders have lobbyists and legal teams who know how to write comments that move regulators. Individual borrowers mostly don't.
 
 If you want your experience to count, the RFI comment process is technically open to anyone. You don't need a law degree. You need to be specific about what happened to you.
 
-The honest takeaway here is that this moment is real and the stakes are real, but the outcome is genuinely uncertain. Deregulation could mean more options and lower costs for buyers, or it could mean weaker protections when things go wrong. Probably some of both. If you're buying or refinancing in the next 12 months, keep an eye on what comes out of the CFPB between now and November 2026. And before making any mortgage decisions, talk to a HUD-approved housing counselor or a financial advisor who doesn't have a commission riding on what you choose.
+The honest takeaway here is that this moment is real and the stakes are real, but the outcome is uncertain. Deregulation could mean more options and lower costs for buyers, or it could mean weaker protections when things go wrong. Probably some of both. If you're buying or refinancing in the next 12 months, keep an eye on what comes out of the CFPB between now and November 2026. And before making any mortgage decisions, talk to a HUD-approved housing counselor or a financial advisor who doesn't have a commission riding on what you choose.
 
 ## Sources
 
@@ -68,7 +68,3 @@ The honest takeaway here is that this moment is real and the stakes are real, bu
 - [Troutman Pepper Locke – Weekly Consumer Financial Services Newsletter](https://www.consumerfinancialserviceslawmonitor.com/2026/07/troutman-pepper-locke-weekly-consumer-financial-services-newsletter-july-14-2026/) (July 14, 2026)
 
 *Photo: [Jakub Zerdzicki](https://www.pexels.com/@jakubzerdzicki) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

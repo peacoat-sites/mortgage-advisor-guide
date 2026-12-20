@@ -29,7 +29,7 @@ faqs:
 
 Many first-time buyers expect a big tax windfall after closing. The reality? The IRS estimates that only about 13% of all tax filers actually itemize their deductions, which means the majority of homeowners never directly claim a single mortgage-related tax break. The [mortgage interest](/mortgage-interest-deduction/) deduction is more complicated than most mortgage brochures suggest.
 
-I'll be honest: the tax story around homeownership is one of the most misunderstood parts of the whole buying process. Sellers and lenders talk up the "[tax benefits](/mortgage-tax-benefits/)" like they're free money. Sometimes they are. Often they're not. And what you actually get depends on your specific financial situation in ways that a five-minute conversation at closing just can't cover.
+I'll be honest: the tax story around homeownership is one of the most misunderstood parts of the whole buying process. Sellers and lenders talk up the "[tax benefits](/mortgage-interest-deduction/)" like they're free money. Sometimes they are. Often they're not. And what you actually get depends on your specific financial situation in ways that a five-minute conversation at closing just can't cover.
 
 What surprised me was how much the 2017 Tax Cuts and Jobs Act (TCJA) changed the calculus, and how many people are still operating on the old assumptions. The standard deduction nearly doubled under that law. For 2026, it sits at $15,000 for single filers and $30,000 for married couples filing jointly (these adjust slightly each year for inflation, so check the IRS site for the exact current figure). That means you only benefit from itemizing, and thus from homeowner-specific deductions, if your itemizable expenses exceed those amounts. A lot of homeowners, especially in lower cost-of-living areas, never cross that threshold.
 
@@ -39,7 +39,7 @@ What surprised me was how much the 2017 Tax Cuts and Jobs Act (TCJA) changed the
 
 Here's the part where most people get confused. The mortgage interest deduction doesn't reduce your taxes dollar for dollar. It reduces your *taxable income*, which is a different and less exciting thing. If you're in the 22% tax bracket and you paid $14,000 in mortgage interest last year, your deduction saves you $14,000 × 22% = $3,080. Not $14,000. That gap matters a lot when you're deciding whether to buy.
 
-Also: you can only deduct interest on the first $750,000 of mortgage debt for loans taken out after December 15, 2017. If you bought in a high-cost market, like metro areas where $900,000 starter homes aren't unusual, you lose the deduction on the portion above that cap. I had a borrower in the Bay Area a few years back who was genuinely surprised to learn she couldn't deduct interest on her full loan balance. Nobody told her.
+Also: you can only deduct interest on the first $750,000 of mortgage debt for loans taken out after December 15, 2017. If you bought in a high-cost market, like metro areas where $900,000 starter homes aren't unusual, you lose the deduction on the portion above that cap. I had a borrower in the Bay Area a few years back who was surprised to learn she couldn't deduct interest on her full loan balance. Nobody told her.
 
 Your lender will send you a Form 1098 each January showing exactly how much mortgage interest you paid. That's the number you'd carry to Schedule A. Keep it somewhere you won't lose it by March.
 
@@ -69,7 +69,7 @@ Private mortgage insurance (PMI) deductibility has been in limbo for years, peri
 
 ## The Capital Gains Exclusion (This One's Actually Excellent)
 
-This is the part I wish more buyers focused on, because it's genuinely favorable. When you sell your primary home, you can exclude up to $250,000 of profit from capital gains taxes if you're single, or $500,000 if you're married filing jointly. The rules: you must have owned the home and used it as your primary residence for at least two of the five years before the sale.
+This is the part I wish more buyers focused on, because it's favorable. When you sell your primary home, you can exclude up to $250,000 of profit from capital gains taxes if you're single, or $500,000 if you're married filing jointly. The rules: you must have owned the home and used it as your primary residence for at least two of the five years before the sale.
 
 A worked example: A couple buys a home in 2020 for $400,000. They sell it in 2026 for $680,000, a gain of $280,000. Because they're married and have lived there the full period, they exclude up to $500,000. Their taxable capital gain is zero. Without this exclusion, they'd owe capital gains tax on $280,000, potentially tens of thousands of dollars.
 
@@ -81,7 +81,7 @@ This exclusion doesn't require itemizing. It doesn't compete with the standard d
 
 Two situations that complicate things: if you work from home and use part of your home exclusively and regularly for business, you may be able to deduct a proportional share of mortgage interest, utilities, and depreciation. But "exclusively" is the key word. The IRS isn't lenient here. A guest room with a desk doesn't qualify. A dedicated room used only for work, possibly. Run this by a tax professional before you claim it.
 
-If you rent out part of your home, the tax picture changes significantly. Rental income is taxable, but you can deduct associated expenses proportionally. The allocation math is genuinely annoying. How many days was it rented vs. used personally? Which expenses are fully deductible vs. partially? If you're doing this, you probably need a CPA, not just tax software.
+If you rent out part of your home, the tax picture changes significantly. Rental income is taxable, but you can deduct associated expenses proportionally. The allocation math is annoying. How many days was it rented vs. used personally? Which expenses are fully deductible vs. partially? If you're doing this, you probably need a CPA, not just tax software.
 
 *Assumes first-year interest payments, standard amortization, interest savings calculated against standard deduction threshold. Individual results will vary.*
 
@@ -96,7 +96,3 @@ If you rent out part of your home, the tax picture changes significantly. Rental
 ---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

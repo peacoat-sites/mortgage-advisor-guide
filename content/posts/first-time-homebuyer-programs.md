@@ -51,7 +51,7 @@ The standard definition, used by the U.S. Department of Housing and Urban Develo
 
 This distinction matters because many people assume they don't qualify and never even ask. They leave money on the table purely because the label didn't fit their history.
 
-One more clarification worth making: "first-time homebuyer program" is an umbrella term covering several entirely different types of assistance. [Down payment grants](/down-payment-assistance-programs/). Loans with favorable terms. Tax credits. Deferred-payment second mortgages. They don't all work the same way, and combining the wrong ones can create headaches at closing.
+One more clarification worth making: "first-time homebuyer program" is an umbrella term covering several entirely different types of assistance. [Down payment grants](/mortgage-down-payment-options/). Loans with favorable terms. Tax credits. Deferred-payment second mortgages. They don't all work the same way, and combining the wrong ones can create headaches at closing.
 
 ---
 
@@ -65,7 +65,7 @@ FHA loans are probably the most familiar. You can put down as little as 3.5% wit
 
 VA loans serve eligible veterans, active-duty service members, and some surviving spouses. Zero down payment. No private mortgage insurance. Competitive rates. If you have any VA eligibility, this should be your first stop.
 
-USDA loans get overlooked constantly but they're genuinely powerful for buyers in eligible rural and suburban areas. Zero down payment. Income limits apply. Don't assume your target area doesn't qualify until you've checked the USDA's property eligibility map directly.
+USDA loans get overlooked constantly but they're powerful for buyers in eligible rural and suburban areas. Zero down payment. Income limits apply. Don't assume your target area doesn't qualify until you've checked the USDA's property eligibility map directly.
 
 **Down Payment Assistance (DPA) Programs**
 
@@ -89,7 +89,7 @@ A lot of buyers think first-time programs mean FHA or government loans only. Tha
 
 Fannie Mae's HomeReady and Freddie Mac's Home Possible programs are conventional loans with 3% down payment requirements, reduced mortgage insurance premiums, and flexible income guidelines, including allowances for non-borrower household income in some cases. Both require completion of a homebuyer education course, which honestly is worth doing regardless.
 
-Conventional loans come with their own requirements around credit, income, and debt ratios. Understanding [conventional loan requirements](/conventional-loan-requirements/) in detail will help you know whether you're a realistic candidate before spending time chasing a specific program.
+Conventional loans come with their own requirements around credit, income, and debt ratios. Understanding [conventional loan requirements](/mortgage-document-checklist/) in detail will help you know whether you're a realistic candidate before spending time chasing a specific program.
 
 The advantage of a conventional first-time program often comes down to mortgage insurance. With conventional financing, once you reach 20% equity, PMI can be removed. With an FHA loan originated after June 2013 with less than 10% down, mortgage insurance premiums stay for the entire life of the loan. That difference adds up considerably over 30 years.
 
@@ -107,7 +107,7 @@ Here's a practical path forward.
 
 **Step 3: Review your credit score and debt-to-income ratio.** Program requirements vary, but most demand a minimum credit score of 620 to 640. Your debt-to-income ratio matters just as much. A clean breakdown of how DTI is calculated and what lenders want to see is covered in the [debt-to-income ratio for mortgage](/what-debt-to-income-ratio-do-you-need-for-a-home-loan/) article here. If your score needs work, read up on [what credit score you need for mortgage approval](/credit-score-for-mortgage-approval/) before applying anywhere.
 
-**Step 4: Complete a HUD-approved homebuyer education course.** Many programs require it. Even when they don't, it genuinely helps. You'll learn how to read a Loan Estimate, what to watch for at closing, and how to budget for ownership costs beyond the mortgage. These courses typically cost $75 to $125 and can be completed online.
+**Step 4: Complete a HUD-approved homebuyer education course.** Many programs require it. Even when they don't, it helps. You'll learn how to read a Loan Estimate, what to watch for at closing, and how to budget for ownership costs beyond the mortgage. These courses typically cost $75 to $125 and can be completed online.
 
 **Step 5: Work with a lender approved to offer the specific program you want.** Not every lender participates in every state program. Call your HFA directly and ask for a list of approved lenders, then get competing quotes. Program access doesn't mean you skip the rate shopping.
 
@@ -129,11 +129,9 @@ I can't write this article honestly without talking about the catches.
 
 ---
 
-First-time buyer programs are real money, but they're not automatic. The buyers who benefit most are the ones who show up prepared: they've checked their income against AMI limits, they understand their credit score's impact, and they know what questions to ask a lender before the conversation turns to rate. Take the time to find what's available in your specific market. Talk to your state's housing finance agency. Ask lenders directly whether they originate program loans. And if you want a solid foundation before those conversations start, walking through [the full mortgage process as a first-time buyer](/how-to-get-a-mortgage-first-time-buyer/) will help you arrive at every meeting with the right questions already in hand. This process rewards preparation. Give yourself that advantage.
+First-time buyer programs are real money, but they're not automatic. The buyers who benefit most are the ones who show up prepared: they've checked their income against AMI limits, they understand their credit score's impact, and they know what questions to ask a lender before the conversation turns to rate. Take the time to find what's available in your specific market. Talk to your state's housing finance agency. Ask lenders directly whether they originate program loans. And if you want a solid foundation before those conversations start, walking through [the full mortgage process as a first-time buyer](/best-mortgage-lenders-for-first-time-home-buyers/) will help you arrive at every meeting with the right questions already in hand. This process rewards preparation. Give yourself that advantage.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

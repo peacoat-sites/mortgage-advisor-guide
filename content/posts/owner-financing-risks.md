@@ -29,7 +29,7 @@ faqs:
 
 Most articles about owner financing read like a real estate agent wrote them. Bubbly. Full of phrases like "flexible terms" and "win-win scenario." What they skip: the specific ways buyers and sellers get burned, how often it happens, and what the paperwork actually needs to say to protect you.
 
-Owner financing (also called [seller financing](/seller-financing-explained/)) is when the person selling you the house acts as the bank. Instead of getting a mortgage from Wells Fargo, you make monthly payments directly to the seller. No traditional lender. No underwriting department scrutinizing your debt-to-income ratio. That sounds appealing, especially if your credit history is messy or you're buying a property that banks consider unbankable. And sometimes it genuinely is the right move.
+Owner financing (also called [seller financing](/seller-financing-explained/)) is when the person selling you the house acts as the bank. Instead of getting a mortgage from Wells Fargo, you make monthly payments directly to the seller. No traditional lender. No underwriting department scrutinizing your debt-to-income ratio. That sounds appealing, especially if your credit history is messy or you're buying a property that banks consider unbankable. And sometimes it is the right move.
 
 Deals that go sideways most often aren't standard mortgages. They're informal arrangements where a handshake and a one-page contract are considered sufficient. They aren't.
 
@@ -41,7 +41,7 @@ Here's the scenario I saw play out more than once: a buyer finds a motivated sel
 
 That clause, buried in almost every conventional mortgage, says the full loan balance becomes immediately due if ownership transfers without the lender's approval. The seller can't pay it. Foreclosure proceedings start. The buyer, who has been making payments faithfully and may have put $40,000 down, gets evicted. Their payments went to a seller who was essentially insolvent, and they have no mortgage of their own to fall back on.
 
-I don't have a precise industry-wide number on how often this happens, but I've personally reviewed files where it cost buyers $30,000 to $80,000 in lost equity and down payments. The CFPB's [homebuying resources](https://www.consumerfinance.gov/owning-a-home/) flag this risk explicitly, and it's one of the few things that site is genuinely blunt about.
+I don't have a precise industry-wide number on how often this happens, but I've personally reviewed files where it cost buyers $30,000 to $80,000 in lost equity and down payments. The CFPB's [homebuying resources](https://www.consumerfinance.gov/owning-a-home/) flag this risk explicitly, and it's one of the few things that site is blunt about.
 
 Before agreeing to any seller-financed deal, you must confirm in writing whether the seller has an existing mortgage. If they do, a clean owner-financed deal typically isn't possible unless that mortgage gets paid off at closing.
 
@@ -108,7 +108,3 @@ Sellers also have to handle the income tax side of installment sales correctly. 
 ---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

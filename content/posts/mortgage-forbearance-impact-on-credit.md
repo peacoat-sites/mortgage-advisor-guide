@@ -48,7 +48,7 @@ The score itself may survive forbearance intact. The file tells a different stor
 | Lump-sum repayment | Cleanest; account remains current | All missed payments paid in one shot at end of forbearance | Borrowers with available funds; minimal credit friction |
 | Deferral | No late payment history; account stays current | Missed payments moved to end of loan | Credit preservation; note: deferred amount due at refinance or sale |
 | Loan modification | Signals debt restructuring under stress | Loan terms restructured; new notation possible | Borrowers needing permanent relief; conventional loans more forgiving than jumbo |
-| Repayment plan | Highest delinquency risk | Normal payment + portion of missed payments monthly | Budget-conscious borrowers only if numbers genuinely work |
+| Repayment plan | Highest delinquency risk | Normal payment + portion of missed payments monthly | Budget-conscious borrowers only if numbers work |
 
 Getting into forbearance is the easy part. Your servicer has a script for that call. Getting out cleanly is where borrowers make costly mistakes that echo for years.
 
@@ -60,7 +60,7 @@ A deferral is the next best thing for credit purposes. Missed payments get tacke
 
 Loan modifications are trickier. Some servicers report modifications in ways that create a new notation on your credit report. The modification itself doesn't directly hurt your score, but it signals to future lenders that you restructured debt under financial stress. For conventional loan applications, that's often fine. For jumbo loans or investment property financing, underwriters are less forgiving.
 
-Repayment plans, where you pay your normal monthly amount plus a portion of what you owe, are the option most likely to produce accidental late payments. If you miss a single payment during the repayment plan, you've now created an actual delinquency. The forbearance protection is gone at that point. Go into a repayment plan only if the numbers genuinely work in your budget.
+Repayment plans, where you pay your normal monthly amount plus a portion of what you owe, are the option most likely to produce accidental late payments. If you miss a single payment during the repayment plan, you've now created an actual delinquency. The forbearance protection is gone at that point. Go into a repayment plan only if the numbers work in your budget.
 
 ## Applying for a New Mortgage After Forbearance
 
@@ -83,8 +83,6 @@ Keep every piece of paper from the forbearance. The approval letter, any corresp
 If you're planning to buy or refinance within two years of a forbearance, pull your credit reports now and look at your file the way an underwriter will. Not just the score. The tradelines, the notations, the payment history pattern. You want to know what story your file tells before a lender does.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

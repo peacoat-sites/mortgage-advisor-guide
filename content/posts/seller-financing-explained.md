@@ -58,7 +58,7 @@ One thing buyers miss entirely: you still need an attorney. Not a real estate ag
 
 Sellers who consider owner financing are almost always in one specific situation: they own the property free and clear, or close to it. If there's an existing mortgage on the home, a conventional due-on-sale clause means the bank can demand full repayment the moment title transfers. Selling via owner financing while a mortgage exists on the property is a serious legal risk that most sellers (and, frankly, some agents) don't fully think through.
 
-Why would a seller want to do this? A few reasons that are legitimate. First, an installment sale can spread capital gains tax liability across multiple years rather than triggering a large one-time tax event, which matters a lot to sellers with low basis in the property. They should run this by a CPA, not take my word for it. Second, the interest income can be attractive compared to CD rates. Third, seller financing can attract more buyers and potentially justify a higher sale price, since you're offering something a conventional market doesn't.
+Why would a seller want to do this? A few reasons are legitimate. First, an installment sale can spread capital gains tax liability across multiple years rather than triggering a large one-time tax event, which matters a lot to sellers with low basis in the property. A CPA should review this, since it should not be taken as tax advice here. Second, the interest income can be attractive compared to CD rates. Third, seller financing can attract more buyers and potentially justify a higher sale price, since it offers something a conventional market doesn't.
 
 The risk to sellers is obvious: the buyer stops paying. Unlike a bank with a full servicing operation and legal team, an individual seller has to pursue foreclosure themselves. That takes time, money, and nerves. It's also worth knowing that under the Dodd-Frank Act, sellers who offer financing on more than one property in a 12-month period are generally subject to mortgage origination regulations, including requirements around a buyer's ability to repay. The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) doesn't regulate seller financing directly, but the federal framework matters here, and ignoring it creates liability.
 
@@ -73,8 +73,6 @@ Loan servicing is another thing most people don't think about until there's a pr
 If any of this sounds complex, consider picking up a resource like [*The Complete Guide to Real Estate Finance for Investment Properties*](https://www.amazon.com/dp/0471647128?tag=contentportfo-20) (Amazon, commission may apply), which covers the mechanics of non-conventional financing in more depth than most deal-specific guides.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

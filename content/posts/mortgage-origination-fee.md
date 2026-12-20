@@ -91,7 +91,7 @@ Third scenario: a borrower taking out a VA loan, $420,000, active duty military.
 
 ## "No Origination Fee" Loans: Read the Fine Print
 
-A growing number of lenders, particularly online lenders and credit unions, advertise "no origination fee" mortgages. As of July 2026, this framing has become more common as competition in the mortgage market has picked up. Some of these offers are genuinely good. Others are marketing.
+A growing number of lenders, particularly online lenders and credit unions, advertise "no origination fee" mortgages. As of July 2026, this framing has become more common as competition in the mortgage market has picked up. Some of these offers are good. Others are marketing.
 
 The way "no fee" usually works: the lender absorbs the origination cost by pricing your interest rate slightly higher. You don't pay upfront, but you pay monthly, for the life of the loan. Whether that's a good deal depends entirely on how long you plan to keep the loan.
 
@@ -110,7 +110,3 @@ For anyone who wants a second opinion before closing, HUD-approved housing couns
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov): Data on rate dispersion and lender pricing variation across markets
 - [LendingTree Closing Cost Survey (2022)](https://www.lendingtree.com): Survey of 1,600+ borrowers on fee negotiation outcomes
 - [HUD-Approved Housing Counselor Directory](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Free counseling for home buyers and refinancing borrowers
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

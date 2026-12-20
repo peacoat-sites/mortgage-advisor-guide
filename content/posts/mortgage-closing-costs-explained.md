@@ -44,7 +44,7 @@ Let me walk through the items you'll actually see on your Loan Estimate and Clos
 
 **Origination fee or loan origination charge:** This is the lender's fee for creating the loan. It's sometimes expressed as a percentage of the loan amount (1% is common, though it varies) or as a flat dollar amount. Don't assume the first number you see is fixed. This is negotiable.
 
-**[Discount points](/mortgage-points-explained/):** These are optional prepaid interest you pay upfront to buy down your interest rate. One point equals 1% of the loan amount. Whether paying points makes financial sense depends entirely on how long you plan to keep the loan. Run the break-even math before agreeing to anything.
+**[Discount points](/points-deduction-mortgage/):** These are optional prepaid interest you pay upfront to buy down your interest rate. One point equals 1% of the loan amount. Whether paying points makes financial sense depends entirely on how long you plan to keep the loan. Run the break-even math before agreeing to anything.
 
 **Appraisal fee:** The lender requires an independent appraisal to confirm the property is worth what you're borrowing. You'll typically pay this upfront before closing, and it's rarely refundable even if the deal falls through.
 
@@ -122,7 +122,3 @@ Closing costs aren't an afterthought. They're a real and significant part of the
 - [HUD, Buying a Home](https://www.hud.gov/topics/buying_a_home), Official guidance on home purchase costs and process
 
 *Photo: [SHVETS production](https://www.pexels.com/@shvets-production) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

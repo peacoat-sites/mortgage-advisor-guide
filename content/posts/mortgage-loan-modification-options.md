@@ -83,7 +83,7 @@ This is not a casual phone call. It's a formal application, and the paperwork bu
 
 8. **Respond to any requests for additional documents within the stated deadline.** Missing a servicer's document request deadline, even by one day, can restart or kill your application.
 
-If you're overwhelmed, a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) can walk through the application with you at no cost. This is genuinely one of the best free resources available to struggling homeowners, and most people don't use it.
+If you're overwhelmed, a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) can walk through the application with you at no cost. This is one of the best free resources available to struggling homeowners, and most people don't use it.
 
 ## What Can Go Wrong and How to Protect Yourself
 
@@ -124,7 +124,3 @@ You don't have to navigate this alone. What you do need is to move quickly, docu
 - [Fannie Mae, Mortgage help for homeowners](https://www.fanniemae.com/here-help-homeowners), Details loan modification types for conforming mortgages
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

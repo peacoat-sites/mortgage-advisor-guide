@@ -121,7 +121,3 @@ FHA loan limits are set by HUD but pegged to the conforming limit. For 2026, HUD
 ---
 
 *Photo: [Thirdman](https://www.pexels.com/@thirdman) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Loan limits, rates and lender programs change. Confirm your county's limit with FHFA and talk to a HUD-approved housing counselor (find one at hud.gov) or a licensed mortgage professional about your situation.*

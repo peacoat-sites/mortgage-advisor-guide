@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Your loan closes on a Friday. By the following Tuesday, you've already forgotten half the paperwork you signed. Then, three weeks later, you get a letter in the mail from a company you've never heard of, telling you to start sending your mortgage payments to them instead of the lender you spent weeks working with. And your first instinct is: *is this a scam?*
 
-It's not. But it's easy to see why it feels that way. Mortgage servicing transfers are one of the most common and least-explained things that happen after you close on a home, and the industry does a genuinely poor job of preparing borrowers for them. Two mistakes follow from that. Some borrowers stop paying because they think the letter is fraudulent, which leads to late fees and credit damage that can take months to fix. Others double-pay by sending money to both servicers during the transition. Both are preventable with about ten minutes of checking: confirm the letter's details against your closing documents, then contact the new servicer using a phone number from its official website, not one printed only in the letter.
+It's not. But it's easy to see why it feels that way. Mortgage servicing transfers are one of the most common and least-explained things that happen after you close on a home, and the industry does a poor job of preparing borrowers for them. Two mistakes follow from that. Some borrowers stop paying because they think the letter is fraudulent, which leads to late fees and credit damage that can take months to fix. Others double-pay by sending money to both servicers during the transition. Both are preventable with about ten minutes of checking: confirm the letter's details against your closing documents, then contact the new servicer using a phone number from its official website, not one printed only in the letter.
 
 So let's fix that.
 
@@ -58,7 +58,7 @@ The first is escrow. If you have an impound account where your servicer collects
 
 The second is your new monthly payment amount. If your escrow is recalculated at transfer (which servicers are sometimes allowed to do), your payment could tick up slightly. Not dramatically, but enough to bounce an auto-pay if you're running close on your checking account.
 
-Third, and this is the one I'd actually worry about most: autopay doesn't transfer. Whatever you had set up with your old servicer is gone. You have to establish new autopay with the new servicer from scratch. This often catches borrowers who had used the same account for years and assumed it would carry over. It never does.
+Third, and this is the one that deserves the most concern: autopay doesn't transfer. Whatever you had set up with your old servicer is gone. You have to establish new autopay with the new servicer from scratch. This often catches borrowers who had used the same account for years and assumed it would carry over. It never does.
 
 A second worked example: a borrower in Atlanta had his servicing transferred in early spring. He assumed his auto-draft was active with the new company. It wasn't. He missed a payment, didn't catch it until the next statement arrived, and had already crossed the 30-day mark. That single 30-day late hit dropped his credit score by about 60 points at the time of his application for a home equity line. We had to write a letter of explanation and the underwriter scrutinized every account he owned. Preventable.
 
@@ -79,7 +79,3 @@ If you feel like you're getting nowhere, a [HUD-approved housing counselor](http
 - [12 U.S.C. § 2605 (RESPA)](https://www.law.cornell.edu/uscode/text/12/2605): Servicing of mortgage loans and administration of escrow accounts, including servicing transfer notices and qualified written requests.
 - [CFPB, Regulation X (12 CFR Part 1024)](https://www.consumerfinance.gov/rules-policy/regulations/1024/): Federal regulation implementing RESPA, covering mortgage servicing, escrow, and error resolution.
 - [Urban Institute Housing Finance Policy Center](https://www.urban.org/expertise/housing-finance): Research and analysis on housing finance and the mortgage market.
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

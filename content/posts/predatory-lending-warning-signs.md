@@ -20,9 +20,9 @@ faqs:
  - q: "What should I do if I think I've already signed a predatory loan?"
    a: "Contact a HUD-approved housing counselor immediately. They can help you understand your options, which may include refinancing, loan modification requests, or in cases involving clear TILA violations, rescission rights that can last up to three years. Don't wait and hope the situation improves."
  - q: "Is a high interest rate the main sign of a predatory loan?"
-   a: "High rates are a symptom, not the definition. What makes a loan predatory is the combination of terms designed to trap you, lack of transparent disclosure, and targeting of borrowers who lack realistic alternatives. A high-rate loan with clear terms and a borrower who genuinely understands what they're signing is a bad deal. It's not necessarily predatory."
+   a: "High rates are a symptom, not the definition. What makes a loan predatory is the combination of terms designed to trap you, lack of transparent disclosure, and targeting of borrowers who lack realistic alternatives. A high-rate loan with clear terms and a borrower who understands what they're signing is a bad deal. It's not necessarily predatory."
  - q: "Do predatory lenders only target people with bad credit?"
-   a: "No. Equity is often the real target. A borrower with a 620 credit score and $300,000 in home equity is extremely attractive to certain bad actors. Plenty of predatory loans have been sold to people with good credit who simply weren't paying close enough attention, or who trusted a referral source they shouldn't have. The most useful thing I can tell you is this: a legitimate lender survives scrutiny. They welcome questions, they put things in writing, and they don't need you to decide today. Any pressure that works against your ability to think clearly is working against you."
+   a: "No. Equity is often the real target. A borrower with a 620 credit score and $300,000 in home equity is extremely attractive to certain bad actors. Plenty of predatory loans have been sold to people with good credit who simply weren't paying close enough attention, or who trusted a referral source they shouldn't have. The most useful thing to know is this: a legitimate lender survives scrutiny. They welcome questions, they put things in writing, and they don't need you to decide today. Any pressure that works against your ability to think clearly is working against you."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
@@ -60,7 +60,7 @@ Balloon payment mortgages, where you pay a low monthly amount for five or seven 
 
 Prepayment penalties are another one to watch. Many legitimate loan products don't have them at all. If yours does, it should be clearly disclosed and you should understand exactly how long it lasts and how it's calculated. A penalty that locks you in for five years isn't just an inconvenience. It's a mechanism that prevents you from escaping a bad loan.
 
-The research here is genuinely mixed on which of these products is "always" predatory versus situationally appropriate. Balloon loans, for instance, have legitimate uses in commercial real estate. But in residential lending, targeted at borrowers who lack equity or have limited refinancing options? That combination should make you cautious.
+The research here is mixed on which of these products is "always" predatory versus situationally appropriate. Balloon loans, for instance, have legitimate uses in commercial real estate. But in residential lending, targeted at borrowers who lack equity or have limited refinancing options? That combination should make you cautious.
 
 ## Who Gets Targeted, and Why It Matters
 
@@ -72,19 +72,17 @@ If you're in that situation, or helping a parent who is, [HUD-approved housing c
 
 ## What the Fine Print Actually Says
 
-Here's a contrarian take I'll defend: most borrowers spend more time reading their cell phone contract than their mortgage documents. I understand why. The documents are long, dense, and written in a way that seems designed to discourage reading. But the fine print is where predatory loans do their real work.
+Here's a contrarian take: most borrowers spend more time reading their cell phone contract than their mortgage documents. The reason is understandable. The documents are long, dense, and written in a way that seems designed to discourage reading. But the fine print is where predatory loans do their real work.
 
 Three things to read with unusual care:
 
 The prepayment penalty clause (look for "prepayment charge" or "prepayment fee" in the note itself, not just the Loan Estimate). The escrow provisions, specifically whether the lender can force-place homeowners insurance at rates far above market if you let your own coverage lapse. And the default provisions, which in some loan products can trigger acceleration of the entire loan balance over a single missed payment.
 
-[Freddie Mac's home buyer resources](https://myhome.freddiemac.com/) include document walkthroughs that are genuinely useful for first-time buyers who want to understand what they're reading without a law degree.
+[Freddie Mac's home buyer resources](https://myhome.freddiemac.com/) include document walkthroughs that are useful for first-time buyers who want to understand what they're reading without a law degree.
 
 For borrowers who want to go deeper, there are good guides to mortgage contracts available (Amazon affiliate link, site may earn a commission) that walk through standard loan documents section by section in plain language. Worth the $20 before you sign a $400,000 obligation.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

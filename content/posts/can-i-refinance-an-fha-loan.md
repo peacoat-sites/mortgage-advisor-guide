@@ -102,7 +102,3 @@ If you're unsure, a [HUD-approved housing counselor](https://www.hud.gov/i_want_
 
 
 *Photo: [Vitaly Gariev](https://www.pexels.com/@silverkblack) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

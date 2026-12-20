@@ -82,13 +82,11 @@ If you're buying a manufactured home that's been sited for a while, ask the sell
 
 For most borrowers buying a site-built home, the difference between the third-best and the best lender is maybe 0.25% on the rate. For manufactured home borrowers, the spread can be much wider, because the market is thinner and lenders have more discretion. Some won't touch certain ages of homes, certain lot widths, certain states.
 
-I'd strongly recommend talking to a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) before you start loan shopping on a manufactured home. It's free, and they know the local lender landscape. They can often tell you which lenders in your area actually originate these loans versus which ones will take your application and then turn you down four weeks later.
+Talking to a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) before starting to shop for a loan on a manufactured home is strongly recommended. It's free, and they know the local lender landscape. They can often tell which lenders in the area actually originate these loans versus which ones will take an application and then turn it down four weeks later.
 
 For general reading on this process, a solid home-buying reference like [The Complete Guide to Buying and Selling a Home](https://www.amazon.com/s?k=manufactured+home+buying+guide&tag=contentportfo-20) can help you ask smarter questions at every step. (Affiliate link.)
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

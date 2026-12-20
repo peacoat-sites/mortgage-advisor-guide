@@ -98,7 +98,3 @@ You can't time mortgage rates with any consistency. Nobody can, not reliably, no
 - [Freddie Mac, Primary mortgage market survey](https://www.freddiemac.com/pmms), Authoritative source on mortgage rate trends and data
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

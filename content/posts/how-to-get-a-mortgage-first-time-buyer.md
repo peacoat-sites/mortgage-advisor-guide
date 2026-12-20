@@ -66,7 +66,7 @@ The loan type you choose has a bigger long-term impact than most first-timers re
 
 The critical detail most loan officers gloss over on FHA loans: if you put down less than 10%, you pay Mortgage Insurance Premium (MIP) for the entire life of the loan. On a conventional loan, private mortgage insurance (PMI) automatically cancels once you reach 20% equity. That difference can cost an FHA borrower thousands of dollars over time. And yet FHA gets pitched as the easy choice constantly. Sometimes it is. Just know what you're agreeing to.
 
-VA loans are available to eligible veterans, active-duty service members, and surviving spouses. They're genuinely the best mortgage product available. Zero down payment, no monthly mortgage insurance, competitive rates. If you qualify, explore this seriously before anything else.
+VA loans are available to eligible veterans, active-duty service members, and surviving spouses. They're the best mortgage product available. Zero down payment, no monthly mortgage insurance, competitive rates. If you qualify, explore this seriously before anything else.
 
 ---
 
@@ -140,7 +140,3 @@ The mortgage process rewards preparation more than any other factor. You don't n
 - [HUD, Buying a Home](https://www.hud.gov/topics/buying_a_home), Official first-time buyer guidance and FHA loan info
 
 *Photo: [Kindel Media](https://www.pexels.com/@kindelmedia) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

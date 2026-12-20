@@ -113,7 +113,3 @@ If you're a buyer receiving a quitclaim deed, be cautious. You're accepting the 
 ---
 
 *Photo: [Kindel Media](https://www.pexels.com/@kindelmedia) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

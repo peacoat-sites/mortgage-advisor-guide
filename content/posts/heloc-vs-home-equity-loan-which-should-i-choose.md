@@ -58,7 +58,7 @@ That's the structural difference. Now here's where it actually matters.
 
 ## The Rate Question Is More Complicated Than It Looks
 
-Home equity loans come with fixed rates, which feels safer. In most rate environments, it is. You know your payment on day one, and it doesn't change whether the Fed raises rates three times or cuts them twice. For budgeting purposes, that's genuinely valuable.
+Home equity loans come with fixed rates, which feels safer. In most rate environments, it is. You know your payment on day one, and it doesn't change whether the Fed raises rates three times or cuts them twice. For budgeting purposes, that's valuable.
 
 HELOCs are almost always variable, tied to the prime rate, which moves with Federal Reserve policy. When the Fed held rates near zero from 2020 through early 2022, HELOC borrowers were paying very little. When the Fed raised rates 525 basis points between March 2022 and July 2023, those same borrowers watched their monthly interest costs jump significantly. For example, say you carry a $50,000 balance at 4% interest only, which is about $167 a month. If the rate rises by 5 points to 9%, the interest-only payment becomes $375 a month, more than double. Rate risk on a variable line is real, so test your budget against a much higher rate before you borrow.
 
@@ -94,9 +94,9 @@ People sometimes assume HELOCs are easier to qualify for. They're not, really. B
 
 Credit score requirements vary by lender, but below 680 and your options start to thin out. Below 620, most conventional lenders won't touch either product. Debt-to-income ratio matters too: your total monthly debt obligations, including the new payment, divided by gross monthly income, generally needs to stay under 43-45%.
 
-If you're unsure where you stand before applying, a free consultation with a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) can help you understand your equity position and borrowing options without anyone trying to sell you something. I'd recommend this especially for first-time home equity borrowers.
+If you're unsure where you stand before applying, a free consultation with a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) can help you understand your equity position and borrowing options without anyone trying to sell you something. This is especially useful for first-time home equity borrowers.
 
-One thing I'll say clearly: do not let a lender pull your credit multiple times during shopping without knowing the impact. Multiple hard inquiries for the same type of loan, if done within a 14-45 day window (the window varies by scoring model), are generally treated as a single inquiry by FICO. Shop around. Get multiple quotes. You're allowed to do that.
+One point worth stating clearly: do not let a lender pull your credit multiple times during shopping without knowing the impact. Multiple hard inquiries for the same type of loan, if done within a 14-45 day window (the window varies by scoring model), are generally treated as a single inquiry by FICO. Shop around. Get multiple quotes. Borrowers are allowed to do that.
 
 ## The Decision, Simplified
 
@@ -116,7 +116,3 @@ Neither product is inherently better. Both use your home as collateral, and that
 - [CFPB, What is a HELOC?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-line-of-credit-heloc-en-107/), Covers HELOC draw periods, variable rates, flexibility features
 
 *Photo: [Robert So](https://www.pexels.com/@robertkso) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

@@ -49,7 +49,7 @@ Beyond the basics, here's what separates a useful calculator from a superficial 
 
 - **Extra monthly payment:** The most common scenario. You commit to paying an additional fixed amount every month.
 - **One-time lump sum:** You apply a windfall (a bonus, an inheritance, the sale of something) directly to principal on a specific date.
-- **[Biweekly payments](/how-to-set-up-biweekly-mortgage-payments-to-pay-off-faster/):** Instead of one monthly payment, you pay half your payment every two weeks. You end up making 26 half-payments per year, which equals 13 full payments instead of 12. That one extra payment per year has more impact than most people expect.
+- **[Biweekly payments](/how-to-refinance-mortgage/):** Instead of one monthly payment, you pay half your payment every two weeks. You end up making 26 half-payments per year, which equals 13 full payments instead of 12. That one extra payment per year has more impact than most people expect.
 
 Some calculators let you combine these scenarios. That's the one you want. [Freddie Mac's home buyer resources](https://myhome.freddiemac.com/) include some solid tools and explanations if you want to cross-reference what you're finding.
 
@@ -94,8 +94,6 @@ Most conventional loans originated in the last decade or so don't have prepaymen
 A prepayment penalty is a fee the lender charges if you pay off your loan (or a substantial amount of it) ahead of schedule. They typically expire after the first three to five years of the loan. If yours is still active and you're planning a large lump-sum paydown, the penalty could eat up a significant portion of your interest savings. Read the fine print first.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

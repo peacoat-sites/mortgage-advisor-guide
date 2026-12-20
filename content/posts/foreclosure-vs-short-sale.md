@@ -31,7 +31,7 @@ Most coverage of foreclosure vs. short sale buries the lead: the difference betw
 
 Both happen when a homeowner can't keep up with mortgage payments. That's where the similarity ends.
 
-A foreclosure is the lender taking the wheel. You stop paying, the clock starts ticking, and eventually the bank repossesses the home through a legal process and sells it to recover what you owe. A [short sale](/short-sale-mortgage-impact/) is you taking the wheel, with the bank's permission. You sell the home for less than the outstanding mortgage balance, the lender agrees to accept that lower amount, and you avoid the courtroom drama. In theory. In practice, short sales are their own special kind of bureaucratic purgatory, which I'll get to.
+A foreclosure is the lender taking the wheel. You stop paying, the clock starts ticking, and eventually the bank repossesses the home through a legal process and sells it to recover what you owe. A [short sale](/deed-in-lieu-mortgage/) is you taking the wheel, with the bank's permission. You sell the home for less than the outstanding mortgage balance, the lender agrees to accept that lower amount, and you avoid the courtroom drama. In theory. In practice, short sales are their own special kind of bureaucratic purgatory, which I'll get to.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>A short sale typically damages your credit less than foreclosure: roughly 100-150 points vs. 150-200+ points.</li><li>Foreclosure timelines vary by state: as little as 90 days (non-judicial) to 2+ years (judicial states like New York).</li><li>Short sales require lender approval and average 3-6 months to close, sometimes longer.</li><li>After foreclosure, Fannie Mae guidelines currently require a 7-year wait before a new conventional mortgage; short sale is typically 4 years.</li><li>Forgiven debt in either scenario may be taxable income, consult a tax professional before signing anything.</li></ul></div>
 
@@ -114,7 +114,3 @@ If you're already months behind and neither option sounds good, a HUD-approved h
 - [Fannie Mae Selling Guide](https://selling-guide.fanniemae.com/): Official source for conventional loan waiting periods after foreclosure, short sale, and deed-in-lieu.
 - [IRS Publication 4681](https://www.irs.gov/publications/p4681): Covers canceled debt, foreclosures, repossessions, and abandonment for tax purposes.
 - [HUD-Approved Housing Counseling](https://www.hud.gov/program_offices/housing/sfh/hcc/hcs): Free counseling resources for homeowners facing financial hardship or foreclosure.
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

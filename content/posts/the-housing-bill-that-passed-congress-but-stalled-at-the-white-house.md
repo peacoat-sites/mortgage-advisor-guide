@@ -57,7 +57,7 @@ Here's something that got buried under the signing-ceremony drama: HUD announced
 
 The one I'd flag for borrowers and their lenders is the change making appraisal field reviews optional. These reviews, which average $425 each according to HUD's own announcement, have added cost and friction to FHA transactions without always adding meaningful consumer protection. HUD estimates the industry will save roughly $3.3 million annually from this change alone. That sounds modest in aggregate, but if you're an FHA borrower, not having to absorb an unnecessary $425 charge matters.
 
-This is the kind of granular policy work that rarely makes headlines but has real effects on transaction costs. FHA loans serve borrowers who often have thinner margins, smaller down payments, and less room to absorb surprise fees. Streamlining the process around them is genuinely meaningful, even if it doesn't generate the same political theater as a signing ceremony.
+This is the kind of granular policy work that rarely makes headlines but has real effects on transaction costs. FHA loans serve borrowers who often have thinner margins, smaller down payments, and less room to absorb surprise fees. Streamlining the process around them is meaningful, even if it doesn't generate the same political theater as a signing ceremony.
 
 ## What This Means If You're Trying to Buy a Home Right Now
 
@@ -83,7 +83,3 @@ The bill may still become law without a signature. The FHA changes are already r
 - [HUD Slashes More Red Tape to Lower Costs, Improve Affordability](https://www.hud.gov/news/hud-no-26-051) (HUD, June 23, 2026)
 - [Inside the Deal: What's in the Final 21st Century ROAD to Housing Act](https://bipartisanpolicy.org/issue-brief/inside-the-deal-whats-in-the-final-21st-century-road-to-housing-act/) (Bipartisan Policy Center, June 23, 2026)
 - [Today's Mortgage Rates Drift Upward: June 30, 2026](https://money.usnews.com/loans/mortgages/articles/mortgage-rates-today-june-30-2026) (U.S. News, June 30, 2026)
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

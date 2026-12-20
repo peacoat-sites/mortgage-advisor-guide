@@ -19,7 +19,7 @@ faqs:
  - q: "Does the type of mortgage affect how long approval takes?"
    a: "Significantly. Conventional loans typically move the fastest through the approval process. FHA loans involve HUD-specific appraisal standards and additional overlays that can add several days. VA loans require a Certificate of Eligibility and a VA-approved appraisal, which can extend timelines in some markets. Jumbo loans, given their larger loan amounts and more intensive documentation requirements, often take longer and can require two formal appraisals. For the specifics on jumbo requirements, jumbo loan requirements is a good place to start."
  - q: "Is a 30-day mortgage closing realistic?"
-   a: "It's achievable but not guaranteed. Hitting a 30-day close requires a clean file, a responsive borrower, a timely appraisal, and no major surprises in the title search or underwriting. In competitive markets, buyers sometimes promise 21-day or even 15-day closes to win offers. That's a significant risk to take on unless you've verified with your lender that they can genuinely deliver. Most experienced loan officers will tell you 30 to 45 days is a reliable target for a standard purchase."
+   a: "It's achievable but not guaranteed. Hitting a 30-day close requires a clean file, a responsive borrower, a timely appraisal, and no major surprises in the title search or underwriting. In competitive markets, buyers sometimes promise 21-day or even 15-day closes to win offers. That's a significant risk to take on unless you've verified with your lender that they can deliver. Most experienced loan officers will tell you 30 to 45 days is a reliable target for a standard purchase."
 author: "Mortgage Advisor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -71,7 +71,7 @@ This is the part most articles skip over. The timeline above assumes a clean, co
 
 **Title issues** can surface during the title search and take days or weeks to resolve. Liens from old contractors, errors in public records, or complicated inheritance situations can all stall things unexpectedly.
 
-**Your loan type matters too.** FHA and VA loans involve additional layers of review, including agency-specific appraisal requirements, that can add time. Conventional loans tend to move faster through the system. You can compare the key requirements side by side by reviewing [FHA loan requirements and benefits](/fha-loan-requirements-and-benefits/) against what's outlined in [conventional loan requirements](/conventional-loan-requirements/).
+**Your loan type matters too.** FHA and VA loans involve additional layers of review, including agency-specific appraisal requirements, that can add time. Conventional loans tend to move faster through the system. You can compare the key requirements side by side by reviewing [FHA loan requirements and benefits](/fha-loan-requirements-and-benefits/) against what's outlined in [conventional loan requirements](/mortgage-document-checklist/).
 
 ## The Underwriting Process: What's Actually Happening in That Black Box
 
@@ -91,7 +91,7 @@ Any one of these four areas can trigger a condition or, in the worst case, a den
 
 ## How to Actively Speed Up Your Own Approval
 
-You're not powerless here. Borrower behavior is genuinely one of the biggest factors in how fast a loan closes.
+You're not powerless here. Borrower behavior is one of the biggest factors in how fast a loan closes.
 
 **Before you apply:**
 - Pull your credit reports from all three bureaus and dispute any errors. This takes time, so do it 60 to 90 days before you plan to apply.

@@ -1,28 +1,37 @@
-{{/* Mortgage payoff calculator — amortization + extra-payment simulator + balance chart + schedule.
-     Self-contained (no deps). Usage: {{< mortgage-calculator >}} */}}
-<div class="amort-calc">
-  <div class="ac-head">Mortgage Payoff Calculator</div>
+{{- $r30 := 7 -}}{{- $r15 := 6.5 -}}{{- with site.Data.rates -}}{{- range .rates -}}{{- if eq .label "30-Year Fixed" -}}{{- $r30 = .value -}}{{- end -}}{{- if eq .label "15-Year Fixed" -}}{{- $r15 = .value -}}{{- end -}}{{- end -}}{{- end -}}
+<div class="amort-calc" data-r30="{{ $r30 }}" data-r15="{{ $r15 }}">
+  <div class="ac-head">Mortgage Payment Calculator</div>
   <div class="ac-body">
     <div class="ac-grid">
       <label>Loan amount ($)<input id="ac-amt" type="number" value="350000" min="0" step="1000" inputmode="numeric"></label>
-      <label>Interest rate (%)<input id="ac-rate" type="number" value="6.5" min="0" max="25" step="0.01" inputmode="decimal"></label>
+      <label>Interest rate (%)<input id="ac-rate" type="number" value="{{ $r30 }}" min="0" max="25" step="0.01" inputmode="decimal"></label>
       <label>Loan term (years)<select id="ac-term"><option>30</option><option>20</option><option>15</option><option>10</option></select></label>
-      <label>Extra monthly payment ($)<input id="ac-extra" type="number" value="0" min="0" step="25" inputmode="numeric"></label>
+      <label>Property tax ($ per year)<input id="ac-tax" type="number" value="0" min="0" step="100" inputmode="numeric"></label>
+      <label>Home insurance ($ per year)<input id="ac-ins" type="number" value="0" min="0" step="100" inputmode="numeric"></label>
+      <label>PMI ($ per month)<input id="ac-pmi" type="number" value="0" min="0" step="10" inputmode="numeric"></label>
+      <label>HOA dues ($ per month)<input id="ac-hoa" type="number" value="0" min="0" step="10" inputmode="numeric"></label>
+      <label>Extra principal ($ per month)<input id="ac-extra" type="number" value="0" min="0" step="25" inputmode="numeric"></label>
     </div>
+    <p class="ac-hint">The rate starts at the latest weekly 30-year average ({{ $r30 }}%). Enter your own tax bill, insurance quote, PMI and HOA dues to see the full payment; they start at zero so nothing is assumed for you.</p>
     <div class="ac-results">
-      <div class="ac-rc"><span class="ac-rl">Monthly payment</span><span id="ac-pay" class="ac-rv">$0</span><span class="ac-rs">principal &amp; interest</span></div>
+      <div class="ac-rc ac-rc-main"><span class="ac-rl">Total monthly payment</span><span id="ac-all" class="ac-rv">$0</span><span id="ac-split" class="ac-rs">&nbsp;</span></div>
+      <div class="ac-rc"><span class="ac-rl">Principal and interest</span><span id="ac-pay" class="ac-rv">$0</span><span class="ac-rs">per month</span></div>
       <div class="ac-rc"><span class="ac-rl">Total interest</span><span id="ac-int" class="ac-rv">$0</span><span id="ac-payoff" class="ac-rs">&nbsp;</span></div>
-      <div class="ac-rc"><span class="ac-rl">Total of payments</span><span id="ac-tot" class="ac-rv">$0</span><span class="ac-rs">principal + interest</span></div>
     </div>
     <div id="ac-savings" class="ac-savings" hidden></div>
+    <div class="ac-cmp">
+      <div class="ac-chart-title">15-year vs 30-year on this loan</div>
+      <table><thead><tr><th>Term</th><th>Rate used</th><th>Principal and interest</th><th>Total interest</th></tr></thead><tbody id="ac-cmp"></tbody></table>
+      <p class="ac-hint">Uses the latest weekly averages for each term ({{ $r15 }}% and {{ $r30 }}%). Your quoted rates will differ.</p>
+    </div>
     <div class="ac-chart-wrap">
       <div class="ac-chart-title">Loan balance over time</div>
       <svg id="ac-chart" viewBox="0 0 600 220" preserveAspectRatio="none" role="img" aria-label="Loan balance over time"></svg>
       <div class="ac-legend"><span class="ac-lg ac-lg1">With extra payments</span><span class="ac-lg ac-lg2">Standard schedule</span></div>
     </div>
-    <button id="ac-toggle" class="ac-toggle" type="button" aria-expanded="false">Show amortization schedule ▾</button>
+    <button id="ac-toggle" class="ac-toggle" type="button" aria-expanded="false">Show amortization schedule</button>
     <div id="ac-sched" class="ac-sched" hidden></div>
-    <p class="ac-note">Estimates principal &amp; interest only; your actual payment also includes property tax, homeowners insurance, and any PMI/HOA. For planning, not a loan offer.</p>
+    <p class="ac-note">For planning only, not a loan offer. Ask lenders for a Loan Estimate to compare real quotes.</p>
   </div>
 </div>
 <style>
@@ -35,13 +44,13 @@
 .amort-calc input:focus,.amort-calc select:focus{outline:none;border-color:var(--accent,#c2410c);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent,#c2410c) 20%,transparent)}
 .amort-calc .ac-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
 .amort-calc .ac-rc{background:var(--surface2,#f5f2ec);border-radius:12px;padding:14px 16px;text-align:center}
-.amort-calc .ac-rl{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted,#6b6860)}
+.amort-calc .ac-rl{display:block;font-size:11px;color:var(--muted,#6b6860)}
 .amort-calc .ac-rv{display:block;font-size:1.7rem;font-weight:800;color:var(--accent,#c2410c);line-height:1.15;margin:2px 0}
 .amort-calc .ac-rs{display:block;font-size:11.5px;color:var(--muted,#6b6860)}
 .amort-calc .ac-savings{margin-top:16px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--accent,#c2410c) 10%,#fff);border:1px solid color-mix(in srgb,var(--accent,#c2410c) 35%,transparent);font-size:.95rem;line-height:1.5}
 .amort-calc .ac-savings b{color:var(--accent,#c2410c)}
 .amort-calc .ac-chart-wrap{margin-top:22px}
-.amort-calc .ac-chart-title{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted,#6b6860);margin-bottom:8px}
+.amort-calc .ac-chart-title{font-size:12px;font-weight:700;color:var(--muted,#6b6860);margin-bottom:8px}
 .amort-calc #ac-chart{width:100%;height:auto;display:block;background:var(--surface2,#f5f2ec);border-radius:10px}
 .amort-calc .ac-legend{display:flex;gap:18px;margin-top:8px;font-size:12px;color:var(--muted,#6b6860)}
 .amort-calc .ac-lg{display:inline-flex;align-items:center;gap:6px}
@@ -55,13 +64,18 @@
 .amort-calc th,.amort-calc td{padding:8px 12px;text-align:right;border-bottom:1px solid var(--border,rgba(0,0,0,.07))}
 .amort-calc th:first-child,.amort-calc td:first-child{text-align:left}
 .amort-calc thead th{position:sticky;top:0;background:var(--surface2,#f5f2ec);font-weight:700}
+.amort-calc .ac-hint{margin:12px 0 0;font-size:13px;color:var(--dw-grey,#55605c)}
+.amort-calc .ac-cmp{margin-top:22px}
+.amort-calc .ac-cmp table{display:table;width:100%;border:1px solid var(--dw-faint,#e3e7e5);border-radius:10px}
+.amort-calc .ac-rc-main{background:var(--dw-tint,#f6f4ef)}
 .amort-calc .ac-note{margin:16px 0 0;font-size:12px;color:var(--stone,#a09c94)}
 @media(max-width:560px){.amort-calc .ac-rv{font-size:1.4rem}}
 </style>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id);};
-  var amt=$('ac-amt'),rate=$('ac-rate'),term=$('ac-term'),extra=$('ac-extra');
+  var amt=$('ac-amt'),rate=$('ac-rate'),term=$('ac-term'),extra=$('ac-extra'),tax=$('ac-tax'),ins=$('ac-ins'),pmi=$('ac-pmi'),hoa=$('ac-hoa');
+  var box=document.querySelector('.amort-calc'),R30=parseFloat(box.dataset.r30),R15=parseFloat(box.dataset.r15);
   var fmt=function(n){return '$'+Math.round(n).toLocaleString();};
   function amortize(P,r,n,ex){
     var m = r>0 ? P*r/(1-Math.pow(1+r,-n)) : P/n;
@@ -90,6 +104,11 @@
     if(P<=0){return;}
     var base=amortize(P,r,n,0), xt=amortize(P,r,n,ex);
     $('ac-pay').textContent=fmt(base.payment);
+    var esc=(parseFloat(tax.value)||0)/12+(parseFloat(ins.value)||0)/12, oth=(parseFloat(pmi.value)||0)+(parseFloat(hoa.value)||0);
+    $('ac-all').textContent=fmt(base.payment+esc+oth);
+    $('ac-split').textContent=(esc+oth>0)?fmt(base.payment)+' loan + '+fmt(esc)+' tax and insurance + '+fmt(oth)+' PMI and HOA':'add tax, insurance, PMI and HOA above';
+    var rows='';[[15,R15],[30,R30]].forEach(function(t){var a=amortize(P,t[1]/100/12,t[0]*12,0);rows+='<tr><td>'+t[0]+' years</td><td>'+t[1]+'%</td><td>'+fmt(a.payment)+'</td><td>'+fmt(a.interest)+'</td></tr>';});
+    $('ac-cmp').innerHTML=rows;
     $('ac-int').textContent=fmt(xt.interest);
     $('ac-tot').textContent=fmt(P+xt.interest);
     $('ac-payoff').textContent='paid off '+payoffDate(xt.months)+' · '+fmtTime(xt.months);
@@ -116,9 +135,9 @@
   }
   $('ac-toggle').addEventListener('click',function(){
     var s=$('ac-sched'),on=s.hidden; s.hidden=!on; this.setAttribute('aria-expanded',on);
-    this.textContent=(on?'Hide':'Show')+' amortization schedule '+(on?'▴':'▾');
+    this.textContent=(on?'Hide':'Show')+' amortization schedule';
   });
-  [amt,rate,term,extra].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});
+  [amt,rate,term,extra,tax,ins,pmi,hoa].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});
   calc();
 })();
 </script>

@@ -107,7 +107,7 @@ Here's a more useful approach:
 
 ## When a Home Equity Loan Is the Wrong Tool
 
-I'll be direct: home equity loans are appropriate for specific purposes and genuinely bad choices for others.
+I'll be direct: home equity loans are appropriate for specific purposes and bad choices for others.
 
 Good uses include home improvements that add value, debt consolidation where you've addressed the spending behavior that created the debt, and major planned expenses with defined costs.
 
@@ -119,11 +119,9 @@ Also worth considering: if you're in a rising-rate environment and anticipate ne
 
 For further reading on the mechanics of equity lending and how to think through your options, resources like [this home-buying and financing guide on Amazon](https://www.amazon.com/s?k=home+equity+loan+guide) can help you go deeper on the financial planning side. *(As an Amazon Associate this site earns from qualifying purchases.)*
 
-A home equity loan can be genuinely useful when the rate is fair, the terms are understood, and the purpose is sound. Borrowers who regret it almost always skipped one of those three. Take the time to shop properly, read what you're signing, and be honest about why you're borrowing. Your home is good collateral precisely because it's worth protecting.
+A home equity loan can be useful when the rate is fair, the terms are understood, and the purpose is sound. Borrowers who regret it almost always skipped one of those three. Take the time to shop properly, read what you're signing, and be honest about why you're borrowing. Your home is good collateral precisely because it's worth protecting.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

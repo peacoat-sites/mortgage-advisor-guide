@@ -87,8 +87,6 @@ For most people, yes. Roth contributions come out tax-free and penalty-free with
 
 ---
 
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
-
 ---
 
 ## Sources

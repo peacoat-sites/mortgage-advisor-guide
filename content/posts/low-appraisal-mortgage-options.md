@@ -44,7 +44,7 @@ A low appraisal isn't a verdict. It's an opening move.
 
 **Renegotiate the purchase price.** This is the most straightforward path and works more often than buyers expect, especially in markets where homes have been sitting longer or rates have risen since the original listing. You show the seller the appraisal, explain the lender won't fund the gap, and ask them to meet you at $395,000. They might say no. They might counter. In a softer market, they often come down. Your buyer's agent matters here. This is a negotiation, not a form letter.
 
-**Cover the gap yourself.** If you have the cash and you genuinely believe the house is worth the contract price (maybe the appraiser missed a key comparable), you can pay the difference out of pocket. Some buyers do this in competitive markets where they've already lost three other offers. I'd only recommend it if your agent has independently confirmed the value is supportable, because throwing cash at an inflated price is exactly how people end up underwater on day one.
+**Cover the gap yourself.** If you have the cash and you believe the house is worth the contract price (maybe the appraiser missed a key comparable), you can pay the difference out of pocket. Some buyers do this in competitive markets where they've already lost three other offers. I'd only recommend it if your agent has independently confirmed the value is supportable, because throwing cash at an inflated price is exactly how people end up underwater on day one.
 
 **Request a reconsideration of value (ROV).** This is a formal process where you challenge the appraisal with documented evidence: recent comparable sales the appraiser didn't include, errors in square footage or condition, renovations that weren't properly credited. Your lender submits this on your behalf. ROVs don't always work. Appraisers don't have to change their number, but they may succeed when there's a clear factual error or when the buyer's agent finds a legitimately comparable sale within the same 90-day window that the appraiser missed. It costs nothing to try before you do anything else.
 
@@ -79,8 +79,6 @@ If you're feeling overwhelmed by the whole process, [HUD-approved housing counse
 For buyers who want to go deeper on the financial mechanics before they're sitting at a negotiating table, *Nolo's Essential Guide to Buying Your First Home* by Ilona Bray is one of the better comprehensive resources out there. (Disclosure: the site may earn a commission if you purchase through that link.)
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ## Sources & References
 

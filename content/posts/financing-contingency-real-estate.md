@@ -86,11 +86,11 @@ This is the part most articles skip. There's a middle ground between "bulletproo
 
 First, shorten the window strategically. Offering a 14-day financing contingency instead of 30 days signals confidence to the seller while still giving you an exit. This only makes sense if you've already done heavy lifting on your application before going under contract.
 
-Second, write a tighter rate cap. If market rates are at 7.2% and you write your contingency with a cap of 8.5%, you're signaling to the seller (and yourself) that you can handle rate movement. That's not naive: it means your budget genuinely supports that payment.
+Second, write a tighter rate cap. If market rates are at 7.2% and you write your contingency with a cap of 8.5%, you're signaling to the seller (and yourself) that you can handle rate movement. That's not naive: it means your budget supports that payment.
 
 Third, get the earnest money released in tranches, if your state allows it. Some contracts release a portion of the earnest deposit to the seller after the inspection contingency period, and the remainder stays protected through the financing contingency. Read your contract, or have an attorney read it.
 
-Fourth: for buyers who are truly competing, ask your lender about a "loan commitment letter" rather than just a pre-approval. Some lenders issue these before a property is under contract if your income and assets are fully documented. That letter carries more legal weight and genuinely does reduce your financing risk if you waive the contingency.
+Fourth: for buyers who are truly competing, ask your lender about a "loan commitment letter" rather than just a pre-approval. Some lenders issue these before a property is under contract if your income and assets are fully documented. That letter carries more legal weight and does reduce your financing risk if you waive the contingency.
 
 ## Sources
 
@@ -103,7 +103,3 @@ Fourth: for buyers who are truly competing, ask your lender about a "loan commit
 ---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

@@ -53,7 +53,7 @@ Here's what I tell people in this situation: don't let the headlines paralyze yo
 
 <div class="stat-chart"><div class="sc-title">30-Year Fixed Rate Snapshots, July 2026</div><div class="sc-row"><span class="sc-label">July 2</span><span class="sc-track"><span class="sc-bar" style="width:92%"></span></span><span class="sc-val">6.4%</span></div><div class="sc-row"><span class="sc-label">July 10</span><span class="sc-track"><span class="sc-bar" style="width:96%"></span></span><span class="sc-val">6.7%</span></div><div class="sc-row"><span class="sc-label">Potential Fed Hike Scenario</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">7%</span></div><div class="sc-src">Source: Zillow / U.S. News, July 10, 2026</div></div>
 
-This is the question I hear most. And the honest answer is: nobody knows when rates will meaningfully drop, and betting your timeline on a Fed pivot that may not come is genuinely risky.
+This is the question I hear most. And the honest answer is: nobody knows when rates will meaningfully drop, and betting your timeline on a Fed pivot that may not come is risky.
 
 The Fed meeting on July 28-29 could bring a hike, not the cut many buyers were hoping for earlier this year. Analysts at CBS News and LendingTree have both noted that the May inflation spike makes a near-term rate cut unlikely. If you lock in now and rates drop later, you can refinance (though that costs money and paperwork). If you wait for rates to drop and prices keep climbing, you may end up paying more even with a lower rate, because the loan balance itself will be bigger.
 
@@ -65,7 +65,7 @@ Get a real pre-approval, not just a pre-qualification, so you know your actual c
 
 And if you're going to lock a rate, understand the lock period. A 30-day lock may not be enough in a slow-closing market. A 60-day lock costs a little more but buys you real protection.
 
-The market right now is genuinely difficult, and anyone who tells you there's an obvious right answer is oversimplifying your situation. A licensed mortgage professional and a good buyer's agent who actually explains the contracts can make a real difference. The numbers above are real, but your specific income, debt load, local market, and long-term plans all matter enormously in ways this article can't account for.
+The market right now is difficult, and anyone who tells you there's an obvious right answer is oversimplifying your situation. A licensed mortgage professional and a good buyer's agent who actually explains the contracts can make a real difference. The numbers above are real, but your specific income, debt load, local market, and long-term plans all matter enormously in ways this article can't account for.
 
 ## Sources
 - [NAR Existing-Home Sales Report Shows 2.4% Decrease in June](https://www.nar.realtor/newsroom/nar-existing-home-sales-report-shows-2-4-decrease-in-june) (July 9, 2026)
@@ -74,7 +74,3 @@ The market right now is genuinely difficult, and anyone who tells you there's an
 - [U.S. Home Prices Hit All-Time High as Sales Slow – Spectrum News](https://spectrumlocalnews.com/us/snplus/business/2026/07/10/u-s--home-prices-all-time-high-national-association-of-realtors-) (July 10, 2026)
 - [Will the July Inflation Report Impact Mortgage Interest Rates? – CBS News](https://www.cbsnews.com/news/july-2026-inflation-report-impact-mortgage-interest-rates/) (July 10, 2026)
 - [Mortgage Rate Predictions for July 2026 – LendingTree](https://www.lendingtree.com/home/mortgage/rates/mortgage-interest-rates-forecast/) (July 2026)
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

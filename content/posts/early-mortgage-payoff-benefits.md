@@ -22,7 +22,7 @@ faqs:
   - q: "Will I lose my mortgage interest tax deduction if I pay off early?"
     a: "Possibly, but for most borrowers the impact is smaller than expected. As of 2026, the standard deduction for married filers is high enough that many homeowners aren't itemizing at all, meaning they're getting no benefit from the mortgage interest deduction right now. Even for itemizers, you're saving roughly $0.22 in taxes for every $1 in interest you avoid paying, which is still a losing trade."
   - q: "Is early mortgage payoff better than investing the extra money?"
-    a: "It depends almost entirely on your mortgage rate. At rates above roughly 5.5-6%, paying down the mortgage is a conservative, guaranteed return that's hard to beat reliably. At rates below 4%, the historical case for investing instead gets stronger. There's no universal answer, and the research on optimal strategy is genuinely mixed, especially over shorter time horizons."
+    a: "It depends almost entirely on your mortgage rate. At rates above roughly 5.5-6%, paying down the mortgage is a conservative, guaranteed return that's hard to beat reliably. At rates below 4%, the historical case for investing instead gets stronger. There's no universal answer, and the research on optimal strategy is mixed, especially over shorter time horizons."
   - q: "Can my lender penalize me for paying off my mortgage early?"
     a: "On most conventional loans and government-backed loans (FHA, VA) originated in recent years, prepayment penalties are prohibited or strictly limited. However, some older loans and certain non-QM products do carry prepayment penalty clauses. Check page 3 of your Closing Disclosure under 'Loan Terms' before sending any large extra payments."
 ---
@@ -31,7 +31,7 @@ Paying off a 30-[year mortgage](/15-year-vs-30-year-mortgage-pros-and-cons/) in 
 
 You might be wondering if early payoff is even worth thinking about right now, especially with rates where they are and budgets already stretched thin. The math almost always makes sense. But the strategy has to fit your life, and there are real tradeoffs that nobody in the mortgage business is in a hurry to explain to you.
 
-Let me walk through the actual numbers, the mechanics, and the scenarios where early payoff is a no-brainer versus where it genuinely isn't.
+Let me walk through the actual numbers, the mechanics, and the scenarios where early payoff is a no-brainer versus where it isn't.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Paying one extra mortgage payment per year can cut a 30-year loan by 4-6 years on a typical balance.</li><li>On a $350,000 loan at 6.75%, early payoff can save $80,000-$110,000 in total interest over the life of the loan.</li><li>The mortgage interest tax deduction is real but often overstated, most borrowers save far less than they think.</li><li>Extra principal payments reduce your loan balance permanently, unlike extra rent payments.</li><li>High-interest debt (credit cards, personal loans) should almost always be paid first before accelerating your mortgage.</li></ul></div>
 
@@ -71,7 +71,7 @@ The deduction is worth something and should not be dismissed entirely. But since
 
 I want to be honest here, because a lot of early payoff advice treats it like an obvious, universal win. It isn't always.
 
-If you locked in a rate at or below 3.5%, paying down that mortgage is genuinely debatable. Money that goes to extra principal payments could potentially earn more in a diversified investment account over time. No one has perfect data on exactly how markets will perform over a remaining loan term, and any claim of certainty on that point should be treated with skepticism. But historically, long-term equity market returns have outpaced 3-4% mortgage rates, which means the opportunity cost of early payoff could be real.
+If you locked in a rate at or below 3.5%, paying down that mortgage is debatable. Money that goes to extra principal payments could potentially earn more in a diversified investment account over time. No one has perfect data on exactly how markets will perform over a remaining loan term, and any claim of certainty on that point should be treated with skepticism. But historically, long-term equity market returns have outpaced 3-4% mortgage rates, which means the opportunity cost of early payoff could be real.
 
 The clearer cases for skipping early payoff:
 
@@ -106,7 +106,3 @@ For example, a borrower with a $420,000 balance at 7.1% who starts adding $300 p
 ---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

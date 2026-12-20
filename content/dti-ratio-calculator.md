@@ -4,7 +4,6 @@ hide_title: true
 date: 2026-06-10
 slug: "debt-to-income-calculator"
 description: "Calculate your debt-to-income ratio in seconds. See your front-end and back-end DTI, understand what lenders look for, and learn how to improve your ratio."
-categories: ["Mortgage Basics"]
 author: "Mortgage Advisor Guide Editorial Team"
 author_slug: "editorial-team"
 image: "https://images.pexels.com/photos/5849563/pexels-photo-5849563.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
@@ -12,7 +11,7 @@ image: "https://images.pexels.com/photos/5849563/pexels-photo-5849563.jpeg?auto=
 
 Your debt-to-income ratio, or DTI, is one of the most important numbers a mortgage lender looks at. It's a simple formula: divide your total monthly debt payments by your gross monthly income. But there are actually two versions lenders care about, and they each tell a different part of your financial story.
 
-The **front-end ratio** (housing DTI) looks only at your proposed mortgage payment, principal, interest, taxes, and insurance, as a share of your income. Conventional lenders typically want this below 28%. The **back-end ratio** (total DTI) includes all your monthly debt obligations: the mortgage plus car loans, student loans, credit card minimums, and anything else. Most conventional lenders cap this at 43%, though FHA loans allow up to 57% in some cases.
+The **front-end ratio** (housing DTI) looks only at your proposed mortgage payment, principal, interest, taxes, and insurance, as a share of your income. Conventional lenders typically want this below 28%. The **back-end ratio** (total DTI) includes all your monthly debt obligations: the mortgage plus car loans, student loans, credit card minimums, and anything else. Conventional loans allow up to 50% when approved through Fannie Mae's automated underwriting, and 45% is a common ceiling for manually underwritten files.
 
 Use the calculator below to check both ratios instantly. Toggle between annual and monthly income entry, fill in your existing debts, and add your expected new mortgage payment to see exactly where you'd land.
 
@@ -22,12 +21,12 @@ Use the calculator below to check both ratios instantly. Toggle between annual a
 
 Different loan programs have different DTI limits, and your lender will look at both ratios together:
 
-| Loan Type | Front-End Max | Back-End Max |
-|-----------|---------------|--------------|
-| Conventional | 28% | 43% |
-| FHA | 31% | 57% |
-| VA | No limit | 41% (guideline) |
-| Jumbo | 28% | 43% |
+| Loan Type | Front-End Guideline | Back-End Limit |
+|-----------|---------------------|----------------|
+| Conventional | 28% (common guideline) | 45% manually underwritten; up to 50% through Fannie Mae's Desktop Underwriter |
+| FHA | 31% (manual underwriting) | 43% manual; automated approvals can go higher, to about 57% |
+| VA | No set limit | 41% guideline, with residual income weighing heavily |
+| Jumbo | Varies by lender | Often 43%, varies by lender |
 
 These are guidelines, not hard cutoffs. A borrower with a 760 credit score and six months of cash reserves might get approved above these thresholds. A borrower near the limit with a thin credit file might not.
 

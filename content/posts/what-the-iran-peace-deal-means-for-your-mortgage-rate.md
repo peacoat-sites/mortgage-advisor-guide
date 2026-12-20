@@ -75,7 +75,3 @@ June 2026 has handed buyers a narrow, potentially fleeting window. Whether it's 
 - [Mortgage Professional America, Iran deal could mean mortgage rate relief](https://www.mpamag.com/us/news/general/iran-deal-could-mean-mortgage-rate-relief-but-dont-expect-a-dramatic-drop/578914) (June 16, 2026)
 - [Lower Mortgage, Will Mortgage Rates Fall After The U.S.-Iran Agreement?](https://www.lower.com/insights/will-mortgage-rates-fall-after-the-us-iran-agreement) (June 16, 2026)
 - [HousingWire, How much will mortgage rates fall with the Iran deal and Fed week?](https://www.housingwire.com/articles/mortgage-rates-iran-fed-week/) (June 16, 2026)
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

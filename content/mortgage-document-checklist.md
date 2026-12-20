@@ -58,7 +58,7 @@ Typical lender requirements, not a guarantee of approval. Your lender's list con
 
 ## Related guides
 
-- [Mortgage Underwriting Process: What Lenders Check for Approval](/mortgage-underwriting-process/)
+- [Mortgage Underwriting Process: What Lenders Check for Approval](/what-do-mortgage-underwriters-look-for/)
 - [How Long Does Mortgage Underwriting Take: 43 Days Explained](/how-long-does-mortgage-underwriting-take/)
 - [Reading Your Closing Disclosure: What to Check Before Signing](/how-to-read-a-closing-disclosure-before-signing/)
 

@@ -41,7 +41,7 @@ With a **loan**, you're borrowing from yourself. The IRS lets you take up to $50
 
 With an **early withdrawal**, you're taking the money out permanently before age 59½. That triggers ordinary income tax on every dollar pulled, plus a 10% early withdrawal penalty on top. So if you're in the 22% federal bracket and you pull $40,000, you're looking at roughly $12,800 gone before you buy a single doorknob. Some states add their own income tax on top of that.
 
-I had a client once, Maria, who withdrew $45,000 from her 401(k) thinking she'd "worry about taxes later." Her tax bill the following April was $14,400 in federal taxes plus a $4,500 penalty. She was genuinely blindsided. The IRS doesn't give you a grace period to feel surprised.
+I had a client once, Maria, who withdrew $45,000 from her 401(k) thinking she'd "worry about taxes later." Her tax bill the following April was $14,400 in federal taxes plus a $4,500 penalty. She was blindsided. The IRS doesn't give you a grace period to feel surprised.
 
 The loan path is almost always the better option if your plan allows it. But it comes with a trap most people don't see coming.
 
@@ -72,7 +72,7 @@ These figures assume federal tax only. Add your state income tax rate for the re
 
 ## The Compound Growth You're Walking Away From
 
-This is the part of the conversation that makes me a little uncomfortable to deliver, because the math is genuinely painful.
+This is the part of the conversation that makes me a little uncomfortable to deliver, because the math is painful.
 
 Fidelity's retirement research suggests that $1 invested at 30 grows to roughly $7.61 by age 65, assuming a 7% average annual return. So when you pull $40,000 out of your retirement account in your early 30s, you're not giving up $40,000. You're giving up somewhere in the range of $304,000 in future value. That's what compound interest does over 30-plus years.
 
@@ -105,7 +105,3 @@ If you want to run your own numbers first, a solid [home affordability calculato
 ---
 
 *Photo: [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

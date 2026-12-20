@@ -27,7 +27,7 @@ faqs:
 
 A bridge loan lets you buy your next home before your current one sells. That's the whole idea. It's a short-term loan secured against the equity in your existing home, designed to "bridge" the gap between the two transactions. If you've found the house you want but haven't sold yet, a bridge loan can keep you from losing it.
 
-The catch is that bridge loans are expensive, structurally awkward, and genuinely risky if your home doesn't sell quickly. They're not a universal solution. For some buyers they're the right tool; for others they're a way to end up carrying two mortgages plus a bridge loan simultaneously while watching their savings drain.
+The catch is that bridge loans are expensive, structurally awkward, and risky if your home doesn't sell quickly. They're not a universal solution. For some buyers they're the right tool; for others they're a way to end up carrying two mortgages plus a bridge loan simultaneously while watching their savings drain.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Bridge loans typically cost 1-3% in fees plus interest rates often 1.5-3 percentage points above a standard mortgage rate.</li><li>Most bridge loans run 6-12 months; some lenders allow up to 24 months.</li><li>You'll generally need at least 20% equity in your current home to qualify.</li><li>If your home doesn't sell within the term, you may face forced liquidation or costly extensions.</li><li>Alternatives like home equity lines of credit (HELOCs) or contingency offers are usually cheaper if your timeline allows.</li></ul></div>
 
@@ -60,7 +60,7 @@ Bridge loans are not cheap. That's not a complaint, just a fact worth pricing ou
 
 Bridge loans make the most sense in a few specific situations. You're in a hot market where sellers won't accept contingency offers. Your current home has significant equity. You have strong credit and income to carry multiple payments for a few months. And you have confidence, based on actual comparable sales data, that your home will sell quickly.
 
-They're genuinely risky for buyers who: have thin equity in their existing home, are in a slow or softening market, have income that's already stretched covering one mortgage, or whose current home has deferred maintenance that could suppress the sale price or delay closing.
+They're risky for buyers who: have thin equity in their existing home, are in a slow or softening market, have income that's already stretched covering one mortgage, or whose current home has deferred maintenance that could suppress the sale price or delay closing.
 
 The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) is blunt about short-term lending costs: fees and rates that look manageable month-to-month can compound into serious problems if the original timeline stretches. A bridge loan that was supposed to last four months becomes a ten-month problem if the market softens, and "I didn't expect this" is not a defense when you're in default.
 
@@ -106,7 +106,3 @@ Renting your current home for a period is worth modeling too, particularly if yo
 ---
 
 *Photo: [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

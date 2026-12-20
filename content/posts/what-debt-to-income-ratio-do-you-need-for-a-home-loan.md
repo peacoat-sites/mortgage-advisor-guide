@@ -18,7 +18,7 @@ faqs:
  - q: "Is there a minimum DTI that lenders require?"
    a: "No. There's no floor on DTI. A lower DTI is always better from a qualification standpoint. Some borrowers assume having almost no debt is somehow suspicious. It isn't."
  - q: "Where can I learn more about the overall home buying process, not just DTI?"
-   a: "Freddie Mac's home buying resources at myhome.freddiemac.com are genuinely solid and unbiased. For borrowers who want to do a deeper dive into the financial mechanics of mortgages, books like The Mortgage Encyclopedia by Jack Guttentag give you the technical foundation without the sales pitch. (This site may earn a commission on book purchases through affiliate links.)"
+   a: "Freddie Mac's home buying resources at myhome.freddiemac.com are solid and unbiased. For borrowers who want to do a deeper dive into the financial mechanics of mortgages, books like The Mortgage Encyclopedia by Jack Guttentag give you the technical foundation without the sales pitch. (This site may earn a commission on book purchases through affiliate links.)"
 author: "Mortgage Advisor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -51,7 +51,7 @@ The math itself is simple. Add all monthly minimum debt payments plus your estim
 | USDA | ~41% | ~29% | Compensating factors may apply |
 | Jumbo | 43% or below (many prefer 38-40%) | Not specified | Portfolio lender standards; less flexibility with larger loan amounts |
 
-I want to push back on the oversimplified "keep your DTI under 43%" advice everywhere. That number's got real roots, but it's not the whole story.
+The oversimplified "keep your DTI under 43%" advice found everywhere deserves some pushback. That number has real roots, but it is not the whole story.
 
 **Conventional loans (Fannie Mae/Freddie Mac):** The standard guideline is a 45% back-end DTI maximum. Fannie Mae's automated underwriting system, Desktop Underwriter, can approve loans up to 50% DTI if other factors check out, such as significant cash reserves, a large down payment, or a credit score above 760. These approvals are rare, and the terms may not be as favorable.
 
@@ -67,7 +67,7 @@ I want to push back on the oversimplified "keep your DTI under 43%" advice every
 
 The 43% figure has real regulatory roots. Under the Dodd-Frank Act, lenders originating "Qualified Mortgages" got certain legal protections from borrower lawsuits. One of the original QM requirements was a maximum 43% DTI. The Consumer Financial Protection Bureau later updated those rules, but 43% stayed stuck in public consciousness as *the* threshold.
 
-What struck me looking into this closer is that 43% was always meant to define a safe harbor for lenders, not the outer limit of what's possible. Those two things get mixed up constantly. A loan can exceed 43% DTI and still be originated and sold to investors. It just means the lender accepted more risk.
+Looking into this more closely, 43% was always meant to define a safe harbor for lenders, not the outer limit of what's possible. Those two things get mixed up constantly. A loan can exceed 43% DTI and still be originated and sold to investors. It just means the lender accepted more risk.
 
 The practical takeaway: 43% isn't a hard wall. It's more like a speed limit with occasional enforcement. What shifts above 43% is your pool of willing lenders shrinks, your rate options narrow, and scrutiny on your file increases significantly.
 
@@ -112,7 +112,7 @@ Minimal payment shock helps too. If your proposed mortgage payment isn't wildly 
 
 Stable employment history in the same field for two-plus years signals your income is reliable. Job-hopping or a recent career shift can turn a borderline DTI into a rejection.
 
-If you're unclear how to position your file or want someone to walk through your specific numbers, [HUD-approved housing counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) offer free guidance and are genuinely useful for pre-application planning, not just for borrowers in distress.
+If you're unclear how to position your file or want someone to walk through your specific numbers, [HUD-approved housing counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) offer free guidance and are useful for pre-application planning, not just for borrowers in distress.
 
 ---
 
@@ -125,7 +125,3 @@ The honest truth about DTI is that it's more flexible than most people expect an
 - [HUD, FHA Loan Requirements](https://www.hud.gov/buying/loans), Covers FHA DTI thresholds and qualifying factors
 
 *Photo: [www.kaboompics.com](https://www.pexels.com/@karola-g) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

@@ -1,128 +1,152 @@
 ---
-title: "Best Mortgage Lenders for First Time Home Buyers"
+title: "How First-Time Buyers Can Compare Mortgage Lenders"
 date: 2026-06-02T12:54:08.807772+00:00
 draft: false
-description: "Discover the best mortgage lenders for first time home buyers in 2026. Compare rates, loan options, and lender benefits to find your perfect home loan today."
+description: "Learn how to compare mortgage lenders as a first-time buyer: lender types, Loan Estimate line items, loan programs, DTI, and red flags to watch for."
 image: "/img/heroes/8292854.jpg"
 categories: ["Rates"]
 tags: ["first-time buyers", "mortgage rates"]
 slug: "best-mortgage-lenders-for-first-time-home-buyers"
 affiliate_disclosure: true
-faqs:
- - q: "How does my credit score affect which lenders I should approach?"
-   a: "Your credit score determines which loan products you're eligible for and significantly impacts your interest rate. Generally speaking, a score above 740 gives you access to the best conventional loan rates. Between 670 and 739, you're still in solid territory for conventional products. Below 620, FHA becomes the more practical path for most buyers, and you'll want to look specifically at lenders with experience in FHA underwriting. What most people don't realize is that lenders add their own overlays on top of program minimums. An FHA loan technically allows a 580 score, but many lenders set t"
- - q: "Should I get pre-qualified or pre-approved, and does it matter which lender I use for that?"
-   a: "Pre-qualification is a soft estimate based on self-reported information. Pre-approval involves a hard credit pull and documented income and asset verification. In competitive markets, sellers increasingly expect a pre-approval, not a pre-qualification. Here's what matters: your pre-approval from one lender doesn't obligate you to use that lender at closing. You can get pre-approved, then continue shopping, and choose a different lender before you lock your rate. Some buyers use their first pre-approval simply to understand what they qualify for, then shop lenders more deliberately once they're"
- - q: "What's the difference between a rate and an APR, and which one should I focus on?"
-   a: "The interest rate is the cost of borrowing the principal, expressed as a percentage. The APR (annual percentage rate) is the rate plus most fees associated with the loan, also expressed as a percentage. Because it captures more of the true cost, the APR is typically the better number to use when comparing two loans with the same term. The caveat: APR is most meaningful when comparing loans you plan to hold for their full term. If you plan to sell or refinance within five to seven years, the actual upfront costs matter more than the long-run APR spread."
- - q: "Is it better to use a local lender or a large national lender?"
-   a: "Neither is universally better. Local lenders and community banks often have deeper knowledge of state and local assistance programs, stronger relationships with local appraisers and title companies, and more flexibility in underwriting for buyers with unusual financial situations. National lenders and online lenders often offer faster processing, more competitive pricing through scale, and a smoother digital experience. My honest advice: get at least one quote from a local lender or credit union and at least one from a larger lender or broker. Let the Loan Estimates do the talking."
- - q: "What if I have student loan debt? Will it disqualify me?"
-   a: "Student loans don't automatically disqualify you, but they affect your debt-to-income (DTI) ratio, which lenders use to determine how much mortgage you can carry. DTI is calculated by dividing your total monthly debt payments (including the proposed mortgage) by your gross monthly income. Conventional loans typically allow a maximum DTI of 45 to 50%. FHA loans can go up to 57% in some cases. What matters is how your servicer reports your monthly payment. If your loans are in deferment or on an income-driven plan, different loan programs calculate the payment differently. Ask your lender specif"
 author: "Mortgage Advisor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+faqs:
+ - q: "How many lenders should a first-time buyer get quotes from?"
+   a: "At least three. Request a Loan Estimate from each on the same day, for the same loan type and term, so the numbers can be compared directly."
+ - q: "Does shopping around for a mortgage hurt my credit score?"
+   a: "Scoring models generally treat multiple mortgage inquiries within a short window as a single inquiry. The window is commonly cited as up to 45 days, though it varies by scoring model, so keep your quote requests close together."
+ - q: "Do I need 20% down to buy a home?"
+   a: "No. FHA loans allow as little as 3.5% down with a 580 credit score, HomeReady and Home Possible allow as little as 3% down, and VA and USDA loans can require no down payment for eligible borrowers. Putting less than 20% down on a conventional loan usually means paying private mortgage insurance."
+ - q: "What debt-to-income ratio do lenders allow?"
+   a: "Fannie Mae allows up to 50% total DTI through Desktop Underwriter, and 45% is a common ceiling for manually underwritten loans. Individual lenders may set stricter limits."
+ - q: "Is a credit union, bank, online lender, or broker best for a first-time buyer?"
+   a: "No single type wins for everyone. Credit unions can offer lower fees, online lenders offer speed and transparency, banks may reward existing customers, and brokers can shop several wholesale lenders for you. Compare Loan Estimates across types."
+ - q: "What is the difference between interest rate and APR?"
+   a: "The interest rate is the cost of borrowing the principal. The APR also folds in certain lender fees and costs, which makes it more useful for comparing offers that have different fee structures."
+lastmod: 2026-12-20T12:00:00Z
 ---
-You've found the house. The offer got accepted. And now your loan officer is rattling off terms like "LTV ratio," "PMI," "points," and "DTI" like you've been in the mortgage business for twenty years. Meanwhile, you're nodding along and quietly panicking, wondering if you're about to sign the most expensive document of your life without really understanding it. A common mistake among first-time buyers is walking into the lender selection process completely unprepared, then settling for the first pre-approval letter they receive without understanding what other options look like.
+You've found the house and the offer was accepted. Now the loan officer is using terms like LTV, PMI, points, and DTI as if they were everyday vocabulary. A common mistake among first-time buyers is accepting the first pre-approval letter that arrives without seeing what other lenders would offer.
 
-Choosing the right mortgage lender as a first-time buyer in 2025 and heading into 2026 is more consequential than ever. Rates have been volatile. Down payment assistance programs have multiplied. The range of lenders competing for your business, traditional banks, credit unions, online-only operations, broker networks, has never been wider. That's good news in theory. In practice, more options with more fine print means more ways to end up in the wrong loan.
+This article does not rank or recommend specific lenders. The right choice depends on your credit profile, income type, down payment, and the state where you are buying, and any fixed "best lenders" list can go stale quickly. What it does provide is a framework for comparing lenders the way an underwriter would: what to look for, how the lender types differ, how to read a Loan Estimate, and which warning signs to take seriously.
 
-Before going any further, note that this article won't recommend a specific lender, because the right lender genuinely depends on credit profile, income type, down payment size, and the state where the purchase is happening. What it will do is give readers a framework to evaluate lenders the way an underwriter would, so they can walk into that conversation on equal footing.
+## Why Lender Choice Matters Right Now
 
-## What Actually Makes a Lender "Good" for First-Time Buyers
+Borrowing costs are elevated. Freddie Mac's Primary Mortgage Market Survey put the average 30-year fixed rate at 7.15% on December 17, 2026. The Federal Reserve raised the federal funds target range by 0.25 point to 4.00%-4.25% on December 9, 2026, by a 12-0 vote. It was the Fed's second hike of 2026, after September, and the median FOMC projection points to further increases in 2027 (a median end-2027 rate of about 4.6%).
 
-**"You need 20% down to get approved"**: Most first-time buyers think they're locked out without a substantial down payment. But that's outdated. In 2025, the average down payment for first-time buyers was just 6%, according to the National Association of Realtors. FHA loans require as little as 3.5% down, while VA and USDA loans require zero down for eligible borrowers. Even conventional loans, the strictest option, now regularly approve buyers with 5-10% down. The real trade-off isn't approval; it's PMI (private mortgage insurance). Yes, you'll pay extra monthly, but building equity faster often outweighs that cost, especially in appreciating markets.
+Mortgage rates do not move one-for-one with the federal funds rate, but the direction of policy is a reminder that small differences in rate and fees matter. On a loan this size, a modest gap between two offers can add up to thousands of dollars over the time you hold the mortgage.
 
-Most "best lenders" lists rank companies by star ratings or application speed. Those things matter. They're not what separates a good lending experience from a painful one for a first-time buyer specifically.
+## What Makes a Lender a Good Fit for a First-Time Buyer
 
-What you actually need is a lender with loan products designed for borrowers with limited down payment savings, flexible credit requirements, and ideally, someone on staff who will explain the process without making you feel stupid for asking.
+Most "best lender" lists rank companies by star ratings or application speed. Those matter, but they do not separate a good experience from a painful one for someone buying for the first time. Look at these factors instead.
 
-A few concrete things to look for:
+**Low down payment programs.** Many first-time buyers assume they need 20% down. They do not. FHA loans require as little as 3.5% down with a credit score of 580. Conventional loans through Fannie Mae's HomeReady or Freddie Mac's Home Possible allow as little as 3% down, with income-based eligibility. Even standard conventional loans are often available with 5% to 10% down. The trade-off is not approval but cost: with less than 20% down on a conventional loan, you will pay private mortgage insurance (PMI). Not every lender offers every program, and some offer them only in certain states.
 
-**Low down payment programs.** Many first-time buyers assume they need 20% down. You don't. FHA loans require as little as 3.5% down with a credit score of 580. Conventional loans through Fannie Mae's HomeReady or Freddie Mac's Home Possible programs allow as little as 3% down with income-based eligibility. Not every lender offers all of these, and some offer them only in certain states.
+**Access to down payment assistance (DPA).** Many state, county, and city programs offer grants or second mortgages to help with down payments and closing costs. Loan officers do not always bring them up. A lender that works regularly with your local housing finance agency can connect you to money you might not know exists. The [Consumer Financial Protection Bureau's homebuying resource center](https://www.consumerfinance.gov/owning-a-home/) is a solid starting point for seeing what assistance may be available.
 
-**Down payment assistance (DPA) program access.** This is the piece most loan officers gloss over, and it drives me a little crazy. Thousands of state, county, and city programs exist that offer grants or second mortgages to cover down payment and closing costs for first-time buyers. A lender who's plugged into your local housing finance agency can connect you to money you didn't know existed. The [Consumer Financial Protection Bureau's homebuying resource center](https://www.consumerfinance.gov/owning-a-home/) has a solid starting point for understanding what assistance may be available to you.
+**Communication you can rely on.** Ask early who your point of contact will be after you submit an application. If the answer is a processing team, find out how to reach them and how quickly they respond. Loan timelines are unforgiving, and a lender that goes quiet during underwriting can put your rate lock or closing date at risk.
 
-**Communication that doesn't require a law degree.** Ask early: who will be my point of contact after I submit my application? If the answer is "a processing team," find out how you'll reach them and how fast they respond. Loan timelines are unforgiving. A lender who goes dark during underwriting can cost you your rate lock or your closing date.
+**Flexibility on credit and income.** Some lenders add their own requirements on top of agency minimums. Ask whether the lender has overlays on credit score, debt-to-income ratio, or self-employment income.
 
-## The Main Types of Lenders and What They're Each Good At
+## Debt-to-Income Ratio: How Lenders Measure Affordability
+
+Debt-to-income (DTI) ratio compares your monthly debt payments, including the proposed mortgage payment, to your gross monthly income. Limits differ by lender and loan type, but two reference points are useful for conventional loans:
+
+- Fannie Mae allows up to 50% total DTI through Desktop Underwriter, its automated system.
+- 45% is a common ceiling for manually underwritten loans.
+
+A lender may set a lower limit than the agency maximum. If your DTI is near the upper range, ask each lender what limit it applies before you spend money on an appraisal.
+
+## The Main Types of Lenders
 
 | Lender Type | Best For | Key Advantage | Main Trade-off |
 | --- | --- | --- | --- |
-| Big National Banks | Existing customers, bundled accounts | Loyalty discounts, brand recognition | Stricter underwriting overlays, less flexibility for thin credit |
-| Credit Unions | Members seeking competitive rates | Lower fees, more flexibility, portfolio holding | Limited to members, fewer locations |
-| Online/Direct Lenders | Tech-comfortable buyers | Faster process, transparent fees, easy comparison | Less in-person support, self-directed experience |
+| Big national banks | Existing customers, bundled accounts | Loyalty discounts, brand recognition | Stricter underwriting overlays, less flexibility for thin credit |
+| Credit unions | Members seeking competitive rates | Lower fees, more flexibility, portfolio lending | Membership required, fewer locations |
+| Online/direct lenders | Tech-comfortable buyers | Faster process, transparent fees, easy comparison | Less in-person support, self-directed experience |
+| Mortgage brokers | Complicated credit or non-W2 income | Access to many wholesale lenders and products | Compensation structure needs to be understood |
 
-The industry has four main lanes, and each has real trade-offs.
+**Big national banks** offer brand recognition and the ability to bundle a mortgage with existing accounts. Some give rate discounts to customers with checking or investment accounts. The downside is that they may apply underwriting overlays, meaning requirements beyond what Fannie Mae, Freddie Mac, or the FHA actually require. First-time buyers with thin credit files or non-traditional income can find them inflexible.
 
-**Big national banks** often have brand recognition and the ability to bundle your mortgage with existing accounts. Some offer loyalty discounts on rates if you've got a checking or investment account with them. The downside: they tend to have stricter underwriting overlays, meaning they sometimes add requirements on top of what Fannie, Freddie, or the FHA actually requires. First-time buyers with thin credit files or non-traditional income can find them inflexible.
+**Credit unions** are often underrated. Because they are member-owned, they sometimes offer lower rates and fees, and they often keep loans in their own portfolio rather than selling them on the secondary market, which can mean more flexibility. If you already belong to one, get a quote there.
 
-**Credit unions** are consistently underrated in this conversation. Because they're member-owned and not profit-driven in the same way, they sometimes offer more competitive rates and lower fees. They often hold loans in their own portfolio rather than selling them on the secondary market. That means more flexibility. If you're already a member of a credit union, get a quote there. Many people are surprised.
+**Online and direct lenders** typically offer a faster application, more transparent fee structures, and easy rate comparison. The trade-off is less in-person hand-holding, which tends to matter more for a first purchase than for a repeat refinance. If you are comfortable with technology and understand the basics, an online lender can work well. If you expect to have questions at every step, the experience may feel more frustrating than efficient.
 
-**Online and direct lenders** have changed the mortgage industry significantly. The application process is faster. The fee structures are often more transparent. Rate comparison is easier. The trade-off is that you won't get in-person hand-holding, which matters more for first-time buyers than for someone refinancing their third property. If you're comfortable with technology and already have a handle on the basics, an online lender can be an excellent option. If this is your first time and you have questions at every step, you may find the experience more frustrating than efficient.
-
-**Mortgage brokers** don't lend money directly. They shop your application across a network of wholesale lenders and bring you offers. A good broker can be extraordinarily valuable for a first-time buyer, especially one with credit complications or a non-W2 income situation. They have access to products that retail lenders don't advertise. The caveat: brokers are paid by lenders through yield spread premiums, so you want to understand how your broker is being compensated and whether that creates any conflict of interest.
+**Mortgage brokers** do not lend money directly. They shop your application across a network of wholesale lenders and bring back offers. A good broker can be valuable for buyers with credit complications or non-W2 income, because they can access products that retail lenders do not advertise. Ask how the broker is paid (by you, by the lender, or both) and get that in writing, so you can judge whether the compensation creates a conflict of interest.
 
 ## How to Compare Lenders Without Getting Overwhelmed
 
-The right way to shop for a mortgage is to get Loan Estimates from at least three lenders within a 45-day window. Credit bureaus treat multiple mortgage inquiries within that window as a single hard pull, so your credit score won't be penalized for shopping around. This is one of those things the [Federal Housing Finance Agency](https://www.fhfa.gov/) actively encourages, and the rule is simple: do not stop at one quote. Ask each lender for a Loan Estimate on the same day, for the same loan type and term, so the numbers line up.
+Get Loan Estimates from at least three lenders. Scoring models generally treat multiple mortgage inquiries made within a short window as a single inquiry, commonly cited as up to 45 days depending on the model, so shopping should not meaningfully hurt your score. Do not stop at one quote. Request each Loan Estimate on the same day, for the same loan type and term, so the numbers line up.
 
-When you receive Loan Estimates, compare them on these specific line items:
+Compare the Loan Estimates on these line items:
 
 | Item to Compare | What to Look For |
 |---|---|
-| Interest rate | Lower is better, but look at it alongside the APR |
-| APR (Annual Percentage Rate) | Includes fees; a truer picture of total cost |
-| Origination charges (Section A) | The lender's direct fee to you |
+| Interest rate | Lower is better, but read it alongside the APR |
+| APR (Annual Percentage Rate) | Includes certain fees, so it gives a truer picture of total cost |
+| Origination charges (Section A) | The lender's direct fees to you |
 | Points paid | Are you buying down the rate? Is it worth it? |
-| Estimated cash to close | The real number you need at the table |
-| Monthly payment | Principal, interest, taxes, insurance, PMI if applicable |
-| Loan type and term | Make sure you're comparing the same product across lenders |
+| Estimated cash to close | The real amount you need at the table |
+| Monthly payment | Principal, interest, taxes, insurance, and PMI if applicable |
+| Loan type and term | Confirm you are comparing the same product across lenders |
 
-The APR is your best tool for an apples-to-apples comparison when rates are similar. A lender offering 6.75% with $4,000 in origination fees may be more expensive over time than a lender at 6.875% with $1,200 in fees, depending on how long you plan to stay in the home.
+The APR is a useful tool for apples-to-apples comparison, especially when rates are similar. For illustration, a lender offering 6.75% with $4,000 in origination fees may cost more over time than one offering 6.875% with $1,200 in fees, depending on how long you keep the loan.
 
-One practical step: if you're not sure how long you plan to hold the mortgage, use a break-even calculator to determine whether paying points makes sense. Many free mortgage calculators on Amazon-affiliated financial books and planners, like those in the *Nolo Guide to Buying Your First Home* series, walk through exactly this math. *(Note: as an Amazon affiliate, this site may earn a commission on qualifying purchases.)*
+That is the point of a break-even calculation. Divide the extra upfront cost (fees or points) by the monthly savings from the lower rate. The result is the number of months before the lower rate pays for itself. If you may sell or refinance before then, paying more upfront does not make sense.
 
-## First-Time Buyer Loan Programs Worth Knowing in 2026
+## Loan Programs Worth Knowing
 
-The range of loan programs available to first-time buyers has expanded considerably over the past five years, and understanding what's out there puts you in a stronger position in every lender conversation.
+Knowing what programs exist puts you in a stronger position in every lender conversation.
 
-**FHA Loans** remain the most widely used first-time buyer product. They accept credit scores as low as 500 (with 10% down) or 580 (with 3.5% down), and they're more forgiving of recent credit events. The catch that nobody loves talking about: FHA loans now carry mortgage insurance premiums for the life of the loan in most cases, not just until you reach 20% equity. That's a meaningful long-term cost that loan officers sometimes fail to emphasize.
+**FHA loans** are among the most widely used first-time buyer products. They accept credit scores as low as 500 (with 10% down) or 580 (with 3.5% down) and are more forgiving of recent credit events. The cost many buyers overlook: with less than 10% down, FHA mortgage insurance premiums generally last for the life of the loan, not just until you reach 20% equity. That is a meaningful long-term cost, and a refinance into a conventional loan is the usual way out once you have built enough equity.
 
-**Conventional 97 and HomeReady/Home Possible** are worth serious attention if your credit is in the mid-600s or above. You can put 3% down and, critically, cancel PMI once you reach 20% equity, something you can't easily do with an FHA loan. HomeReady is Fannie Mae's product and has income limits; Home Possible is Freddie Mac's equivalent. Both allow non-borrower household income to be considered for qualification purposes, which can be a significant advantage for buyers in multi-generational households.
+**Conventional 97 and HomeReady/Home Possible** deserve attention if your credit is in the mid-600s or above. You can put 3% down, and unlike FHA mortgage insurance, PMI on a conventional loan can be removed once you build enough equity. HomeReady is Fannie Mae's product and has income limits. Home Possible is Freddie Mac's equivalent. Both allow income from non-borrower household members to be considered in some cases, which can help multi-generational households.
 
-**USDA Loans** are genuinely overlooked. If you're buying in a rural or suburban area (the USDA's definition of "rural" is broader than you'd expect), you may qualify for a zero-down-payment loan with competitive rates. Income limits apply, but many moderate-income buyers qualify.
+**USDA loans** are often overlooked. If you are buying in an eligible rural or suburban area (USDA's definition of rural is broader than many expect), you may qualify for a zero-down loan. Income limits apply, but many moderate-income buyers qualify.
 
-**VA Loans:** If you're an eligible veteran or active-duty service member, are the best mortgage product available to first-time buyers. Period. No down payment. No PMI. Competitive rates. No income limit. If you're eligible and you're not using this program, talk to a VA-approved lender before you do anything else.
+**VA loans** are available to eligible veterans and service members and combine no down payment, no monthly mortgage insurance, and competitive rates, with no income limit. A VA funding fee generally applies, though some borrowers are exempt. If you are eligible, talk to a VA-approved lender early.
 
-**State and local first-time buyer programs** are the wild card that can dramatically reduce your out-of-pocket costs. These vary dramatically by location. Your state's housing finance agency is the starting point, and a lender experienced with your specific market should be able to tell you exactly which programs you qualify for.
+**State and local first-time buyer programs** can sharply reduce out-of-pocket costs. They vary widely by location. Your state housing finance agency is the starting point, and a lender experienced in your market should be able to tell you which programs you qualify for.
 
-## Red Flags to Watch For When Evaluating Lenders
+**Loan size.** For 2027, the FHFA conforming loan limit is $855,400 for one-unit homes in most areas, with a high-cost ceiling of $1,283,100. Loans above the limit for your county are jumbo loans, which come with different underwriting standards and pricing.
 
-Not every lender with a polished website and good Trustpilot reviews is the right fit. Reviews and branding tell you little about how a lender handles fees, timelines, and first-time buyer questions, so here are the patterns to watch for.
+## Tax Considerations Before You Decide How Much to Borrow
 
-**Vague fee disclosure early in the process.** A reputable lender should be able to give you a good-faith estimate of closing costs before you formally apply. If they dodge that question or tell you "it depends" without explaining on what, that's a problem.
+Mortgage interest is deductible only if you itemize. For tax year 2026, the standard deduction is $16,100 for single filers and married filing separately, $24,150 for head of household, and $32,200 for married filing jointly (up from $15,750 and $31,500 for single and joint filers in 2025). If your total itemized deductions, including mortgage interest, do not exceed those amounts, the mortgage interest deduction may provide no added benefit.
 
-**Pressure to decide quickly.** Rate locks have deadlines, yes, but a lender who creates urgency to stop you from shopping around isn't acting in your interest. You have a right to get multiple quotes. Don't let anyone rush you out of that.
+For loans taken out after December 15, 2017, the deduction applies to interest on up to $750,000 of mortgage debt ($375,000 for married filing separately). The One Big Beautiful Bill Act (2025) made that limit permanent. The cap on the state and local tax (SALT) deduction is $40,000 for 2025 and $40,400 for 2026, phased down for incomes above $500,000 ($505,000 in 2026). Property taxes fall under that cap.
 
-**Downplaying the total cost of PMI.** If you're putting less than 20% down on a conventional loan, you'll pay PMI. That cost should be clearly shown in your Loan Estimate. If a lender is marketing a low rate without prominently disclosing PMI, ask them to add it to your monthly payment breakdown.
+## Red Flags to Watch For
 
-**Unfamiliarity with local assistance programs.** If you ask a lender about down payment assistance in your area and they have no idea what programs exist, that's a signal they may not specialize in first-time buyer transactions. You can lose thousands of dollars in grant money simply by working with the wrong lender.
+A polished website and good online reviews tell you little about how a lender handles fees, timelines, and first-time buyer questions. Watch for these patterns instead.
 
----
+**Vague fee disclosure early on.** A reputable lender should be able to give you an estimate of closing costs before you formally apply. If they dodge the question or say "it depends" without explaining on what, treat that as a warning.
 
-The mortgage process was designed by and for people who do it every day. You do it once, maybe twice in a lifetime. That information asymmetry is real, and it costs people money when they don't know what questions to ask. The best thing you can do right now, before you ever sit down with a loan officer, is get comfortable with the terminology, understand what loan programs you might qualify for, and commit to getting at least three Loan Estimates. A good lender will welcome your informed questions. A great lender will answer them without being asked. That difference alone tells you a lot about who you're about to trust with the biggest financial decision of your life. Always consider consulting with a HUD-approved housing counselor or independent financial advisor before committing to any loan product.
+**Pressure to decide quickly.** Rate locks do have deadlines, but a lender that manufactures urgency to keep you from shopping is not acting in your interest. You are entitled to multiple quotes.
+
+**Downplaying the cost of PMI.** With less than 20% down on a conventional loan, PMI will apply. It should appear clearly on your Loan Estimate. If a lender advertises a low rate without prominently showing PMI, ask for it to be added to the monthly payment breakdown.
+
+**Unfamiliarity with local assistance programs.** If you ask about down payment assistance in your area and the lender has no idea what exists, it may not specialize in first-time buyer transactions. Working with the wrong lender can mean missing grant money.
+
+## A Practical Checklist
+
+1. Check your credit reports and understand your DTI before talking to lenders.
+2. Identify the loan programs you might qualify for (FHA, conventional low-down-payment, USDA, VA) and any local DPA.
+3. Request Loan Estimates from at least three lenders of different types, on the same day, for the same loan.
+4. Compare rate, APR, origination charges, points, PMI, and cash to close line by line.
+5. Ask each lender how quickly they respond and who your contact will be.
+6. Consider speaking with a HUD-approved housing counselor if the numbers or terms are unclear.
+
+The mortgage process is built around people who handle it every day, while most buyers do it once or twice. That information gap is real, and it costs money when buyers do not know what to ask. Coming in with a framework, three Loan Estimates, and clear questions narrows it.
 
 ## Sources & References
 
 - [CFPB, Buying a House](https://www.consumerfinance.gov/owning-a-home/), Federal guide to mortgage shopping and lender comparison
 - [HUD, First-Time Homebuyer Resources](https://www.hud.gov/topics/buying_a_home), Official info on FHA loans and down payment assistance
 - [Fannie Mae, HomeReady Program](https://www.fanniemae.com/homeready), Details on low-down-payment conventional loan options
+- [Federal Housing Finance Agency](https://www.fhfa.gov/), Conforming loan limits and housing finance information
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
 
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
+*Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

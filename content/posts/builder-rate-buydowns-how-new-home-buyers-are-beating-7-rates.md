@@ -65,7 +65,7 @@ Check your debt-to-income ratio before you get attached to a specific home. Most
 
 Get everything in writing. The rate, the buydown structure, which lender it applies to, and what happens to the incentive if you close 60 days late. Builder sales reps are helpful but they work for the builder. Ask every question twice, and get the answers in the purchase contract, not in a text message.
 
-The rate environment is genuinely difficult right now, and builder buydowns are one of the few real tools available to bring monthly payments down without pretending rates are something they aren't. The deals are real. The risks are also real. Go in with both eyes open, run the numbers at the year-three rate, and talk to a HUD-approved housing counselor or independent mortgage professional before committing.
+The rate environment is difficult right now, and builder buydowns are one of the few real tools available to bring monthly payments down without pretending rates are something they aren't. The deals are real. The risks are also real. Go in with both eyes open, run the numbers at the year-three rate, and talk to a HUD-approved housing counselor or independent mortgage professional before committing.
 
 ## Sources
 - [Homebuilder confidence sinks to a 14-year low as buyers hibernate](https://www.housingwire.com/articles/homebuilder-confidence-november-2026/) (November 17, 2026)
@@ -76,7 +76,3 @@ The rate environment is genuinely difficult right now, and builder buydowns are 
 - [Builders Use Mortgage Rate Buydowns as New-Home Prices Hold](https://wrenews.com/builders-mortgage-rate-discounts-new-home-prices-q3-2026/) (November 17, 2026)
 
 *Photo: [Ryan  Stephens](https://www.pexels.com/@rstephens) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

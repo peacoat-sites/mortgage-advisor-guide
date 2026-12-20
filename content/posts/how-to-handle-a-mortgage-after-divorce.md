@@ -107,7 +107,3 @@ If you're shopping lenders (which you should be, always), get loan estimates fro
 ---
 
 *Photo: [Alena Darmel](https://www.pexels.com/@a-darmel) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

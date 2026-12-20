@@ -1,7 +1,7 @@
 ---
-title: "Mortgage Payment Calculator 2026,  Estimate Your Monthly Payment"
+title: "Mortgage Payment Calculator: Your Full Monthly Payment"
 hide_title: true
-description: "Calculate your exact monthly mortgage payment including principal, interest, taxes, and insurance. Instantly compare 15-year vs 30-year terms."
+description: "Estimate your full monthly mortgage payment with taxes, insurance, PMI and HOA dues, compare 15- and 30-year terms, and see what extra payments save."
 date: 2026-05-21
 layout: "page"
 author: "Mortgage Advisor Guide Editorial Team"
@@ -10,41 +10,23 @@ author_title: "Editorial team"
 ---
 ## Mortgage Payment Calculator
 
-Calculate your complete monthly mortgage payment,  including taxes and insurance,  in seconds.
+Enter the loan amount and rate to get principal and interest, then add your property tax bill, insurance quote, PMI and HOA dues to see the full payment a lender will count.
 
 {{< mortgage-calculator >}}
 
-*Rates are estimates. Contact a licensed mortgage professional for a personalized quote.*
+## What goes into a monthly mortgage payment
 
-## How this calculator works
+Most lenders quote principal and interest, but the payment you make each month usually includes more. Property tax and homeowners insurance are often collected monthly into an escrow account. Private mortgage insurance applies to most conventional loans with less than 20% down, and HOA dues apply in many condos and planned communities. Lenders count all of these when they check your debt-to-income ratio.
 
-The calculator estimates a fixed-rate loan with equal monthly payments. It converts the annual interest rate to a monthly rate by dividing by 100 and then by 12. It converts the term in years to a number of monthly payments by multiplying by 12. The standard payment is then:
+- **Property tax:** use the seller's current bill or your county's rate. See [property tax by state](/property-tax-by-state/) for typical rates.
+- **Homeowners insurance:** get a quote before you apply; lenders require proof of coverage at closing.
+- **PMI:** your Loan Estimate shows the monthly amount. It can usually be removed once you reach 20% equity. See [how PMI works](/pmi-explained-mortgage/).
+- **HOA dues:** listed in the property listing or HOA documents.
 
-payment = loan amount × monthly rate ÷ (1 − (1 + monthly rate)^−payments)
+## How the numbers are calculated
 
-If the rate is 0, the payment is the loan amount divided by the number of payments.
+The principal and interest figure uses the standard fixed-rate formula: payment = loan amount × monthly rate ÷ (1 − (1 + monthly rate)^−number of payments). Tax and insurance are divided by 12 and added, along with PMI and HOA dues. Extra principal is applied every month from the first payment, which shortens the loan and cuts total interest. The 15-year vs 30-year table uses the latest weekly Freddie Mac averages for each term, so treat it as a comparison of shape, not a quote.
 
-To build the schedule, the script steps through the loan one month at a time. Each month, interest is the current balance times the monthly rate. The rest of the payment, which is the standard payment plus any extra amount, reduces the balance. The loop stops when the balance falls to 50 cents or less. It runs twice, once with no extra payment and once with the extra payment entered. The first run drives the "Standard schedule" line and the savings comparison. The second drives total interest, total of payments, the payoff date, and the solid chart line.
+## Limits
 
-## What the inputs mean
-
-- **Loan amount:** the amount borrowed, not the home price. It starts at 350000. If it is blank or zero, the results stop updating.
-- **Interest rate:** the annual rate in percent. It starts at 6.5, accepts steps of 0.01, and the field allows up to 25. A blank rate is treated as 0.
-- **Loan term:** a dropdown with 30, 20, 15, and 10 years. If no valid value is read, the script falls back to 30.
-- **Extra monthly payment:** an optional amount added to every payment. It starts at 0 and moves in steps of 25.
-
-The "Monthly payment" card always shows the standard payment without the extra amount. The interest, total, and payoff figures include the extra amount.
-
-## Assumptions and limits
-
-The calculation covers principal and interest only. Property tax, homeowners insurance, PMI, HOA dues, closing costs, and lender fees are not included, even though the introduction above the tool mentions taxes and insurance. The monthly payment shown will therefore be lower than a full housing payment.
-
-The rate is treated as fixed for the whole term, so adjustable rates are not modeled. The extra payment is applied in every month from the first, and the tool has no option for one-time lump sums or extra amounts that change over time. The payoff date is simply today's date plus the number of months needed, so it does not reflect a real first-payment date. Amounts are rounded to whole dollars for display. The amortization table shows one row per year, with the principal paid, interest paid, and ending balance for that year.
-
-The tool does not compare 15-year and 30-year loans side by side. To compare terms, change the dropdown and note each result.
-
-## How to use the result
-
-Use the monthly payment as the principal and interest portion of a budget, then add your own estimates for taxes, insurance, and any PMI or HOA charges. Compare terms by switching the dropdown and weighing the higher monthly payment of a shorter term against its lower total interest. To test extra payments, enter an amount and read the savings box, which shows the time and interest saved against the standard schedule.
-
-Before relying on any figure, request a written quote from a licensed lender. Also ask whether extra payments are applied to principal and whether any prepayment terms apply.
+Adjustable rates, one-time lump sums and changes in tax or insurance over time are not modeled. Closing costs are separate; use the [closing cost estimator](/closing-cost-estimator/) for those. Before relying on any figure, compare Loan Estimates from at least three lenders.

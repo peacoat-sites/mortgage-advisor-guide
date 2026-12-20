@@ -132,7 +132,3 @@ The conventional loan market rewards preparation. Borrowers who take three to si
 - [CFPB, Mortgages Key Terms](https://www.consumerfinance.gov/consumer-tools/mortgages/), Consumer-facing explanation of mortgage types and requirements
 
 *Photo: [AI25.Studio Studio](https://www.pexels.com/@ai25studioai) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

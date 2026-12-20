@@ -21,7 +21,7 @@ Closing costs catch most buyers off guard. On a $400,000 purchase, you're lookin
 **Title and escrow fees**
 - **Title search:** Confirms the seller actually owns the property. Usually $200-$400.
 - **Lender's title insurance:** Protects the lender if something goes wrong with ownership. Required. About 0.5% of loan amount.
-- **Owner's title insurance:** Optional but I'd recommend it anyway. About 0.3% of purchase price.
+- **Owner's title insurance:** Optional but generally recommended anyway. About 0.3% of purchase price.
 - **Escrow/settlement fee:** Paid to the title company or attorney closing the deal. $800-$1,200 is typical.
 
 **Government fees**

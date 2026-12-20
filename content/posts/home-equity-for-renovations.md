@@ -40,7 +40,7 @@ Let's fix that.
 
 You have three real options: a [home equity loan](/heloc-vs-home-equity-loan-which-should-i-choose/) (HEL), a home equity line of credit (HELOC), or a cash-out refinance. Every loan officer will explain how all three "work." Very few will tell you which one wins for renovations specifically.
 
-Here's my honest ranking.
+Here's the ranking.
 
 **HELOCs win for most renovation projects.** The reason is structural: renovations don't disburse in a lump sum. Your contractor doesn't hand you a single invoice on day one. You pay for demo, then framing, then electrical, then drywall, stretched over months. A HELOC lets you draw exactly what you need, when you need it, so you're not paying interest on $80,000 while only $20,000 is actually out of your account. The variable rate is the real trade-off (more on that below), but for a project running 6 to 18 months, the interest savings from the draw structure often outweigh the rate risk.
 
@@ -62,7 +62,7 @@ The other thing worth knowing: [Freddie Mac's home buyer resources](https://myho
 
 ## What Renovations Actually Add Value (And Which Ones Are a Financial Fantasy)
 
-I want to be careful here, because the research on return-on-investment by project type is genuinely mixed and varies hard by market and timing. Remodeling Magazine publishes an annual Cost vs. Value report, and the numbers shift year to year in ways that make universal claims unreliable.
+Caution is warranted here, because the research on return-on-investment by project type is mixed and varies hard by market and timing. Remodeling Magazine publishes an annual Cost vs. Value report, and the numbers shift year to year in ways that make universal claims unreliable.
 
 That said, a few patterns are consistent enough to trust.
 
@@ -70,7 +70,7 @@ Midrange kitchen remodels recover more of their cost than luxury ones. Consisten
 
 Exterior projects (garage door replacement, manufactured stone veneer, entry door replacement) routinely recover 90 to 100%+ of cost. They're not glamorous, but the data is consistent. Buyers form 80% of their impression in the first 30 seconds outside. Appraisers consistently find that a dated exterior hurts valuations more than dated interior finishes in most cases.
 
-Master suite additions and sunroom additions tend to recover the worst. You're adding square footage to the highest-cost part of the house in a range where buyers already have cheaper options on the market. I'd build these for lifestyle reasons, not financial ones.
+Master suite additions and sunroom additions tend to recover the worst. You're adding square footage to the highest-cost part of the house in a range where buyers already have cheaper options on the market. These are better built for lifestyle reasons, not financial ones.
 
 ---
 
@@ -109,7 +109,3 @@ For example, a couple planning a $95,000 addition might apply for a HELOC before
 - [Cost vs. Value Report (Journal of Light Construction)](https://www.jlconline.com/cost-vs-value/): Annual remodeling project cost versus resale value data.
 - [CFPB: What You Should Know About Home Equity Lines of Credit](https://files.consumerfinance.gov/f/documents/cfpb_heloc-brochure.pdf): CFPB pamphlet explaining HELOC terms.
 - [Harvard Joint Center for Housing Studies, Improving America's Housing 2025](https://www.jchs.harvard.edu/improving-americas-housing-2025): Annual report on home improvement and renovation trends.
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

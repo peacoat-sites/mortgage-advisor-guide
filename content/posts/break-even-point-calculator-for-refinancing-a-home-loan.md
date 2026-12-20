@@ -25,7 +25,7 @@ This decision gets botched more often than almost any other in mortgage lending.
 
 The concept is simple. Refinancing costs money upfront, usually in closing costs that run anywhere from 2% to 5% of the loan balance. Your new loan saves you money every month (assuming you're refinancing into a lower rate). The break-even point is the month when your cumulative savings finally exceed what you paid to close.
 
-After that month, you're genuinely ahead. Before it, you've lost money on the transaction.
+After that month, you're ahead. Before it, you've lost money on the transaction.
 
 The formula:
 
@@ -57,7 +57,7 @@ Break-even: $7,000 / $325 = about 21.5 months, call it 22 months.
 
 If you're planning to stay in that house well past year two, this starts to make sense. If you're uncertain, it probably doesn't.
 
-One thing the basic formula misses: you're resetting to a 30-year loan, which means you're adding years back onto your mortgage. In this example, you're trading 24 years of remaining payments for 30. Even if the monthly payment is lower, the total interest paid over the life of both loans might favor staying put. That's a separate but equally important calculation. A [mortgage amortization calculator or a refinance workbook](https://www.amazon.com/s?k=mortgage+refinance+calculator+workbook&tag=contentportfo-20) can help you see the full picture, and I genuinely think most borrowers should work through one before they sign anything. (Note: that link is an affiliate link and the site may earn a commission.)
+One thing the basic formula misses: you're resetting to a 30-year loan, which means you're adding years back onto your mortgage. In this example, you're trading 24 years of remaining payments for 30. Even if the monthly payment is lower, the total interest paid over the life of both loans might favor staying put. That's a separate but equally important calculation. A [mortgage amortization calculator or a refinance workbook](https://www.amazon.com/s?k=mortgage+refinance+calculator+workbook&tag=contentportfo-20) can help you see the full picture, and I think most borrowers should work through one before they sign anything. (Note: that link is an affiliate link and the site may earn a commission.)
 
 ## Where Most People Get the Monthly Savings Wrong
 
@@ -114,8 +114,6 @@ Yes, and this matters more than most people acknowledge. If you refinance a 30-y
 The break-even calculation isn't the whole decision, but it's the foundation. Do it before you do anything else. Get your Loan Estimate, add up every closing cost line, calculate your real monthly savings (not the number your loan officer leads with), and divide. The answer will tell you more than any rate quote will.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

@@ -22,7 +22,7 @@ faqs:
  - q: "Are portfolio loans available for investment properties?"
    a: "This is one of the primary use cases. Real estate investors who've maxed out their conventional financing options, or who need a loan on a property with unusual characteristics (a mixed-use building, a large portfolio of rentals pledged as collateral), turn to portfolio lenders regularly. Expect stricter reserves requirements and scrutiny of your rental income history."
  - q: "Is a portfolio loan harder to get approved for?"
-   a: "Not necessarily harder, but differently hard. If you're self-employed with clean bank statements and genuine cash flow, a portfolio lender might approve you faster than a conventional lender. If you have genuinely weak credit and minimal assets, neither market wants you. Portfolio flexibility is about documentation format and income type, not about lowering the bar on creditworthiness."
+   a: "Not necessarily harder, but differently hard. If you're self-employed with clean bank statements and genuine cash flow, a portfolio lender might approve you faster than a conventional lender. If you have weak credit and minimal assets, neither market wants you. Portfolio flexibility is about documentation format and income type, not about lowering the bar on creditworthiness."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
@@ -40,7 +40,7 @@ Community banks, credit unions, and some private lenders are the typical portfol
 
 ## Who Actually Needs One
 
-Here's my honest take: portfolio loans aren't for most borrowers, and anyone who tells you otherwise is probably selling something.
+Portfolio loans aren't for most borrowers, and anyone who claims otherwise may be selling something.
 
 The conventional market handles the vast majority of buyers perfectly well. If you have a W-2 job, two years of tax returns, a credit score above 680, and a down payment, you'll get a conforming loan at a competitive rate and you'll be fine.
 
@@ -57,7 +57,7 @@ Each of these scenarios is a recognized use case for portfolio lending. Self-emp
 
 ## What You're Giving Up
 
-The rate is higher. Full stop. You're compensating the lender for holding the risk instead of offloading it, and you're paying for the underwriting flexibility. Depending on the lender and the file, you might be looking at anywhere from a quarter point to a full point above a comparable conforming rate, sometimes more for genuinely messy credit situations.
+The rate is higher. Full stop. You're compensating the lender for holding the risk instead of offloading it, and you're paying for the underwriting flexibility. Depending on the lender and the file, you might be looking at anywhere from a quarter point to a full point above a comparable conforming rate, sometimes more for messy credit situations.
 
 The terms can also be less standardized. You might get a 5/1 ARM when you wanted a 30-year fixed. Some portfolio lenders don't offer 30-year fixed products at all. Prepayment penalties, which have basically vanished from the conforming market, can still show up in portfolio loan contracts. Read the prepayment clause before you sign anything.
 
@@ -69,7 +69,7 @@ A loan can be sold after origination. A portfolio lender can keep a loan for yea
 
 This is where portfolio lending gets interesting. Without Fannie and Freddie's automated underwriting systems running the file, the decision often comes down to a human being looking at the full picture.
 
-That's actually an advantage if your file tells a coherent story. What do I mean by that? If you're a self-employed borrower with $400,000 in a business checking account, a home you've owned for eight years with no late payments, and a credit score of 720, you look a lot better to a human underwriter than to a machine that's stuck on the fact that your Schedule C shows $60,000 in net income after depreciation and deductions.
+That's actually an advantage if your file tells a coherent story. What does that mean in practice? If you're a self-employed borrower with $400,000 in a business checking account, a home you've owned for eight years with no late payments, and a credit score of 720, you look a lot better to a human underwriter than to a machine that's stuck on the fact that your Schedule C shows $60,000 in net income after depreciation and deductions.
 
 Portfolio lenders will often look at bank statement programs (12 or 24 months of deposits instead of tax returns), asset depletion income calculations, or just weigh the overall credit quality of the borrower more holistically in the old-fashioned sense of the word.
 
@@ -81,19 +81,17 @@ Don't google "portfolio loan lender" and call whoever ranks first. Most of what 
 
 Your best starting point is local community banks and credit unions. These institutions have been doing portfolio lending for decades because it's how they serve their local market. Call the commercial lending or mortgage department directly and ask whether they originate and hold residential portfolio loans. The answer tells you immediately whether you're in the right place.
 
-A good mortgage broker who specializes in non-QM or non-conforming products is genuinely useful here. They have existing relationships with multiple portfolio lenders, and they know which ones are currently competitive on rates and which ones are underwater on their pipeline. This is one of the cases where a broker earns their fee.
+A good mortgage broker who specializes in non-QM or non-conforming products is useful here. They have existing relationships with multiple portfolio lenders, and they know which ones are currently competitive on rates and which ones are underwater on their pipeline. This is one of the cases where a broker earns their fee.
 
 When you find a lender, ask these specific things before you fill out an application: What's your typical note rate for a borrower with my profile? Do you offer a 30-year fixed, or primarily ARM products? Do you have prepayment penalties, and if so, what's the structure and duration? And: do you intend to hold this loan or do you routinely sell your portfolio loans?
 
-If you want to prep before those conversations, I'd point you toward [The Mortgage Encyclopedia by Jack Guttentag](https://www.amazon.com/s?k=The+Mortgage+Encyclopedia+Guttentag&tag=contentportfo-20) (Amazon, and yes, this site may earn a small commission on purchases). It's dry reading in spots but covers loan structures and terms with more precision than anything else out there.
+If you want to prep before those conversations, [The Mortgage Encyclopedia by Jack Guttentag](https://www.amazon.com/s?k=The+Mortgage+Encyclopedia+Guttentag&tag=contentportfo-20) is a useful resource (Amazon, and yes, this site may earn a small commission on purchases). It's dry reading in spots but covers loan structures and terms with more precision than most alternatives.
 
 ---
 
 Portfolio loans work best for borrowers rejected by the conventional market despite solid qualifications, not for those unable to qualify anywhere. Consider which category applies to your situation before shopping.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

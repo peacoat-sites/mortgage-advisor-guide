@@ -26,7 +26,7 @@ faqs:
     a: "Often, yes. New buildings may not yet meet the owner-occupancy threshold because units are still being sold. Developers typically offer their own financing or have preferred lenders who can work around the presale requirements, but those lenders aren't always offering the most competitive terms. Worth shopping independently even if the developer points you somewhere specific."
 ---
 
-Buying a condo is not like buying a house. And that is not just about shared walls. The mortgage process is genuinely different in ways that catch people off guard, often at the worst possible moment, like three weeks before closing. A borrower can be pre-approved, have the down payment ready, find a condo they love, and still watch the deal fall apart because of something called "warrantability." Not their credit. Not their income. The building itself gets rejected.
+Buying a condo is not like buying a house. And that is not just about shared walls. The mortgage process is different in ways that catch people off guard, often at the worst possible moment, like three weeks before closing. A borrower can be pre-approved, have the down payment ready, find a condo they love, and still watch the deal fall apart because of something called "warrantability." Not their credit. Not their income. The building itself gets rejected.
 
 That's the thing nobody tells you upfront. When you buy a condo, you're not just applying for a loan, your lender is also evaluating the entire building. The financial health of the HOA, what percentage of units are owner-occupied, whether there are active lawsuits against the condo association. All of it gets scrutinized. And depending on what they find, your mortgage options can shrink dramatically, or disappear entirely.
 
@@ -55,9 +55,9 @@ One detail that trips up buyers is how much lenders' internal guidelines can dif
 
 Here's where people often get surprised in a different direction. Condo mortgage requirements for your personal finances aren't wildly different from a single-family home, but there are a few wrinkles.
 
-For a conventional loan on a warrantable condo, you'll typically need a minimum of 10% down, not the 3% that some conventional programs allow for houses. A few lenders will go to 5% down, but they'll price that risk into your rate. With 20% down or more, you avoid [private mortgage insurance](/average-cost-of-private-mortgage-insurance-per-month/) (PMI) and generally get the cleanest approval path. Credit score minimums usually sit around 620 for conventional, though the best rates kick in around 740 and above.
+For a conventional loan on a warrantable condo, you'll typically need a minimum of 10% down, not the 3% that some conventional programs allow for houses. A few lenders will go to 5% down, but they'll price that risk into your rate. With 20% down or more, you avoid [private mortgage insurance](/pmi-explained-mortgage/) (PMI) and generally get the cleanest approval path. Credit score minimums usually sit around 620 for conventional, though the best rates kick in around 740 and above.
 
-FHA loans are different. You can get in with 3.5% down and a credit score as low as 580. But there's a catch that I think is underappreciated: the condo building has to be on the FHA-approved list. You can check this using the HUD Condo Approval database. As of this year, many buildings aren't on that list and the approval process for adding them is not fast. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) has solid plain-language resources on FHA eligibility if you want to dig into specifics.
+FHA loans are different. You can get in with 3.5% down and a credit score as low as 580. But there's a catch that is often underappreciated: the condo building has to be on the FHA-approved list. You can check this using the HUD Condo Approval database. As of this year, many buildings aren't on that list and the approval process for adding them is not fast. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) has solid plain-language resources on FHA eligibility for those who want to dig into specifics.
 
 VA loans follow a similar approval-list logic for condos. If you're a veteran using your VA benefit, confirm the specific building is VA-approved before you get emotionally attached to a unit.
 
@@ -79,7 +79,7 @@ Portfolio lenders (usually smaller banks or credit unions) keep loans on their o
 
 Worked example: Buyer in Miami, non-warrantable building due to an investor-ownership ratio above the threshold. Portfolio lender agreed to lend at 7.9% (conventional rates at the time were around 6.4%) with 25% down. On a $480,000 purchase, that meant the buyer needed $120,000 down instead of roughly $48,000-$96,000 on a conventional product, and the higher rate added about $370 per month to the payment. She still bought it. But she went in knowing the cost.
 
-There are also hard money and private lenders, but unless you're an investor planning to refinance in a couple of years, that's not a path I'd recommend for a primary residence.
+There are also hard money and private lenders, but unless you're an investor planning to refinance in a couple of years, that's generally not a suitable path for a primary residence.
 
 <div class="stat-chart"><div class="sc-title">Typical minimum down payment by condo loan type</div><div class="sc-row"><span class="sc-label">Conventional (warrantable)</span><span class="sc-track"><span class="sc-bar" style="width:33%"></span></span><span class="sc-val">10%</span></div><div class="sc-row"><span class="sc-label">FHA (approved building)</span><span class="sc-track"><span class="sc-bar" style="width:12%"></span></span><span class="sc-val">3.5%</span></div><div class="sc-row"><span class="sc-label">VA (approved building)</span><span class="sc-track"><span class="sc-bar" style="width:4%"></span></span><span class="sc-val">0%</span></div><div class="sc-row"><span class="sc-label">Portfolio / Non-warrantable</span><span class="sc-track"><span class="sc-bar" style="width:67%"></span></span><span class="sc-val">20%</span></div><div class="sc-row"><span class="sc-label">Hard money / Private</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">30%</span></div><div class="sc-src">Source: Industry standard guidelines, July 2026</div></div>
 
@@ -92,7 +92,3 @@ There are also hard money and private lenders, but unless you're an investor pla
 ---
 
 *Photo: [Pixabay](https://www.pexels.com/@pixabay) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

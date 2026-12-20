@@ -38,7 +38,7 @@ You have three business days to review your Closing Disclosure before closing. T
 
 When you applied for your mortgage, you got a Loan Estimate within three business days. That was the "here's what we think this will cost" document. The Closing Disclosure is the "here's what it actually costs" document. Think of the Loan Estimate as the restaurant menu and the Closing Disclosure as the itemized bill that arrives at your table.
 
-The CFPB designed both forms to use the same layout, specifically so you can put them side by side and spot differences. [The Consumer Financial Protection Bureau's homeownership resources](https://www.consumerfinance.gov/owning-a-home/) walk through both documents in detail, and if you haven't bookmarked that site already, do it now. It's genuinely useful.
+The CFPB designed both forms to use the same layout, specifically so you can put them side by side and spot differences. [The Consumer Financial Protection Bureau's homeownership resources](https://www.consumerfinance.gov/owning-a-home/) walk through both documents in detail, and if you haven't bookmarked that site already, do it now. It's useful.
 
 The thing most people don't realize: some fees are legally "zero tolerance," meaning they can't increase from your Loan Estimate at all. Others can increase by up to 10%. And some can change without any limit. Knowing which bucket each fee falls into is what makes reviewing this document actually useful instead of just stressful.
 
@@ -66,7 +66,7 @@ Pages 2 and 3 are where you need to put in the time. This is the fee breakdown, 
 | G | Initial escrow payment | Can change (based on actual figures) |
 | H | Other (HOA fees, home warranty, etc.) | Can change |
 
-Pull out your Loan Estimate and go through this line by line. I know that sounds tedious. It takes maybe 30 minutes. For a transaction that might be the largest financial commitment of your life, 30 minutes is not a lot to ask.
+Pull out your Loan Estimate and go through this line by line. That may sound tedious, but it takes maybe 30 minutes. For a transaction that might be the largest financial commitment of your life, 30 minutes is not a lot to ask.
 
 The fees to be most suspicious of: anything in Section A that's higher than your Loan Estimate. An origination fee, a lender processing fee, an underwriting fee. Those are supposed to be zero-tolerance. If they went up even $1, the lender is technically in violation of TRID rules and you can ask them to fix it.
 
@@ -114,7 +114,3 @@ Worked example: Same $400,000 loan, 30 years at 6.75%. Add $200/month to princip
 ---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

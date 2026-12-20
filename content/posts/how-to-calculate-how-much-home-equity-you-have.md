@@ -56,13 +56,13 @@ If you have a second mortgage, a home equity line of credit (HELOC), or any othe
 | Comparative Market Analysis (CMA) | Free (from agent) | More reliable than AVM | Planning to borrow or refinance within 6+ months | Not an official appraisal |
 | Certified Appraisal | $400-$700+ | Gold standard | Major financial decisions, refinancing, home equity loans | Most expensive option |
 
-This is where things get genuinely complicated, and where I want you to slow down.
+This is where things get complicated, and where I want you to slow down.
 
 You have several options for estimating your home's current market value, and they're not all equal.
 
 **Automated Valuation Models (AVMs)** are the tools behind Zillow's "Zestimate," Redfin's estimate, and similar features. They pull data from public records and recent sales and spit out a number instantly. They're convenient and free. They're also often wrong. Zillow itself has published its own median error rate, and in markets where homes are less homogeneous or recent sales data is sparse, that error can be substantial. AVMs can be $50,000 or more off from a certified appraisal in certain neighborhoods. Use them as a rough ballpark, nothing more.
 
-**Comparative Market Analysis (CMA)** is what a real estate agent provides, usually for free if they're hoping to earn your business. A good agent will pull genuinely comparable recent sales in your neighborhood and give you a more thoughtful estimate than any algorithm can. It still isn't an appraisal, but it's a useful data point, especially if the agent has recent experience selling homes nearby.
+**Comparative Market Analysis (CMA)** is what a real estate agent provides, usually for free if they're hoping to earn your business. A good agent will pull comparable recent sales in your neighborhood and give you a more thoughtful estimate than any algorithm can. It still isn't an appraisal, but it's a useful data point, especially if the agent has recent experience selling homes nearby.
 
 **A certified appraisal** is the gold standard. A licensed appraiser physically inspects your property, compares it to recent sales, and produces a written report. It typically costs between $400 and $700 for a standard single-family home, sometimes more in high-cost markets. If you're making a major financial decision based on your equity, this is money well spent. Lenders will order their own appraisal anyway when you apply for a home equity loan or refinance, but knowing the number ahead of time prevents surprises.
 
@@ -98,7 +98,7 @@ Knowing your equity is useful in a few specific ways.
 
 If your LTV has dropped below 80% because your balance has fallen or values have risen, and you're still paying private mortgage insurance (PMI), you may be able to request cancellation. Under the Homeowners Protection Act, servicers are required to automatically cancel PMI when your loan balance reaches 78% of the original purchase price, but you can request cancellation at 80% and potentially save yourself months of premiums. Worth a phone call.
 
-If you're considering a cash-out refinance or a home equity loan, your equity position determines how much you can borrow and at what terms. And if you're unsure about what products make sense for your situation, talking to a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) is a genuinely good move, especially if you're considering using your equity to consolidate debt or fund a major expense. They're not salespeople, which is exactly why I recommend them.
+If you're considering a cash-out refinance or a home equity loan, your equity position determines how much you can borrow and at what terms. And if you're unsure about what products make sense for your situation, talking to a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) is a good move, especially if you're considering using your equity to consolidate debt or fund a major expense. They're not salespeople, which is exactly why I recommend them.
 
 If you're doing your own financial planning, a resource like a home equity or mortgage workbook can help you track this over time. There are several solid ones available on [Amazon](https://www.amazon.com/s?k=home+equity+financial+planning+workbook&tag=contentportfo-20) (the site may earn a commission on purchases) if you want something structured to work through the numbers year over year.
 
@@ -108,5 +108,3 @@ If you're doing your own financial planning, a resource like a home equity or mo
 - [Investopedia, Home Equity](https://www.investopedia.com/terms/h/home_equity.asp), defines home equity calculation formula
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

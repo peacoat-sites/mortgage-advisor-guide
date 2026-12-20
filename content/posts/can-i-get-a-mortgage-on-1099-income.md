@@ -35,7 +35,7 @@ So if you're self-employed, a freelancer, an independent contractor, or you run 
 
 ## What Lenders Actually See When They Look at Your Income
 
-Here's what trips up almost every 1099 borrower the [first time](/how-to-get-a-mortgage-first-time-buyer/). You might be earning $120,000 a year in gross revenue. You feel solid. Then the underwriter looks at your Schedule C and sees that after business deductions, your net income is $67,000. That's the number they're working with. Not what hit your bank account. Not what you invoiced. The taxable income on your return.
+Here's what trips up almost every 1099 borrower the [first time](/best-mortgage-lenders-for-first-time-home-buyers/). You might be earning $120,000 a year in gross revenue. You feel solid. Then the underwriter looks at your Schedule C and sees that after business deductions, your net income is $67,000. That's the number they're working with. Not what hit your bank account. Not what you invoiced. The taxable income on your return.
 
 Freelancers often face an unexpected problem: tax deductions that lower their annual bill can also lower their reported income on mortgage applications. For example, a freelancer with $95,000 in 1099 income might have deductions that reduce their Schedule C net income to around $51,000. While these deductions save money at tax time, they reduce the income figure that lenders use to qualify borrowers for home loans. This creates a painful irony of self-employment lending, where strategies that benefit taxes can harm mortgage eligibility.
 
@@ -71,7 +71,7 @@ The chart above shows something I explain to almost every self-employed client: 
 
 You might be wondering what the documentation process looks like in practice. Here's what I tell people: start gathering this now, even if you're six months from being ready to apply.
 
-For a [conventional loan](/conventional-loan-requirements/), expect to provide:
+For a [conventional loan](/mortgage-document-checklist/), expect to provide:
 
 - Two years of personal tax returns (all pages, all schedules)
 - Two years of business tax returns if you operate as an LLC, S-corp, or partnership
@@ -93,13 +93,13 @@ Worked example: A freelance software consultant in Austin earns $150,000 gross p
 
 ## What Actually Helps Your Application
 
-A few things can genuinely strengthen your position as a 1099 borrower, and a few of them go against what you'd expect.
+A few things can strengthen your position as a 1099 borrower, and a few of them go against what you'd expect.
 
 First, reserves. Cash reserves sitting in a verifiable account after closing can offset a lot of lender hesitation about income variability. Having 6 to 12 months of mortgage payments in savings signals that you can weather a slow quarter without missing payments. The FHFA guidelines acknowledge reserves as a compensating factor, and underwriters often weight them heavily when income documentation is anything less than clean.
 
 Second, the length of your self-employment history matters more than the dollar amount. Two years is the standard floor. Some lenders will look at 12 months if you were previously employed in the same field and transitioned to freelance, but that's a tighter path and fewer lenders will take it.
 
-Third, consider talking to a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) before you apply. I know that sounds like boilerplate advice, but I mean it specifically for 1099 borrowers: a good counselor has seen dozens of self-employed applicants and knows which lenders in your area are genuinely experienced with irregular income versus which ones will send you through two weeks of document hell and then deny you anyway. That distinction alone is worth the conversation.
+Third, consider talking to a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) before you apply. I know that sounds like boilerplate advice, but I mean it specifically for 1099 borrowers: a good counselor has seen dozens of self-employed applicants and knows which lenders in your area are experienced with irregular income versus which ones will send you through two weeks of document hell and then deny you anyway. That distinction alone is worth the conversation.
 
 A [Home Buying Checklist for First-Time Buyers](https://www.amazon.com/s?k=home+buying+checklist+first+time+buyers&tag=contentportfo-20) (Amazon, and yes, the site may earn a commission) can help you organize the documentation process. It's not a substitute for professional guidance, but organizing your paperwork before you apply is one of the highest-leverage things you can do.
 
@@ -114,7 +114,3 @@ A [Home Buying Checklist for First-Time Buyers](https://www.amazon.com/s?k=home+
 ---
 
 *Photo: [Tima Miroshnichenko](https://www.pexels.com/@tima-miroshnichenko) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

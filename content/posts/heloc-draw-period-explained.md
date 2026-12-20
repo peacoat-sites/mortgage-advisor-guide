@@ -80,7 +80,7 @@ If you're approaching the end of your draw period and haven't thought through th
 
 ## How to Use the Draw Period Without Regretting It
 
-Here's the contrarian take I'll stand behind: making only interest payments during the draw period is almost always the wrong strategy, and most financial articles let you off the hook too easily on this.
+Here's the contrarian take: making only interest payments during the draw period is almost always the wrong strategy, and most financial articles let borrowers off the hook too easily on this.
 
 Yes, the minimum payment is interest-only. No, that doesn't mean you should make only the minimum. Treat the draw period like a short-term loan, not a revolving credit facility. Borrow with a specific purpose, make regular principal payments throughout, and set a clear plan for when the draw period ends. Using the line like a second checking account, pulling cash for vacations, cars, and convenience expenses, is how borrowers end up years later with a large balance and a hard refinance. A simple test before each draw: can you name what the money is for and how you will pay it back before the draw period ends?
 
@@ -89,8 +89,6 @@ If you want a structured way to think through HELOC strategy before you sign, [F
 The line of credit is a tool. How you use it during those 10 years determines whether it saves you money or costs you significantly more than a standard home equity loan would have.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ## Sources
 

@@ -112,7 +112,7 @@ The difference between a 680 credit score and a 760 credit score might be 0.5% t
 
 If your credit score isn't where you want it, it's often worth waiting six to twelve months to pay down revolving balances and clean up any errors before applying. Rushing into a loan at a higher rate because you didn't want to wait can cost you more over 30 years than a year of renting would have.
 
-[Freddie Mac's home buyer resources](https://myhome.freddiemac.com/) include credit guidance and affordability tools that are genuinely useful for understanding how your financial profile translates into loan eligibility. It's a free resource that most buyers don't know exists.
+[Freddie Mac's home buyer resources](https://myhome.freddiemac.com/) include credit guidance and affordability tools that are useful for understanding how your financial profile translates into loan eligibility. It's a free resource that most buyers don't know exists.
 
 ## Affordability vs. Approval: A Side-by-Side Comparison
 
@@ -138,7 +138,3 @@ Take your time with this math before you fall in love with a house. The right ho
 - [CFPB, Mortgage key terms](https://www.consumerfinance.gov/owning-a-home/loan-options/), Explains loan qualification factors and mortgage basics
 
 *Photo: [Curtis Adams](https://www.pexels.com/@curtis-adams-1694007) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

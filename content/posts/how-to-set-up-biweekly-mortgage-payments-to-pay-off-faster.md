@@ -67,7 +67,7 @@ The cleanest approach is also the simplest: divide your monthly principal and in
 
 So if your P&I payment is $2,329, you'd pay $2,523 each month ($2,329 plus $194). At the end of 12 months, you've made the equivalent of 13 full payments. No new account setup. No fees. No waiting for a servicer to apply funds from a suspense account.
 
-If you genuinely want to pay every two weeks rather than monthly, that's fine, but you need to make sure a few things are in place first.
+If you want to pay every two weeks rather than monthly, that's fine, but you need to make sure a few things are in place first.
 
 Your lender accepts biweekly payments and applies them as received. Call your servicer and ask this explicitly. Don't assume. Some servicers will accept your payment but won't apply it until the contractual due date, which defeats the purpose entirely.
 
@@ -97,7 +97,7 @@ The once-a-month extra-principal approach avoids this completely. Same mathemati
 
 If you're a freelancer with uneven income, or you just prefer the psychological effect of paying every two weeks because it matches your pay cycle, the true biweekly works fine. Just plan for those three-payment months.
 
-If you want to dig into the full amortization math or read more about accelerated payment strategies, *Mortgage Free!* by Rob Roy (available on [Amazon](https://www.amazon.com/s?k=mortgage+payoff+strategy+book&tag=contentportfo-20)) has some genuinely interesting approaches to early payoff beyond just biweekly payments. (The site may earn a commission on purchases made through that link.)
+If you want to dig into the full amortization math or read more about accelerated payment strategies, *Mortgage Free!* by Rob Roy (available on [Amazon](https://www.amazon.com/s?k=mortgage+payoff+strategy+book&tag=contentportfo-20)) has some interesting approaches to early payoff beyond just biweekly payments. (The site may earn a commission on purchases made through that link.)
 
 ## Sources & References
 
@@ -105,7 +105,3 @@ If you want to dig into the full amortization math or read more about accelerate
 - [CFPB, Understand loan options](https://www.consumerfinance.gov/owning-a-home/loan-options/), Official guidance on mortgage terms and payment structures
 
 *Photo: [Bich Tran](https://www.pexels.com/@thngocbich) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

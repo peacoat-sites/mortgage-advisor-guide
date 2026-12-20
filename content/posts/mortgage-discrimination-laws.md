@@ -50,7 +50,7 @@ State laws often go further. California, New York, and Illinois, among others, h
 
 Underwriters and fair housing investigators rarely see a loan officer write "denied because the applicant is Black" on a file. That's not how it works. What documented cases and regulatory investigations reveal instead are patterns that, when examined closely, are hard to explain any other way.
 
-A borrower with a 720 credit score and a 20% down payment gets steered toward an FHA loan instead of a conventional one, which adds [mortgage insurance](/average-cost-of-private-mortgage-insurance-per-month/) they don't need and costs them more monthly. A self-employed woman of color gets asked for 18 months of bank statements when the standard ask is 12. A loan officer "forgets" to follow up with certain applicants and the file just sits.
+A borrower with a 720 credit score and a 20% down payment gets steered toward an FHA loan instead of a conventional one, which adds [mortgage insurance](/pmi-explained-mortgage/) they don't need and costs them more monthly. A self-employed woman of color gets asked for 18 months of bank statements when the standard ask is 12. A loan officer "forgets" to follow up with certain applicants and the file just sits.
 
 This is sometimes called disparate treatment: a lender applies different standards to similarly situated borrowers based on protected class. There's also disparate impact, which doesn't require intent. If a facially neutral policy disproportionately harms a protected group without a legitimate business justification, it can still be illegal.
 
@@ -108,7 +108,3 @@ For example, if a disabled borrower is told they must provide a letter from thei
 ---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

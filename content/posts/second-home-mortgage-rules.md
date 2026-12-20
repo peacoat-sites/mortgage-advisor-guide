@@ -25,7 +25,7 @@ faqs:
     a: "Yes, though the specifics depend on how much you rent it and how much you use it personally. Mortgage interest on a second home may be deductible (subject to overall limits under current tax law), but rental activity can complicate that. Talk to a CPA before closing, not after."
 ---
 
-Buying a second home sounds straightforward until your lender starts asking questions you didn't expect. The mortgage rules for a second home are genuinely different from your primary residence, and those differences affect your down payment, your rate, and whether you can even qualify. The short version: lenders treat second homes as higher risk, so they ask for more from you upfront and charge a little more in interest.
+Buying a second home sounds straightforward until your lender starts asking questions you didn't expect. The mortgage rules for a second home are different from your primary residence, and those differences affect your down payment, your rate, and whether you can even qualify. The short version: lenders treat second homes as higher risk, so they ask for more from you upfront and charge a little more in interest.
 
 Understanding why helps you make smarter decisions before you apply.
 
@@ -94,7 +94,3 @@ A common misconception is that if you qualified easily for your primary mortgage
 ---
 
 *Photo: [Karen F](https://www.pexels.com/@karen-f-1376469) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

@@ -40,7 +40,7 @@ A forbearance agreement is a temporary arrangement between you and your mortgage
 
 That's it. No magic. No forgiveness. The debt stays.
 
-The reason people confuse forbearance with forgiveness is partly because servicers use soft language, "relief" and "protection" and "assistance," and partly because during certain crisis periods, the rules got loose enough that some borrowers genuinely didn't face immediate consequences. But standard forbearance doesn't cancel anything. Every dollar you don't pay today is a dollar you'll pay later, often with interest continuing to accrue underneath.
+The reason people confuse forbearance with forgiveness is partly because servicers use soft language, "relief" and "protection" and "assistance," and partly because during certain crisis periods, the rules got loose enough that some borrowers didn't face immediate consequences. But standard forbearance doesn't cancel anything. Every dollar you don't pay today is a dollar you'll pay later, often with interest continuing to accrue underneath.
 
 One important distinction every borrower should understand: forbearance is not the same as deferral. Deferral means the missed payments get tacked onto the end of your loan. Forbearance is the umbrella term for the pause itself. What happens *after* the forbearance period is a separate question, and the answer differs depending on your loan type and what your servicer offers.
 
@@ -113,7 +113,3 @@ And honestly? Some people enter forbearance because they're scared and it feels 
 ---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

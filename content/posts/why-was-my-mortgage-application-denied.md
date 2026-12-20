@@ -80,7 +80,7 @@ The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) publishes dat
 
 Don't reapply immediately to another lender. That's the instinct, and it's usually wrong. Every application triggers a hard credit inquiry. Multiple hard inquiries in a short window look like financial desperation to underwriting systems, and they'll chip away at your score.
 
-Here's the sequence I'd recommend:
+Here's the recommended sequence:
 
 Get the denial letter and read every word of the stated reason. Then pull your actual credit report (AnnualCreditReport.com, not a scoring site). Compare the denial reason to what you see on the report. If the denial says "derogatory accounts" and you see a collection you don't recognize, dispute it with the bureau before doing anything else.
 
@@ -109,7 +109,3 @@ Scenario: Self-employed borrower denied twice for conventional loan due to incom
 - [HUD, FHA Single Family Housing Policy Handbook 4000.1](https://www.hud.gov/hud-partners/single-family-handbook-4000-1): Official FHA handbook covering credit, DTI, and property standards.
 - [Fannie Mae Selling Guide](https://selling-guide.fanniemae.com/): Fannie Mae requirements for conventional loans, including DTI, waiting periods, and reserves.
 - [CFPB, Regulation B (12 CFR Part 1002)](https://www.consumerfinance.gov/rules-policy/regulations/1002/): Regulation implementing the Equal Credit Opportunity Act, including adverse action notice requirements.
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

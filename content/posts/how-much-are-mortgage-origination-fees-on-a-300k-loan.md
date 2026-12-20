@@ -120,7 +120,3 @@ Save time comparing lenders by building your own tracking sheet: [home-buying ch
 ---
 
 The fee on your Loan Estimate is a starting point for a conversation, not a final number. Most borrowers treat it as the latter, which is exactly what lenders are counting on.
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

@@ -26,7 +26,7 @@ The 30-[year fixed](/current-30-year-fixed-mortgage-rates-forecast/) rate hit 6.
 
 ## Why This Fed Meeting Is Different From the Last Several
 
-I've sat through plenty of FOMC meetings where the outcome was basically a foregone conclusion. This one isn't. The June meeting minutes, which were released publicly, revealed that the 18-member committee is almost perfectly split. Half of those policymakers favor holding rates steady or even cutting before year-end 2026. The other half want at least one more hike. That's not a committee that's going to telegraph a clear signal ahead of time. That's a committee that's genuinely arguing with itself.
+I've sat through plenty of FOMC meetings where the outcome was basically a foregone conclusion. This one isn't. The June meeting minutes, which were released publicly, revealed that the 18-member committee is almost perfectly split. Half of those policymakers favor holding rates steady or even cutting before year-end 2026. The other half want at least one more hike. That's not a committee that's going to telegraph a clear signal ahead of time. That's a committee that's arguing with itself.
 
 Markets are currently pricing in about a one-in-three chance of a 25-basis-point hike at the July 28-29 meeting, according to The Mortgage Reports' July 24 explainer. One-in-three isn't a coin flip, but it's not a long shot either. It's the kind of odds where you wouldn't be shocked if it went either way.
 
@@ -64,7 +64,7 @@ What this tells you is that even the optimistic forecasts don't have rates falli
 
 This is the question everyone is asking, and I'll give you the honest answer: it depends on your situation, your risk tolerance, and how close you are to closing. There's no one-size answer here, and you should talk to your loan officer about your specific loan and timeline.
 
-That said, here's how I'd think through it. If you're within 30 days of closing and your lender is offering a lock, the one-in-three chance of a hike is a real risk that a lock eliminates. Paying a small fee to lock isn't throwing money away. It's buying certainty when certainty is genuinely scarce.
+That said, here's how I'd think through it. If you're within 30 days of closing and your lender is offering a lock, the one-in-three chance of a hike is a real risk that a lock eliminates. Paying a small fee to lock isn't throwing money away. It's buying certainty when certainty is scarce.
 
 If you're earlier in the process with 60 or more days before closing, you have a bit more room to watch how July 29 plays out. But watch the announcement itself, not just the rate decision. Pay attention to what Fed Chair Powell says in the press conference afterward. If the language is hawkish even with a hold, rates can still climb.
 
@@ -81,7 +81,3 @@ The July 28-29 Fed meeting isn't going to resolve the big picture questions abou
 - [U.S. News, 2026 Mortgage Rate Forecast](https://money.usnews.com/loans/mortgages/mortgage-rate-forecast) (July 17, 2026)
 
 *Photo: [Jakub Zerdzicki](https://www.pexels.com/@jakubzerdzicki) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

@@ -63,7 +63,7 @@ Lenders price risk into your interest rate. A borrower with a 620 score is stati
 
 Many buyers feel pressure to purchase because they're tired of renting. But sometimes waiting six months to raise a score from 640 to 680 saves more money than two years of rent ever cost. The math doesn't always favor urgency.
 
-If you're still figuring out what monthly payment you can comfortably handle, thinking through [how much house you can afford](/how-much-house-can-i-afford/) is the right starting point before you ever talk to a lender.
+If you're still figuring out what monthly payment you can comfortably handle, thinking through [how much house you can afford](/home-affordability-calculator/) is the right starting point before you ever talk to a lender.
 
 ---
 
@@ -135,7 +135,3 @@ Your credit score is one piece of a larger puzzle, but it's the piece that most 
 - [CFPB, How to get and keep a good credit score](https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/), Federal guidance on credit reports and mortgage readiness
 
 *Photo: [Monstera Production](https://www.pexels.com/@gabby-k) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

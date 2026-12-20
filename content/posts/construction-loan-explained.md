@@ -16,7 +16,7 @@ slug: "construction-loan-explained"
 affiliate_disclosure: true
 faqs:
   - q: "Can I act as my own general contractor to save money?"
-    a: "Some lenders allow 'owner-builder' loans, but they're genuinely harder to find, and you'll face much tighter scrutiny. Lenders worry (reasonably) that an inexperienced builder will run over budget or leave work incomplete. Expect higher down payment requirements, a detailed cost breakdown, and proof of prior construction experience. This route can save money but is not a good fit for most first-time builders."
+    a: "Some lenders allow 'owner-builder' loans, but they're harder to find, and you'll face much tighter scrutiny. Lenders worry (reasonably) that an inexperienced builder will run over budget or leave work incomplete. Expect higher down payment requirements, a detailed cost breakdown, and proof of prior construction experience. This route can save money but is not a good fit for most first-time builders."
   - q: "What happens if my construction loan expires before the house is done?"
     a: "You'll need to request a loan extension, which typically costs money (extension fees vary but $1,000-$3,500 is a rough range I've seen) and may require a new appraisal. Build a realistic schedule buffer into your timeline from the start, and confirm your lender's extension policy in writing before you close."
   - q: "Do I need to sell my current home before getting a construction loan?"
@@ -108,7 +108,3 @@ What most people don't realize is that construction loan interest rates run high
 - [Freddie Mac Home Buyer Resources](https://myhome.freddiemac.com/): Budget preparation tools, affordability calculators, and first-time buyer education
 - [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/): Plain-language explanations of construction loan disclosures, closing cost requirements, and borrower rights
 - U.S. Census Bureau, Survey of Construction (2026): Annual data on average time to build a single-family home and regional construction cost benchmarks
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

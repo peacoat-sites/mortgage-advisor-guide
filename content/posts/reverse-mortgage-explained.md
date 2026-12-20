@@ -44,7 +44,7 @@ You must be at least 62 years old. If you have a spouse or co-borrower on the lo
 
 You must own your home outright or have substantial equity in it. Any existing mortgage gets paid off at closing with the reverse mortgage proceeds, which reduces how much cash you actually walk away with. For example, a $200,000 reverse mortgage might result in only $60,000 in usable cash after paying off an existing $140,000 mortgage balance.
 
-The home must be your primary residence. You can't use a rental property or vacation home. Single-family homes, [FHA-approved condos](/fha-condo-approval/), and certain multi-family properties (up to four units, with you living in one) generally qualify.
+The home must be your primary residence. You can't use a rental property or vacation home. Single-family homes, [FHA-approved condos](/condo-mortgage-requirements/), and certain multi-family properties (up to four units, with you living in one) generally qualify.
 
 Before closing, HUD requires independent counseling with a HUD-approved housing counselor. This isn't optional. It's not a formality either. A good counselor will walk you through alternatives, run your specific numbers, and make sure you understand what you're signing. [HUD-approved housing counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) are available nationwide, and many sessions cost under $125. That might be the best $125 you spend in this entire process.
 
@@ -62,11 +62,11 @@ You also have to keep paying property taxes, homeowner's insurance, and maintain
 
 There are several ways to receive proceeds from a HECM, and the choice has real consequences.
 
-**Lump sum:** You get all available proceeds upfront. This option typically comes with a [fixed interest rate](/fixed-vs-adjustable-rate-mortgage/), which sounds appealing, but the fixed-rate lump sum product generally gives you access to less total equity over time compared to other options. It also puts a large sum in your hands at once, which creates complications if you're not a disciplined money manager.
+**Lump sum:** You get all available proceeds upfront. This option typically comes with a [fixed interest rate](/can-i-refinance-an-arm-mortgage/), which sounds appealing, but the fixed-rate lump sum product generally gives you access to less total equity over time compared to other options. It also puts a large sum in your hands at once, which creates complications if you're not a disciplined money manager.
 
 **Monthly payments:** You can receive equal monthly payments for a fixed term, or for as long as you live in the home (called a "tenure" payment). Tenure payments are calculated based on your age, current interest rates, and home value.
 
-**Line of credit:** This surprises most people when they look closely. With an adjustable-rate HECM line of credit, the unused portion actually grows over time at the same rate the loan accrues interest. The longer you wait to use it, the more available credit you have. For someone who doesn't need the money immediately, this can be a genuinely powerful financial planning tool.
+**Line of credit:** This surprises most people when they look closely. With an adjustable-rate HECM line of credit, the unused portion actually grows over time at the same rate the loan accrues interest. The longer you wait to use it, the more available credit you have. For someone who doesn't need the money immediately, this can be a powerful financial planning tool.
 
 **Combination:** You can mix these options, taking some upfront and leaving the rest as a credit line.
 
@@ -120,7 +120,3 @@ Nothing about a reverse mortgage is inherently predatory, but there's a lot of r
 - [FTC, Reverse Mortgages](https://consumer.ftc.gov/articles/reverse-mortgages), Federal consumer protection information on reverse mortgages
 
 *Photo: [Thirdman](https://www.pexels.com/@thirdman) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

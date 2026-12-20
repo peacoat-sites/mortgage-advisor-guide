@@ -44,7 +44,7 @@ One detail that surprises many borrowers: the lender's required minimum coverage
 
 ## What Flood Insurance Actually Costs
 
-The range is genuinely wide.
+The range is wide.
 
 FEMA's National Flood Insurance Program (NFIP), which has historically been the main source of flood coverage, rolled out a new pricing model called Risk Rating 2.0 back in late 2021. As of 2026, all existing and new policies are priced under this system. The idea was to make premiums reflect actual risk more accurately rather than just your flood zone designation. In practice, that meant some homeowners saw their premiums drop, and a lot of coastal homeowners saw significant increases.
 
@@ -64,7 +64,7 @@ Private flood insurance has grown a lot. As of 2026, most major states have mult
 
 ## When You Think the Requirement Might Be a Mistake
 
-You might be wondering: what if FEMA has my property mapped wrong? This happens more than you'd think. Flood maps aren't updated constantly, and in some areas they're decades old. If your property was built with fill, is elevated, or sits on ground that's genuinely higher than the floodplain, you might have a legitimate case for a map amendment.
+You might be wondering: what if FEMA has my property mapped wrong? This happens more than you'd think. Flood maps aren't updated constantly, and in some areas they're decades old. If your property was built with fill, is elevated, or sits on ground that's higher than the floodplain, you might have a legitimate case for a map amendment.
 
 The tool for this is called a Letter of Map Amendment (LOMA). It's a formal request to FEMA saying "hey, my property is actually above the base flood elevation, and here's a licensed surveyor's elevation certificate to prove it."
 
@@ -72,7 +72,7 @@ For example, if your property sits just above the base flood elevation, a survey
 
 The process: hire a licensed surveyor to complete an Elevation Certificate, submit it with FEMA's MT-EZ form (for single-lot requests), and wait. FEMA has 60 days to respond. If approved, your lender must remove the mandatory purchase requirement, though some lenders will still strongly encourage you to maintain voluntary coverage.
 
-That said, this won't work for everyone. If your home genuinely sits in a floodplain, FEMA isn't going to issue a LOMA just because you asked nicely.
+That said, this won't work for everyone. If your home sits in a floodplain, FEMA isn't going to issue a LOMA just because you asked nicely.
 
 ## The Escrow Trap Nobody Warns You About
 
@@ -107,7 +107,3 @@ For a deeper look at how to compare coverage options, resources like this [home-
 ---
 
 *Photo: [Pok Rie](https://www.pexels.com/@pok-rie-33563) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

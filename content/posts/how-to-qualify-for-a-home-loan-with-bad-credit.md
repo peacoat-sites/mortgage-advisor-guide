@@ -18,7 +18,7 @@ faqs:
  - q: "Will a larger down payment help me qualify with bad credit?"
    a: "Yes, in several ways. A larger down payment lowers your loan-to-value ratio, which reduces lender risk. It can also function as a compensating factor that some underwriters weigh favorably when credit is marginal. Reaching 10% down specifically matters for FHA applicants with scores between 500 and 579, since it's required at that score range. And a larger down payment reduces your monthly mortgage insurance cost on FHA loans."
  - q: "Should I wait to buy, or apply now with my current credit?"
-   a: "This is genuinely a personal decision that depends on your local housing market, your financial stability, and how close you are to a score threshold that would meaningfully improve your terms. In some markets, waiting 12 months while improving your credit could mean paying significantly more for the same house. In others, the opposite might be true. Run the numbers for your specific situation, talk to a HUD-approved counselor, and don't let either a lender or a fear of waiting make that decision for you. The truth is, people qualify for mortgages every single day with credit histories that co"
+   a: "This is a personal decision that depends on your local housing market, your financial stability, and how close you are to a score threshold that would meaningfully improve your terms. In some markets, waiting 12 months while improving your credit could mean paying significantly more for the same house. In others, the opposite might be true. Run the numbers for your specific situation, talk to a HUD-approved counselor, and don't let either a lender or a fear of waiting make that decision for you. The truth is, people qualify for mortgages every single day with credit histories that co"
 author: "Mortgage Advisor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -62,7 +62,7 @@ Most borrowers don't dig deep here because most loan officers only mention one o
 
 ## The Variables Lenders Weight Alongside Your Score
 
-The research on which compensating factors matter most is genuinely mixed, and it varies by loan type and lender. But after years of reading guidelines and watching underwriting decisions, a few things consistently move the needle.
+The research on which compensating factors matter most is mixed, and it varies by loan type and lender. But after years of reading guidelines and watching underwriting decisions, a few things consistently move the needle.
 
 **[Debt-to-income ratio (DTI)](/what-debt-to-income-ratio-do-you-need-for-a-home-loan/)** might matter as much as your score. DTI is the percentage of your gross monthly income that goes toward debt payments, including the proposed mortgage. FHA generally allows up to 43% DTI, sometimes higher with strong compensating factors. If your score is low but your income is solid and your existing debts are minimal, that combination carries real weight. Underwriters may work with a 580 score if the DTI is solid, like 32%.
 
@@ -88,7 +88,7 @@ Don't just apply and hope. Work the variables first.
 
 **Step 5: Document 12 months of on-time payments.** Make everything on time, every single month. Utilities, rent, phone bill, car payment, credit cards. Some loan programs can even use rent payment history as a positive factor if you document it.
 
-**Step 6: Talk to a HUD-approved housing counselor before you apply.** It's free, and these counselors have seen thousands of situations like yours. The U.S. Department of Housing and Urban Development maintains a directory of approved agencies. They'll give you a realistic picture of where you stand and what to fix. Freddie Mac's home buyer resources at [myhome.freddiemac.com](https://myhome.freddiemac.com/) also offer tools and educational material that are genuinely useful.
+**Step 6: Talk to a HUD-approved housing counselor before you apply.** It's free, and these counselors have seen thousands of situations like yours. The U.S. Department of Housing and Urban Development maintains a directory of approved agencies. They'll give you a realistic picture of where you stand and what to fix. Freddie Mac's home buyer resources at [myhome.freddiemac.com](https://myhome.freddiemac.com/) also offer tools and educational material that are useful.
 
 **Step 7: Shop multiple lenders.** Cannot stress this enough. Lender overlays mean different lenders have different minimums for the same loan program. Getting declined at one lender doesn't mean the answer is no. It means you haven't found the right lender yet. Multiple mortgage inquiries within a 45-day window are typically treated as a single inquiry for scoring purposes under most FICO models.
 
@@ -107,8 +107,6 @@ This doesn't mean don't do it. Many borrowers use a more expensive loan to get i
 Get an amortization calculator and model out what that higher rate actually costs you per month and over time. A mortgage calculator makes this concrete fast. [Here's a search for mortgage calculators and home-buying guides](https://www.amazon.com/s?k=mortgage+calculator+home+buying+guide&tag=contentportfo-20) if you want a physical reference you can write in. (Commission disclosure applies.)
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

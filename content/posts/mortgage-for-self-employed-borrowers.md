@@ -68,7 +68,7 @@ Here's what most lenders will require for self-employed borrowers:
 - Proof the business exists: a business license, CPA letter, DBA registration, or professional license
 - Signed 4506-C form authorizing the lender to pull your tax transcripts directly from the IRS
 
-The [home loan application checklist](/home-loan-application-checklist/) on this site can help you organize everything in one place so nothing slips through.
+The [home loan application checklist](/mortgage-document-checklist/) on this site can help you organize everything in one place so nothing slips through.
 
 Here's something loan officers sometimes skip: the lender will cross-reference your business bank statements against your tax return. If your business shows $200,000 in deposits but your Schedule C reports $80,000 in income, the underwriter will want to understand the gap. Have a clear explanation ready, and make sure your CPA can back it up.
 
@@ -155,7 +155,3 @@ Getting a mortgage as a self-employed borrower is absolutely achievable. Million
 - [IRS, Self-Employed Individuals Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center), Defines self-employment and tax reporting requirements
 
 *Photo: [Tara Winstead](https://www.pexels.com/@tara-winstead) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

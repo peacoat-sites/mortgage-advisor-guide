@@ -150,7 +150,3 @@ Take your time with this decision. Run the numbers more than once, shop more tha
 - [CFPB, Closing costs](https://www.consumerfinance.gov/ask-cfpb/what-are-closing-costs-en-1845/), Details typical closing costs for mortgage transactions
 
 *Photo: [Ivan S](https://www.pexels.com/@ivan-s) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

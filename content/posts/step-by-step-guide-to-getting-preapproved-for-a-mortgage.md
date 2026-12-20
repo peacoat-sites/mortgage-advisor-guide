@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most preapproval guides tell you to "gather your documents and contact a lender." That's about as useful as telling someone to "buy low, sell high." What they skip is the sequence, the friction points, and the three or four places where borrowers quietly torpedo their own applications before they've even found a house.
 
-Most of that damage happens in a few predictable places, and each one is avoidable once you know where to look. This guide walks through them in order, starting with how [underwriting](/mortgage-underwriting-process/) will read your file. Let's actually fix it.
+Most of that damage happens in a few predictable places, and each one is avoidable once you know where to look. This guide walks through them in order, starting with how [underwriting](/what-do-mortgage-underwriters-look-for/) will read your file. Let's actually fix it.
 
 ## Before You Talk to a Single Lender
 
@@ -110,7 +110,3 @@ For borrowers who want to go deeper on the mechanics of mortgage qualification b
 - [CFPB, How to dispute credit report errors](https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/), Official guidance on disputing credit report inaccuracies
 
 *Photo: [Jakub Zerdzicki](https://www.pexels.com/@jakubzerdzicki) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

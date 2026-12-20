@@ -56,7 +56,7 @@ Why those markets specifically? Because home prices are so high there that buyer
 
 ## The Real Risks That Don't Make It Into the Pitch
 
-Here's where I have to be straight with you, because this is the stuff that can genuinely hurt people.
+Here's where I have to be straight with you, because this is the stuff that can hurt people.
 
 When a 5/1 ARM adjusts after year five, your new rate is based on a market index (usually SOFR, which replaced LIBOR) plus a margin the lender sets at closing. If rates are still high in 2031, your payment could jump significantly. Most ARMs today have caps: a typical structure might be 2% max increase at first adjustment, 2% per year after that, and 5% total lifetime cap. That means if your initial rate is 5.9%, the worst case over time is 10.9%. That's a real number. Make sure you can handle the worst case before you sign.
 
@@ -68,7 +68,7 @@ Also worth knowing: ARMs are harder to understand than fixed loans. The disclosu
 
 Be honest with yourself about your timeline. If you're buying a starter home and have a reasonable expectation of moving or refinancing within five to seven years, a 5/1 or 7/1 ARM can make real financial sense in this rate environment. If you're buying what you expect to be your forever home and you have kids starting elementary school, the 30-year fixed gives you certainty that no rate environment can take away.
 
-Bankrate's July 2026 rate analysis noted that buyers who can genuinely commit to a shorter horizon are the natural fit for today's ARM market. The product isn't inherently dangerous. It's dangerous for the wrong borrower.
+Bankrate's July 2026 rate analysis noted that buyers who can commit to a shorter horizon are the natural fit for today's ARM market. The product isn't inherently dangerous. It's dangerous for the wrong borrower.
 
 One more thing: talk to a HUD-approved housing counselor or an independent mortgage advisor (someone paid by you, not by the loan) before deciding. I say that knowing it sounds like a legal disclaimer, but I mean it practically. A good advisor can run your actual numbers, including the worst-case adjustment scenario, in about 30 minutes. That conversation is worth more than any article.
 
@@ -84,7 +84,3 @@ The Iran war and its ripple effects on oil and inflation are not a problem that 
 - [Current Mortgage Rates: July 13–17, 2026](https://money.com/current-mortgage-rates/) (July 16, 2026)
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

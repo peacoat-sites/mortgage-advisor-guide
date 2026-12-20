@@ -29,7 +29,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Most borrowers have never heard of a partial claim until they're already in trouble. That's a problem.
 
-Homeowners in default sometimes get steered toward options that aren't necessarily the best fit for their situation, partly because partial claims are genuinely confusing, and partly because some loan officers don't fully understand them either. Here's what this product actually is, what the fine print looks like, and when it makes sense versus when it doesn't.
+Homeowners in default sometimes get steered toward options that aren't necessarily the best fit for their situation, partly because partial claims are confusing, and partly because some loan officers don't fully understand them either. Here's what this product actually is, what the fine print looks like, and when it makes sense versus when it doesn't.
 
 ---
 
@@ -37,7 +37,7 @@ Homeowners in default sometimes get steered toward options that aren't necessari
 
 A partial claim is a zero-interest, deferred-payment loan that HUD (the Department of Housing and Urban Development) makes to bring a delinquent FHA borrower current. Your mortgage servicer essentially files a claim with HUD on your behalf, HUD pays the amount needed to cover your missed payments, and that amount becomes a second lien on your property. You don't pay a penny on it until you sell the home, refinance, or pay off your first mortgage.
 
-That structure is worth sitting with for a second, because it's genuinely unusual in the mortgage world. No monthly payment. No interest accruing. Just a subordinate lien that gets repaid when you eventually exit the property. For a borrower who's had a temporary financial setback, that's a meaningful lifeline.
+That structure is worth sitting with for a second, because it's unusual in the mortgage world. No monthly payment. No interest accruing. Just a subordinate lien that gets repaid when you eventually exit the property. For a borrower who's had a temporary financial setback, that's a meaningful lifeline.
 
 What surprised me the first time I reviewed a partial claim file was how clean the mechanics were compared to, say, a [loan modification](/mortgage-loan-modification-options/) with a balloon payment. The deferred amount doesn't grow. HUD caps the total at 30% of the unpaid principal balance of the original mortgage. So if you owed $280,000 on your FHA loan when you went delinquent, the maximum partial claim HUD could issue is $84,000. That cap exists for a reason: this program wasn't designed to rescue borrowers from years of delinquency, it's designed to bridge a gap.
 
@@ -51,7 +51,7 @@ Here's where a lot of borrowers get tripped up: you don't apply for a partial cl
 
 The general sequence looks like this:
 
-**Step 1.** You miss payments and contact your servicer about [hardship options](/options-to-avoid-foreclosure-when-behind-on-payments/). Or your servicer contacts you. Either way, this conversation has to happen.
+**Step 1.** You miss payments and contact your servicer about [hardship options](/mortgage-loan-modification-options/). Or your servicer contacts you. Either way, this conversation has to happen.
 
 **Step 2.** The servicer evaluates whether you qualify. To get a partial claim, you generally need to demonstrate that the hardship causing your delinquency has been resolved or is resolving, that you can resume your regular mortgage payment going forward, and that you're between 1 and 12 months delinquent. Being current isn't the goal, but you also can't be more than 12 months behind.
 
@@ -69,7 +69,7 @@ A riskier scenario occurs when a homeowner falls eight months behind, receives a
 
 ## The Lien You Might Forget You Have
 
-I'll be honest: the part of partial claims that concerns me most isn't the terms, it's borrower memory. People sign the subordinate note, get current on their first mortgage, and genuinely forget the lien exists. Life moves on. Then five or seven years later, they go to sell or refinance, and they're surprised that there's a lien from HUD sitting on title.
+I'll be honest: the part of partial claims that concerns me most isn't the terms, it's borrower memory. People sign the subordinate note, get current on their first mortgage, and forget the lien exists. Life moves on. Then five or seven years later, they go to sell or refinance, and they're surprised that there's a lien from HUD sitting on title.
 
 That lien won't stop a sale, but it will consume proceeds. If you're selling in a tight equity situation, that matters. And if you're refinancing, the new lender will require it to be paid off unless HUD agrees to subordinate it (which HUD sometimes will do for rate-and-term refinances, but not always for cash-out).
 
@@ -92,7 +92,7 @@ Keep a copy of the promissory note and subordinate deed. Put it somewhere you'll
 | Loan Type Eligible | FHA only | Conventional, VA, USDA, FHA |
 | Best For | Temporary hardship resolved | Permanent income reduction |
 
-The honest answer is: it depends, and the research here is genuinely mixed on long-term outcomes. But I can give you a practical framework.
+The honest answer is: it depends, and the research here is mixed on long-term outcomes. But I can give you a practical framework.
 
 A **loan modification** changes the terms of your first mortgage. Typically the servicer extends your loan term, reduces your interest rate, or capitalizes arrears into a new balance. Your monthly payment might go down, but your loan balance often goes up, and the modification stays on your first lien permanently.
 
@@ -118,7 +118,7 @@ Multiple partial claims are possible, but only up to the 30% cap. Using one does
 
 [Freddie Mac's home buyer resources](https://myhome.freddiemac.com/) have solid explainers on how subordinate liens affect refinancing eligibility, which is worth reading before you commit to anything.
 
-If you want a thorough, independent walkthrough of loss mitigation options, the HUD-approved housing counselor network is free and genuinely useful. Look up a counselor through HUD's official directory before you talk to your servicer, if you can. The counselor works for you. The servicer, no matter how helpful they seem, does not.
+If you want a thorough, independent walkthrough of loss mitigation options, the HUD-approved housing counselor network is free and useful. Look up a counselor through HUD's official directory before you talk to your servicer, if you can. The counselor works for you. The servicer, no matter how helpful they seem, does not.
 
 For borrowers who want to go deeper on the mechanics of mortgage debt and your rights during default, resources like *The Mortgage Wars* or HUD-certified homebuyer guides (available on [Amazon](https://www.amazon.com/s?k=mortgage+default+borrower+rights+guide), note the site may earn a commission) can fill in the gaps a servicer conversation won't.
 
@@ -131,7 +131,3 @@ For borrowers who want to go deeper on the mechanics of mortgage debt and your r
 - [HUD Single Family Housing Policy Handbook 4000.1](https://www.hud.gov/program_offices/housing/sfh/handbook_4000-1): The definitive source for FHA loan servicing requirements and partial claim eligibility rules.
 - [Consumer Financial Protection Bureau Mortgage Servicing Rules](https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/mortgage-servicing/): Federal rules governing servicer obligations to offer loss mitigation options.
 - [Freddie Mac MyHome Advisor](https://myhome.freddiemac.com/): Practical guidance on how subordinate liens affect refinancing and home sale proceeds.
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

@@ -1,24 +1,27 @@
-{{ $tools := .Site.Data.tools }}
-{{ if $tools }}
-  {{ $hay := lower (printf "%s %s %s" .Title (delimit (.Params.categories | default slice) " ") (delimit (.Params.tags | default slice) " ")) }}
-  {{ $best := false }}{{ $bestScore := 0 }}
-  {{ range $tools }}
-    {{ $score := 0 }}
-    {{ range (.match | default slice) }}
-      {{ if in $hay . }}{{ $score = add $score 1 }}{{ end }}
-    {{ end }}
-    {{ if gt $score $bestScore }}{{ $bestScore = $score }}{{ $best = . }}{{ end }}
-  {{ end }}
-  {{ $title := "" }}{{ with $best }}{{ $title = .label }}{{ end }}
-  {{ with and $best (site.GetPage (strings.TrimSuffix "/" $best.url)) }}{{ $title = replaceRE `\s*[:,(].*$` "" .Title }}{{ end }}
-  {{ if $best }}
-  <aside class="dw-panel dw-panel-tool" aria-label="Related tool">
-    <div>
-      <small>Free tool</small>
-      <h2 class="dw-panel-title">{{ $title }}</h2>
-      <p>{{ $best.desc | default "A free interactive tool. Get results tailored to your situation in under a minute." }}</p>
-    </div>
-    <a href="{{ $best.url }}" class="dw-btn">Open the tool</a>
-  </aside>
-  {{ end }}
-{{ end }}
+{{- $t := lower .Title -}}
+{{- $cat := index (.Params.categories | default (slice "")) 0 -}}
+{{- $url := "" -}}
+{{- if findRE `closing cost` $t -}}{{- $url = "/closing-cost-estimator/" -}}
+{{- else if findRE `refinanc|cash-out|break-even` $t -}}{{- $url = "/refinance-break-even-calculator/" -}}
+{{- else if findRE `\bdenied\b|\bdenial` $t -}}{{- $url = "/mortgage-denial-rates-by-state/" -}}
+{{- else if findRE `\brent(ing)?\b` $t -}}{{- $url = "/rent-vs-buy-calculator/" -}}
+{{- else if findRE `debt-to-income|\bdti\b` $t -}}{{- $url = "/debt-to-income-calculator/" -}}
+{{- else if findRE `afford` $t -}}{{- $url = "/home-affordability-calculator/" -}}
+{{- else if findRE `document|checklist|paperwork` $t -}}{{- $url = "/mortgage-document-checklist/" -}}
+{{- else if findRE `\bpmi\b|mortgage insurance|monthly payment|\bpayment` $t -}}{{- $url = "/mortgage-payment-calculator/" -}}
+{{- else -}}
+  {{- $url = index (dict "Getting Started" "/home-affordability-calculator/" "Qualification" "/debt-to-income-calculator/" "Underwriting" "/mortgage-document-checklist/" "Refinancing" "/refinance-break-even-calculator/" "Cost Factors" "/mortgage-payment-calculator/" "Payments" "/mortgage-payment-calculator/" "Rates" "/mortgage-payment-calculator/" "Closing" "/closing-cost-estimator/" "Loan Types" "/mortgage-payment-calculator/") $cat | default "" -}}
+{{- end -}}
+{{- $desc := "" -}}{{- $title := "" -}}
+{{- range site.Data.tools -}}{{- if eq .url $url -}}{{- $desc = .desc -}}{{- $title = .label -}}{{- end -}}{{- end -}}
+{{- if eq $url "/closing-cost-estimator/" -}}{{- $title = "Closing Cost Estimator" -}}{{- $desc = "Itemize the closing costs to expect by state and loan type." -}}{{- end -}}
+{{- if and $url (ne $url .RelPermalink) $title -}}
+<aside class="dw-panel dw-panel-tool" aria-label="Related tool">
+  <div>
+    <small>Free tool</small>
+    <h2 class="dw-panel-title">{{ $title }}</h2>
+    <p>{{ $desc }}</p>
+  </div>
+  <a href="{{ $url }}" class="dw-btn">Open the tool</a>
+</aside>
+{{- end -}}

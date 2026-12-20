@@ -37,7 +37,7 @@ The interest rate is the price of borrowing the principal. Multiply it against y
 
 The APR starts with that rate and adds in many of the finance charges you pay to get the loan, then calculates what single yearly rate would produce the same total cost. Federal law (the Truth in Lending Act, implemented through Regulation Z) requires lenders to disclose it, so every lender is supposed to calculate it the same way. That's the point: a common yardstick.
 
-What typically gets included: origination fees, discount points, and mortgage insurance premiums on loans that have them. What typically doesn't: appraisal fees, [title insurance](/title-insurance-explained/), credit report fees, and similar third-party closing costs on a standard purchase loan. Lenders' treatment of a few items can vary, so don't assume the APR captures every dollar you'll pay at closing.
+What typically gets included: origination fees, discount points, and mortgage insurance premiums on loans that have them. What typically doesn't: appraisal fees, [title insurance](/what-are-typical-closing-costs-for-a-home-buyer/), credit report fees, and similar third-party closing costs on a standard purchase loan. Lenders' treatment of a few items can vary, so don't assume the APR captures every dollar you'll pay at closing.
 
 ## Worked example: same rate, different APR
 
@@ -98,8 +98,3 @@ A few cases where the shiny lower rate is the wrong call: you plan to sell withi
 - [Regulation Z (Truth in Lending), CFPB](https://www.consumerfinance.gov/rules-policy/regulations/1026/): the federal rule that defines how APR is calculated and disclosed.
 - [Freddie Mac, MyHome](https://myhome.freddiemac.com/): home buyer education on rates, points, and loan types.
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/): oversight of Fannie Mae and Freddie Mac and conforming loan limits.
-
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

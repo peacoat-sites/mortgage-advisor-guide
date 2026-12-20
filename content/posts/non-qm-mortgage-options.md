@@ -17,7 +17,7 @@ faqs:
  - q: "Do non-QM loans require mortgage insurance?"
    a: "Generally no. Most non-QM products don't use private mortgage insurance the way conventional loans do below 20% down. Instead, that risk is priced into the interest rate. The monthly payment might look similar, but the structure is different, and there's no PMI to cancel once you hit 20% equity."
  - q: "How much do non-QM interest rates vary right now?"
-   a: "The research here is genuinely mixed because the non-QM market is fragmented and pricing changes constantly. What I can say is that spreads above conventional rates have historically ranged from about 1% to more than 3%, depending on the product, borrower profile, and lender. Get current quotes from multiple brokers rather than relying on any published rate."
+   a: "The research here is mixed because the non-QM market is fragmented and pricing changes constantly. What I can say is that spreads above conventional rates have historically ranged from about 1% to more than 3%, depending on the product, borrower profile, and lender. Get current quotes from multiple brokers rather than relying on any published rate."
  - q: "Is my credit score less important with a non-QM loan?"
    a: "Not exactly. Credit score requirements vary by product, but most non-QM programs want at least a 620 to 640 minimum, and better scores still get better pricing. What's different is that a recent credit event that would disqualify you entirely from conventional financing might be acceptable in non-QM, particularly if you have compensating factors like significant reserves or a large down payment."
 author: "Mortgage Advisor Guide Editorial Team"
@@ -30,13 +30,13 @@ Most borrowers stop looking the moment a conventional lender says no. Don't. The
 
 Non-QM loans, non-qualified mortgages, don't conform to the Consumer Financial Protection Bureau's Ability-to-Repay/Qualified Mortgage rule. Sounds scary. In reality, it mostly means these loans can't be sold to government-sponsored enterprises and lenders get more flexibility in how they evaluate whether you can actually repay. They're not the predatory subprime junk from 2005. They're also not cheap, and loan officers won't mention the trade-offs unless you push.
 
-When I was underwriting at a regional bank in the early 2010s, we barely touched non-QM products. They had baggage from the financial crisis. But about five years later, when I started looking closer, I realized the space had become legitimately sophisticated and genuinely diverse. A lot of creditworthy people were getting locked out of homeownership because their income didn't look clean on a W-2, and that felt wrong.
+When I was underwriting at a regional bank in the early 2010s, we barely touched non-QM products. They had baggage from the financial crisis. But about five years later, when I started looking closer, I realized the space had become legitimately sophisticated and diverse. A lot of creditworthy people were getting locked out of homeownership because their income didn't look clean on a W-2, and that felt wrong.
 
 ## Who These Loans Are Actually For
 
 Brokers will tell you non-QM loans are "for the self-employed." That's true but incomplete. A freelancer pulling in $180,000 in annual deposits while her tax return shows $42,000 after deductions? Classic non-QM borrower. But it goes much further.
 
-Real estate investors with multiple financed properties routinely hit conventional loan caps, and products like Debt-Service Coverage Ratio (DSCR) loans evaluate the rental income, not the borrower's personal income. Foreign nationals buying U.S. property. Borrowers with a recent credit event, a bankruptcy discharged 13 months ago, or a short sale three years back. High-net-worth retirees with substantial assets but minimal reportable income. All of these hit walls with [conventional underwriting](/conventional-loan-requirements/). Non-QM was built around them.
+Real estate investors with multiple financed properties routinely hit conventional loan caps, and products like Debt-Service Coverage Ratio (DSCR) loans evaluate the rental income, not the borrower's personal income. Foreign nationals buying U.S. property. Borrowers with a recent credit event, a bankruptcy discharged 13 months ago, or a short sale three years back. High-net-worth retirees with substantial assets but minimal reportable income. All of these hit walls with [conventional underwriting](/mortgage-document-checklist/). Non-QM was built around them.
 
 What they share is a real ability to repay that doesn't show up neatly in a pay stub. The underwriting isn't loose; it's just different.
 
@@ -73,13 +73,11 @@ The non-QM space runs on brokers, which means pricing and terms vary way more th
 
 [Freddie Mac's home buyer resources](https://myhome.freddiemac.com/) focus on conventional products, but reviewing them helps you understand what you'd compare against if your situation ever moves into conventional lending territory.
 
-Documentation carries more weight in non-QM underwriting than most borrowers expect. These files don't run through automated underwriting; a human underwriter is evaluating you, with more discretion and also more subjectivity. Being organized, responding quickly to conditions, and keeping your cash flow clean in the months before you apply genuinely affects your odds.
+Documentation carries more weight in non-QM underwriting than most borrowers expect. These files don't run through automated underwriting; a human underwriter is evaluating you, with more discretion and also more subjectivity. Being organized, responding quickly to conditions, and keeping your cash flow clean in the months before you apply affects your odds.
 
 If you want to get into the technical weeds before you start shopping, [*The Mortgage Encyclopedia* by Jack Guttentag](https://www.amazon.com/Mortgage-Encyclopedia-Authoritative-Unconventional-Financing/dp/0071739084?tag=contentportfo-20) digs into loan product variations. (That's an affiliate link, and the site may earn a small commission.)
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ## Sources & References
 

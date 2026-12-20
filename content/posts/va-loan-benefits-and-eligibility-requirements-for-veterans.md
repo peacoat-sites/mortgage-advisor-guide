@@ -14,7 +14,7 @@ faqs:
  - q: "Does a VA loan take longer to close than a conventional loan?"
    a: "It can, mostly because of the VA appraisal process, which tends to take a bit longer than a standard conventional appraisal. An experienced lender who regularly does VA loans will have this dialed in. Avoid lenders who only do a handful of VA loans a year."
  - q: "Can I use a VA loan to buy a multi-family property?"
-   a: "Yes, up to four units, as long as you occupy one of the units as your primary residence. This is a genuinely powerful wealth-building angle that most people overlook."
+   a: "Yes, up to four units, as long as you occupy one of the units as your primary residence. This is a powerful wealth-building angle that most people overlook."
  - q: "What happens to my VA loan if I want to sell the house?"
    a: "You can sell anytime. If you've paid off the loan, your entitlement is restored (you'll need to apply for that restoration). If someone assumes your VA loan, be careful: your entitlement stays tied up until the loan is paid off unless the assumptor is also a qualifying veteran who agrees to substitute their entitlement."
  - q: "Is a VA loan only for single-family homes?"
@@ -103,7 +103,3 @@ If you're a veteran and you haven't looked seriously at this benefit, start with
 - [VA, Certificate of Eligibility](https://www.va.gov/housing-assistance/home-loans/eligibility/), Supports service length requirements by era
 
 *Photo: [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

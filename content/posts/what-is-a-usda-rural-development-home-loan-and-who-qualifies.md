@@ -30,13 +30,11 @@ Most coverage of USDA loans focuses on two things: "zero down payment" and "rura
 
 Here's what actually matters: the USDA Rural Development Single Family Housing Guaranteed Loan Program is one of the most underutilized loan products in the country, and it's being skipped by borrowers who almost certainly qualify. A common pattern is a buyer who ends up with an FHA loan and pays mortgage insurance for years when a USDA loan would have cost less from day one. That's not the buyer's fault. Most loan officers don't specialize in USDA, so they don't push it. Ask any lender you talk to whether they are USDA-approved, and ask for a USDA versus FHA cost comparison on the same home before you commit.
 
-Let me fix that.
-
 ## What a USDA Loan Actually Is
 
 The U.S. Department of Agriculture guarantees these loans through approved private lenders. "Guarantee" means if you default, USDA reimburses the lender for most of their loss. That backstop is what allows lenders to offer 100% financing with no down payment required.
 
-There are three USDA loan types. The one most buyers encounter is the Guaranteed Loan (Section 502), which is what I'm focused on here. There's also the Direct Loan, which USDA funds directly and targets very-low and low-income borrowers, often with payment subsidies. A third type covers home repair and rehabilitation. Most people asking "how do I get a USDA loan?" are asking about the Guaranteed program.
+There are three USDA loan types. The one most buyers encounter is the Guaranteed Loan (Section 502), which is the focus here. There's also the Direct Loan, which USDA funds directly and targets very-low and low-income borrowers, often with payment subsidies. A third type covers home repair and rehabilitation. Most people asking "how do I get a USDA loan?" are asking about the Guaranteed program.
 
 The Guaranteed program doesn't have income floors. It has income ceilings. That distinction trips people up constantly.
 
@@ -70,7 +68,7 @@ You must also be a U.S. citizen, a qualified noncitizen, or a U.S. national. And
 | FHA | 1.75% upfront MIP | 0.55%-1.05% annually | Varies by term and LTV; removable at 20% equity |
 | Conventional PMI | Varies | Varies | Cancels at 80% LTV |
 
-Here's where I'd slow down if this were your file on my desk.
+Here is where a careful review would slow down on a file like this.
 
 USDA loans have two fees: an upfront guarantee fee and an annual fee. As of 2026, the upfront fee is 1% of the loan amount, typically rolled into the loan. The annual fee is 0.35% of the outstanding loan balance, paid monthly.
 
@@ -92,7 +90,7 @@ The additional layer is USDA's own review and approval after your lender underwr
 
 Lenders pre-qualify you for USDA the same way they do any loan. The conversation should include both property eligibility and household income verification before you spend a nickel on inspections or appraisals.
 
-One thing I'd recommend: get a checklist before you start. If you want a structured resource, [The Complete Guide to Your First Home Purchase](https://www.amazon.com/s?k=first+time+home+buyer+guide+book) on Amazon covers the full mortgage application process in solid detail (note: we may earn a commission from qualifying purchases). USDA-specific nuances will still require lender guidance, but going in with the basics saves you from looking confused at the wrong moment.
+One recommendation: get a checklist before starting. For a structured resource, [The Complete Guide to Your First Home Purchase](https://www.amazon.com/s?k=first+time+home+buyer+guide+book) on Amazon covers the full mortgage application process in solid detail (note: we may earn a commission from qualifying purchases). USDA-specific nuances will still require lender guidance, but going in with the basics saves a buyer from looking confused at the wrong moment.
 
 ## Sources
 
@@ -101,7 +99,3 @@ One thing I'd recommend: get a checklist before you start. If you want a structu
 - [Consumer Financial Protection Bureau (CFPB): Owning a Home](https://www.consumerfinance.gov/owning-a-home/): Loan type comparisons and borrower education resources.
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/): Conforming loan limit data and mortgage market analysis useful for refinance planning.
 - [HUD Mortgagee Letter 2023-05](https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf): HUD letter on revised FHA annual mortgage insurance premium rates.
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

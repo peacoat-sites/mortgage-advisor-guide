@@ -90,7 +90,7 @@ Borrowers ask this all the time: can you speed it up? Here's the honest version:
 
 Respond to document requests the same day. Every 24-hour delay on your end is potentially a day added to the cycle. Keep your bank accounts boring during the process (no large transfers, no sudden deposits). Don't open new credit cards or finance a car. Don't change jobs.
 
-Also: if you're self-employed or have anything complicated about your finances, talk to a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) before you even apply. They can help you see your own file the way an underwriter will see it, which is a genuinely different perspective.
+Also: if you're self-employed or have anything complicated about your finances, talk to a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) before you even apply. They can help you see your own file the way an underwriter will see it, which is a different perspective.
 
 One more question worth asking your loan officer: "Has the underwriter reviewed my file yet, or is it still in queue?" There's a difference between "in underwriting" (sitting in a stack) and "with the underwriter" (actively being reviewed). Loan officers sometimes conflate these, and knowing which phase you're in changes how you should think about timing.
 
@@ -107,7 +107,3 @@ If you want to dig deeper into how lenders evaluate risk and what you can do to 
 ---
 
 *Photo: [Mikhail Nilov](https://www.pexels.com/@mikhail-nilov) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

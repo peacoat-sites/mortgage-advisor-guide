@@ -36,7 +36,7 @@ A jumbo loan is any mortgage that exceeds the conforming loan limit set for a gi
 
 For 2026, the baseline conforming loan limit for a single-family home is $832,750 in most U.S. counties. In high-cost areas like Los Angeles and San Francisco it reaches $1,249,125 (New York City is $1,209,750). Our [2026 conforming loan limits](/conforming-loan-limits/) table lists every county above the baseline. If your loan exceeds the applicable limit for your specific county, you're in jumbo territory. Not your purchase price. Your loan amount. So if you're buying a $900,000 home with a $200,000 down payment, your $700,000 loan is still conforming in most areas.
 
-This distinction matters before you start fantasizing about what you can afford. Check a [mortgage affordability guide](/how-much-house-can-i-afford/) to work backward from your target payment to a realistic loan amount before you fall in love with a property.
+This distinction matters before you start fantasizing about what you can afford. Check a [mortgage affordability guide](/home-affordability-calculator/) to work backward from your target payment to a realistic loan amount before you fall in love with a property.
 
 ## Credit Score Requirements for Jumbo Loans
 
@@ -48,7 +48,7 @@ Borrowers who believe they have excellent credit are often surprised by what sho
 
 ## Debt-to-Income Ratio: The Number That Can Kill Your Application
 
-DTI is where many deals fall apart. [Conventional loans allow debt-to-income](/conventional-loan-requirements/) (DTI) ratios up to 45%, sometimes 50% with compensating factors. Jumbo lenders are more conservative. Most want your total DTI, meaning all monthly debt obligations including the new mortgage payment divided by your gross monthly income, to come in at or below 43%. Many prefer 38% to 40%.
+DTI is where many deals fall apart. [Conventional loans allow debt-to-income](/mortgage-document-checklist/) (DTI) ratios up to 45%, sometimes 50% with compensating factors. Jumbo lenders are more conservative. Most want your total DTI, meaning all monthly debt obligations including the new mortgage payment divided by your gross monthly income, to come in at or below 43%. Many prefer 38% to 40%.
 
 When you're borrowing $1 million or more, even a small percentage difference in DTI represents a significant change in qualifying income. A borrower with a $15,000 monthly gross income and a $6,000 mortgage payment is already at 40% DTI before counting car payments, student loans, or minimum credit card payments. Before you apply, understand how these ratios work. The full breakdown of [how debt-to-income ratio affects mortgage qualification](/what-debt-to-income-ratio-do-you-need-for-a-home-loan/) can help you calculate where you stand before the lender does.
 
@@ -107,7 +107,7 @@ Today's rate environment is less predictable. Rates on jumbo loans fluctuate bas
 
 This makes comparison shopping essential. Get quotes from at least three lenders. Include regional banks and credit unions alongside national lenders. Many of the most competitive jumbo products come from institutions with large deposit bases that want to keep these loans in-house.
 
-The choice between a fixed-rate and adjustable-rate structure also matters more at this loan size. A 0.75% rate difference between a 30-year fixed and a 7/1 ARM represents thousands of dollars annually on a million-dollar loan. Understanding the structure of adjustable-rate products, including caps, margins, and adjustment frequency, is worth your time. Our comparison of [fixed vs. adjustable rate mortgage options](/fixed-vs-adjustable-rate-mortgage/) covers the mechanics in plain language.
+The choice between a fixed-rate and adjustable-rate structure also matters more at this loan size. A 0.75% rate difference between a 30-year fixed and a 7/1 ARM represents thousands of dollars annually on a million-dollar loan. Understanding the structure of adjustable-rate products, including caps, margins, and adjustment frequency, is worth your time. Our comparison of [fixed vs. adjustable rate mortgage options](/can-i-refinance-an-arm-mortgage/) covers the mechanics in plain language.
 
 Jumbo loans aren't impossible. Millions of borrowers close them every year, and when you're well-prepared, the process is manageable. The key word is prepared. Know your credit profile in detail, understand your verifiable income, calculate your reserves honestly, and give yourself more time than you think you need. A borrower who walks in with a clean, organized file and realistic expectations has a very different experience than one who assumed their income and credit were enough without doing the underlying math. Do the math first.
 

@@ -91,7 +91,7 @@ Predatory offers are the bigger danger. Be wary of anyone who:
 
 Every legitimate lender must give you a Loan Estimate within three business days of your application. Compare line by line: the interest rate, the APR, and the origination charges in Section A. Compare at least three.
 
-Also consider cash-out refinancing to pay off credit cards. It can lower your monthly bills, but you're converting unsecured debt into debt secured by your house. If the cards creep back up, you've doubled the exposure. Only do it if the spending that created the balances has genuinely stopped.
+Also consider cash-out refinancing to pay off credit cards. It can lower your monthly bills, but you're converting unsecured debt into debt secured by your house. If the cards creep back up, you've doubled the exposure. Only do it if the spending that created the balances has stopped.
 
 ## When you shouldn't refinance
 
@@ -112,7 +112,3 @@ If you're struggling, a [HUD-approved housing counselor](https://www.hud.gov/i_w
 
 
 *Photo: [Mikhail Nilov](https://www.pexels.com/@mikhail-nilov) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

@@ -57,7 +57,7 @@ Some lenders also want the donor's phone number so an underwriter can call to ve
 
 ## Paper Trail: The Part Nobody Warns You About
 
-Here's where things get genuinely complicated. The gift letter by itself is rarely enough. Underwriters want to see that the money actually came from the donor and landed in your account. That means documentation.
+Here's where things get complicated. The gift letter by itself is rarely enough. Underwriters want to see that the money actually came from the donor and landed in your account. That means documentation.
 
 Typically you'll need to show:
 
@@ -78,7 +78,7 @@ The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.go
 | FHA | Up to 100% gift allowed | Family members, close friends with defined interest | Gift letter + proof of donor withdrawal + proof of receipt |
 | VA/USDA | Gift funds generally allowed | Similar to FHA; verify with loan officer | Gift letter + proof of donor withdrawal + proof of receipt |
 
-For FHA loans, 100% of your down payment can come from gift funds. The minimum down payment is 3.5%, and every dollar of it can be a gift. That's genuinely borrower-friendly, and it's one of the underrated advantages of FHA that loan officers don't always highlight upfront.
+For FHA loans, 100% of your down payment can come from gift funds. The minimum down payment is 3.5%, and every dollar of it can be a gift. That's borrower-friendly, and it's one of the underrated advantages of FHA that loan officers don't always highlight upfront.
 
 Conventional loans are more nuanced. If you're putting down less than 20%, Fannie Mae requires that you contribute at least some of your own funds, which varies by the number of units and property type. For a single-family primary residence, gift funds can cover the entire minimum down payment at most LTV levels currently. But the rules shift if you're buying a second home or an investment property. For investment properties, gift funds aren't allowed at all on conventional loans. Period.
 
@@ -119,8 +119,6 @@ You generally don't, but the donor might have reporting obligations if the gift 
 This is mortgage fraud territory. If an underwriter finds evidence that a gift is actually a disguised loan, the loan will be denied, and depending on the circumstances, there can be legal consequences for both the borrower and the donor. It's not worth it. The documentation requirements exist precisely to prevent this.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

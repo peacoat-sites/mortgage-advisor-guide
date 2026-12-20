@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most people refinance at exactly the wrong time, for exactly the wrong reason. A common mistake is locking in a "great deal" without understanding the break-even math, which can cost an extra $14,000 or more over the life of the loan.
 
-So let's talk about 2026 specifically, because the conditions right now are genuinely different from the refinance booms most people use as a mental reference point.
+So let's talk about 2026 specifically, because the conditions right now are different from the refinance booms most people use as a mental reference point.
 
 ## The Rate Environment Nobody Predicted Correctly
 
@@ -36,7 +36,7 @@ To put it plainly, virtually every forecast heading into 2025 was wrong in some 
 
 As of mid-2026, rates are meaningfully off their 2023 peak but still nowhere near the 2020-2021 lows that sent half the country scrambling to refinance. That context matters enormously. Here's what most advice glosses over: a refinance doesn't just need to be "better than your current rate." It needs to be better *by enough* to justify the cost of doing it.
 
-Looking at the numbers from the past two years, many borrowers who originally locked in at 7.25% or higher in late 2022 and 2023 are now sitting in a genuinely compelling position. Current rates in your loan tier and credit profile landing anywhere from 150 to 200+ basis points below what you're paying? The math often works. We'll get to exactly how to test that.
+Looking at the numbers from the past two years, many borrowers who originally locked in at 7.25% or higher in late 2022 and 2023 are now sitting in a compelling position. Current rates in your loan tier and credit profile landing anywhere from 150 to 200+ basis points below what you're paying? The math often works. We'll get to exactly how to test that.
 
 ## The Break-Even Calculation That Loan Officers Rush Past
 
@@ -60,7 +60,7 @@ Run this too: if you're resetting a 30-year clock, calculate total interest paid
 
 If you bought or refinanced between mid-2022 and late 2023, you almost certainly have a rate north of 6.5%, possibly above 7%. That's the cohort with the most to gain if their credit profile has held steady or improved. A solid credit score (720+), meaningful remaining equity, and stable income makes this a straightforward case to at least run the numbers.
 
-[Cash-out refinances](/cash-out-refinance-explained/) are a separate beast. Yes, home values in many markets are still elevated compared to five years ago, which means real equity exists. But you're replacing a debt with a larger debt, at a rate that may or may not pencil out depending on what you're doing with the cash. Using equity to fund a high-return home renovation with documented comps can be rational. Using it to consolidate credit card debt that will likely creep back up typically creates problems, as the debt tends to accumulate again.
+[Cash-out refinances](/bad-credit-mortgage-refinance/) are a separate beast. Yes, home values in many markets are still elevated compared to five years ago, which means real equity exists. But you're replacing a debt with a larger debt, at a rate that may or may not pencil out depending on what you're doing with the cash. Using equity to fund a high-return home renovation with documented comps can be rational. Using it to consolidate credit card debt that will likely creep back up typically creates problems, as the debt tends to accumulate again.
 
 Borrowers with adjustable-rate mortgages are in a different position entirely. If you took a 5/1 or 7/1 ARM in 2019 or 2020, your initial fixed period may have already ended or will soon. Depending on where your caps land and where the index is tracking, locking into a fixed rate can be strong right now, even if the math isn't as obviously favorable as the 2021 refi boom.
 
@@ -101,7 +101,3 @@ There's a real argument for refinancing now if it works on its merits, rather th
 - [HUD, Refinancing Tips](https://www.hud.gov/topics/buying_a_home), government guidance on mortgage refinancing decisions
 
 *Photo: [Nataliya Vaitkevich](https://www.pexels.com/@n-voitkevich) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

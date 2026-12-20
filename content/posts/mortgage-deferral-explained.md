@@ -80,11 +80,11 @@ The process is more bureaucratic than lenders imply in their "we're here for you
 
 ## When Deferral Is the Right Move (and When It Isn't)
 
-Deferral makes sense when the hardship is genuinely temporary: a job loss with solid re-employment prospects, a medical event with a clear recovery timeline, a short-term income disruption you can document. The math works in your favor when the alternative is late payments, derogatory credit marks, or foreclosure proceedings.
+Deferral makes sense when the hardship is temporary: a job loss with solid re-employment prospects, a medical event with a clear recovery timeline, a short-term income disruption you can document. The math works in your favor when the alternative is late payments, derogatory credit marks, or foreclosure proceedings.
 
 It makes less sense when the hardship is structural. If your income dropped permanently, if you're underwater on the property, or if you're already carrying a partial claim from a previous hardship event, piling more deferred debt on top doesn't fix the underlying problem. A [loan modification](/mortgage-loan-modification-options/) that permanently lowers your payment might be the better path. Deferral and modification aren't mutually exclusive, but they serve different situations.
 
-One thing I'm genuinely uncertain about: the long-term default data on borrowers who've used deferral multiple times. The CFPB has tracked this, but the post-pandemic sample is still relatively young. I don't have high confidence in anyone who tells you definitively that serial deferral users perform just as well as never-deferred borrowers over a 15-year horizon. The honest answer is we don't know yet.
+One thing I'm uncertain about: the long-term default data on borrowers who've used deferral multiple times. The CFPB has tracked this, but the post-pandemic sample is still relatively young. I don't have high confidence in anyone who tells you definitively that serial deferral users perform just as well as never-deferred borrowers over a 15-year horizon. The honest answer is we don't know yet.
 
 ## Sources
 
@@ -97,7 +97,3 @@ One thing I'm genuinely uncertain about: the long-term default data on borrowers
 ---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

@@ -2,8 +2,9 @@
 title: "About Mortgage Advisor Guide"
 hide_title: true
 date: 2026-01-01
+lastmod: 2026-12-20
 draft: false
-description: "What Mortgage Advisor Guide covers, who writes it and how articles are produced."
+description: "Who runs Mortgage Advisor Guide, how articles and tools are produced, and the limits of what the site can tell you."
 layout: "about-page"
 ---
 
@@ -11,7 +12,12 @@ layout: "about-page"
 
 Mortgage Advisor Guide explains how mortgages work, from qualifying and choosing a loan type to closing and refinancing.
 
-## Who writes here
+## Who runs this site
+
+Mortgage Advisor Guide is owned and run by Stephen Brenish, who is responsible for everything published here: choosing topics, the tools and data pages, the editorial process, and fixing errors readers report. Articles are not reviewed by a licensed mortgage professional, so treat them as background reading before you talk to a lender or a HUD-approved housing counselor.
+
+## Who writes here
+
 
 Every article is published under one byline, the Mortgage Advisor Guide Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 

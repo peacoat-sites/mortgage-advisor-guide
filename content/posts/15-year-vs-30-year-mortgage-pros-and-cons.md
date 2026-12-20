@@ -19,7 +19,7 @@ faqs:
  - q: "What happens if I can't make a payment on a 15-year mortgage?"
    a: "The same thing that happens on a 30-year: after a period of delinquency your credit takes serious damage, and eventually the lender can initiate foreclosure. There's no special protection or grace period built into the loan type. This is exactly why payment affordability in a bad year, not just a normal year, should factor into your decision."
  - q: "Is a 20-year mortgage a reasonable middle ground?"
-   a: "It exists, and some lenders offer it, but it's much less common and you may not get the same rate competitiveness you'd see on a 15 or 30. For some borrowers it genuinely is a good fit, but you'll want to comparison shop carefully because the product isn't as standardized."
+   a: "It exists, and some lenders offer it, but it's much less common and you may not get the same rate competitiveness you'd see on a 15 or 30. For some borrowers it is a good fit, but you'll want to comparison shop carefully because the product isn't as standardized."
 author: "Mortgage Advisor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -55,7 +55,7 @@ The forced savings argument is legitimate. If you're someone who'd spend that $1
 
 There's also the rate advantage. Because you're paying principal down so aggressively early on, your equity position builds fast. Not gradually. A borrower two years into a 15-year mortgage has substantially more equity than someone two years into a 30-year on the same purchase price, even accounting for the rate difference. That matters if you ever need to refinance, access a home equity line, or just want to understand your real net worth.
 
-Then there's the psychological weight of debt. Some people genuinely cannot relax carrying a 30-year obligation. They lose sleep over it. They feel financially exposed. If that's you, the peace of mind from an accelerated payoff is worth something real, even if it doesn't show up in a spreadsheet.
+Then there's the psychological weight of debt. Some people cannot relax carrying a 30-year obligation. They lose sleep over it. They feel financially exposed. If that's you, the peace of mind from an accelerated payoff is worth something real, even if it doesn't show up in a spreadsheet.
 
 What is notable, though, is how often 15-year borrowers are stretching to qualify. They get approved at the outer limit of their debt-to-income ratio, which means there is nothing left over when anything goes wrong. One layoff, one HVAC replacement, one divorce proceeding, and suddenly the "responsible" choice was driving them toward a late payment or a modification request.
 
@@ -67,7 +67,7 @@ A scenario that plays out regularly is one where a borrower takes a 30-year mort
 
 This isn't theoretical. You can absolutely pay off a 30-year mortgage in 15 years if you make consistent additional principal payments. The difference is you weren't legally obligated to. That distinction feels abstract until you need it.
 
-The other angle worth taking seriously: what could that $1,000 monthly difference do elsewhere? If you're early in your career and you have room to max your 401(k), or your employer offers matching contributions you haven't fully captured, or you're carrying 22% APR credit card debt, redirecting that $1,000 into the lower mortgage payment and putting the difference to work elsewhere might come out ahead mathematically. The research here is genuinely mixed and depends heavily on market returns in the years you happen to be investing, but it's not a crazy argument. Serious financial planners make it regularly.
+The other angle worth taking seriously: what could that $1,000 monthly difference do elsewhere? If you're early in your career and you have room to max your 401(k), or your employer offers matching contributions you haven't fully captured, or you're carrying 22% APR credit card debt, redirecting that $1,000 into the lower mortgage payment and putting the difference to work elsewhere might come out ahead mathematically. The research here is mixed and depends heavily on market returns in the years you happen to be investing, but it's not a crazy argument. Serious financial planners make it regularly.
 
 I want to be careful not to oversell this. Investing the difference only wins if you actually invest the difference. If the $1,000 in breathing room becomes $1,000 in lifestyle inflation, a nicer car, more travel, subscriptions you barely use, then you've just paid more interest for nothing.
 
@@ -79,7 +79,7 @@ Historically, when the spread narrows (sometimes it compresses to 0.25 percentag
 
 ## Who Each Loan Actually Works For
 
-The 15-year tends to make the most sense for borrowers who have genuinely stable income (think tenured government employee, not commission-based salesperson), are buying well within their means, have a fully funded emergency reserve after closing, and have already captured tax-advantaged investment opportunities.
+The 15-year tends to make the most sense for borrowers who have stable income (think tenured government employee, not commission-based salesperson), are buying well within their means, have a fully funded emergency reserve after closing, and have already captured tax-advantaged investment opportunities.
 
 The 30-year tends to be the smarter call for first-time buyers still building financial stability, anyone with variable income, borrowers carrying any high-interest debt that should be paid down first, and people earlier in careers where the earnings trajectory is up but not yet realized.
 
@@ -103,7 +103,3 @@ The honest answer to "which is better" is that the 15-year wins the interest cos
 - [HUD, Buying a Home](https://www.hud.gov/topics/buying_a_home), federal guidance on mortgage decisions and homebuyer considerations
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

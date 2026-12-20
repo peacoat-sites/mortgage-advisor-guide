@@ -40,7 +40,7 @@ Both Fannie Mae and the Mortgage Bankers Association have weighed in for the res
 | MBA forecast | ~6.5% | Q3 and Q4 2026 |
 | Trump's stated goal | Below 6% | Not specified |
 
-The gap between the administration's goal and where the industry expects rates to land is meaningful. A quarter to half a point might not sound like much, but on a $400,000 loan, the difference between 6.0% and 6.5% is roughly $130 a month. Over 30 years, that's close to $47,000. Numbers like that are why buyers care so much about that sub-6% target, and why the current plateau is genuinely painful.
+The gap between the administration's goal and where the industry expects rates to land is meaningful. A quarter to half a point might not sound like much, but on a $400,000 loan, the difference between 6.0% and 6.5% is roughly $130 a month. Over 30 years, that's close to $47,000. Numbers like that are why buyers care so much about that sub-6% target, and why the current plateau is painful.
 
 <div class="stat-chart"><div class="sc-title">30-Year Fixed Rate: Actual vs. 2026 Forecasts</div><div class="sc-row"><span class="sc-label">Freddie Mac (Jul 16)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">6.5%</span></div><div class="sc-row"><span class="sc-label">MBA Q3 2026</span><span class="sc-track"><span class="sc-bar" style="width:99%"></span></span><span class="sc-val">6.5%</span></div><div class="sc-row"><span class="sc-label">MBA Q4 2026</span><span class="sc-track"><span class="sc-bar" style="width:99%"></span></span><span class="sc-val">6.5%</span></div><div class="sc-row"><span class="sc-label">Fannie Mae (rest of 2026)</span><span class="sc-track"><span class="sc-bar" style="width:98%"></span></span><span class="sc-val">6.4%</span></div><div class="sc-row"><span class="sc-label">Trump target</span><span class="sc-track"><span class="sc-bar" style="width:92%"></span></span><span class="sc-val">6%</span></div><div class="sc-src">Source: Freddie Mac, Fannie Mae, MBA, July 2026</div></div>
 
@@ -71,7 +71,3 @@ The $200 billion plan was real, the intention was real, and the one-day rate dro
 - [Trump Wants the Government to Buy Mortgages. Will That Lower Rates?, Money](https://money.com/trump-mortgage-rates-plan/) (January 15, 2026)
 
 *Photo: [Picas Joe](https://www.pexels.com/@picasjoe) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

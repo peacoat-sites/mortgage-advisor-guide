@@ -14,7 +14,7 @@ faqs:
  - q: "Can a title search miss something?"
    a: "Yes. A title search is only as good as the public records it can access. Forged documents, off-record claims, survey disputes, and certain types of fraud can slip through even a thorough search. That's a core reason owner's title insurance exists: it covers defects that weren't discovered before closing, not just ones that were."
  - q: "Do I need a title search if I'm paying cash?"
-   a: "No lender means no lender requirement, but that doesn't mean the risk disappears. A cash buyer who skips the title search and title insurance is taking on significant exposure. You'd be buying a property with no independent verification of ownership and no protection if a problem surfaces later. I'd never recommend skipping it regardless of how you're financing."
+   a: "No lender means no lender requirement, but that doesn't mean the risk disappears. A cash buyer who skips the title search and title insurance is taking on significant exposure. You'd be buying a property with no independent verification of ownership and no protection if a problem surfaces later. Skipping it is not advisable regardless of how the purchase is financed."
  - q: "What happens if the title search finds a problem?"
    a: "The closing doesn't automatically fall apart. Many title defects are resolvable: a lien can be paid off, a clerical error can be corrected with a new filing, a missing release can be obtained. The title company coordinates this process. If the defect is serious and can't be cleared, you typically have the right to cancel the contract under a standard title contingency."
  - q: "Can I do my own title search?"
@@ -105,8 +105,6 @@ If you want to go deeper on closing costs before you get to that stage, a [home-
 A title search feels like a background process you're not involved in, and most of the time, that's true. But when something surfaces, you want to understand what it means, what your rights are, and how to respond. The buyers who handle title problems calmly are always the ones who read the preliminary title report when it came in, asked questions about anything listed as an exception, and understood what they were buying before they signed. That can be you.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ## Sources & References
 

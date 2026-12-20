@@ -15,7 +15,7 @@ slug: "should-you-lock-your-rate-now-as-the-iran-ceasefire-collapses"
 affiliate_disclosure: true
 ---
 
-One week you're running affordability numbers thinking rates might crack below 6.5% again. The next week, ships are burning in the Strait of Hormuz and your mortgage quote just jumped by nearly $200 a month. That's where a lot of buyers and refinancers find themselves right now, and the float-vs-lock question has never felt more urgent or more genuinely hard to answer.
+One week you're running affordability numbers thinking rates might crack below 6.5% again. The next week, ships are burning in the Strait of Hormuz and your mortgage quote just jumped by nearly $200 a month. That's where a lot of buyers and refinancers find themselves right now, and the float-vs-lock question has never felt more urgent or more hard to answer.
 
 Here's what happened: President Trump declared the US-Iran ceasefire over, Iran responded by firing on commercial vessels near the Strait of Hormuz, and the 30-year fixed mortgage rate shot to 6.716% on July 9, 2026, up from 6.43% just one week prior according to [U.S. News and Mortgage News Daily](https://money.usnews.com/loans/mortgages/articles/mortgage-rates-today-july-9-2026). That's a massive move in a short window. And what makes it especially painful is that we've seen this exact movie before.
 
@@ -46,7 +46,7 @@ Those aren't abstract percentages. That's real money you'd owe every month for 3
 
 To be fair, there is a scenario where floating works. If the July 15 CPI report shows meaningful cooling, mortgage rates could dip in the days right after. Geopolitical situations are volatile, and a ceasefire renegotiation, even a shaky one, could briefly ease oil prices and pull rates back. Some borrowers who floated through the February spike and locked a few weeks later did fine.
 
-But here's the problem: that kind of timing requires you to watch the market daily and be ready to lock within hours of good news. Most buyers aren't set up to do that, and their loan officers aren't always quick enough either. The research I found on this is genuinely mixed. There's no reliable evidence that floating consistently beats locking when rates are this directionally uncertain. It's closer to a coin flip with asymmetric downside if you guess wrong.
+But here's the problem: that kind of timing requires you to watch the market daily and be ready to lock within hours of good news. Most buyers aren't set up to do that, and their loan officers aren't always quick enough either. The research I found on this is mixed. There's no reliable evidence that floating consistently beats locking when rates are this directionally uncertain. It's closer to a coin flip with asymmetric downside if you guess wrong.
 
 Fannie Mae's midyear projection, for what it's worth, puts the 30-year fixed averaging 6.4% for the remainder of 2026. No sub-6% rates are expected until at least late 2027 according to both Fannie Mae and NAHB. That's a pretty clear signal from one of the most forecasting-intensive institutions in housing: the ceiling hasn't gone away.
 
@@ -58,7 +58,7 @@ If you're still shopping and not yet in contract, the calculus is different. Rea
 
 If you're refinancing, the math is almost certainly not there unless your current rate is north of 7.5%. Below that, the break-even on refi costs probably extends longer than makes sense given the current rate environment.
 
-One thing worth being clear about: nobody, including the 60% of experts expecting rates to rise, actually knows what happens next. Geopolitics can reverse fast. Inflation data can surprise. A professional consultation with a licensed mortgage advisor who can run your specific numbers is genuinely worth the time right now, because the right move depends heavily on your loan size, your timeline, and how much payment volatility you can absorb.
+One thing worth being clear about: nobody, including the 60% of experts expecting rates to rise, actually knows what happens next. Geopolitics can reverse fast. Inflation data can surprise. A professional consultation with a licensed mortgage advisor who can run your specific numbers is worth the time right now, because the right move depends heavily on your loan size, your timeline, and how much payment volatility you can absorb.
 
 The real takeaway from this week isn't a prediction. It's that the free ride of hoping rates drift lower while you're still shopping is over for now. The cost of being wrong just got higher, and the window for borrowers to ignore that is closing fast.
 
@@ -70,7 +70,3 @@ The real takeaway from this week isn't a prediction. It's that the free ride of 
 - [Today's Mortgage Rates Rise Past 6.7%: July 9, 2026, U.S. News](https://money.usnews.com/loans/mortgages/articles/mortgage-rates-today-july-9-2026) (July 9, 2026)
 - [Will Interest Rates Go Down in July? Predictions 2026, The Mortgage Reports](https://themortgagereports.com/32667/mortgage-rates-forecast-fha-va-usda-conventional) (July 2, 2026)
 - [Should I Lock My Mortgage Rate Now? What the Ceasefire Means for Buyers, Better.com](https://better.com/content/should-i-lock-my-mortgage-rate-now-2026) (April 10, 2026)
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

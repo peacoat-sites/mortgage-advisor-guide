@@ -63,7 +63,7 @@ Ask your lender for the ARM Disclosure and the loan note before underwriting get
 
 A 5/2/5 cap structure means: maximum 5% jump at first adjustment, then 2% each year after, 5% lifetime ceiling above your start rate. A 2/2/5 is better for borrowers at that first adjustment. Lenders don't volunteer this breakdown. Ask point-blank.
 
-Also ask what the index is today and what your rate would be if the loan adjusted right now. That tells you whether the teaser rate is genuinely cheap or whether the margin is baked high enough to wipe out your savings at the first reset.
+Also ask what the index is today and what your rate would be if the loan adjusted right now. That tells you whether the teaser rate is cheap or whether the margin is baked high enough to wipe out your savings at the first reset.
 
 The ARM-to-fixed spread is real today. For the right borrower, it's worth considering. But "the right borrower" is a specific person, and the current macro picture, persistent inflation, an unresolved geopolitical mess, a Fed with no room to cut quickly, makes that refinance window shakier than a spreadsheet suggests. Talk to an independent mortgage advisor before you commit, not just the loan officer with a closing date in mind.
 

@@ -43,7 +43,7 @@ The median U.S. home price currently sits around $403,000. That's up 77% from ro
 
 CBS News asked the right question this week: could this law actually lower home prices? The cautious answer is: not directly, and not soon. The institutional investor ban removes a category of competition at the purchase level, but it doesn't build a single new home. Supply is the core problem, and a ban on a fraction of buyers doesn't solve a structural undersupply problem that's been building for over a decade.
 
-The law does try to address supply through other provisions, which I'll get to in a moment. But I want to be straightforward with you: if you're waiting for this law to bring prices down significantly before you buy, you may be waiting a long time. The better framing is that this law removes one pressure valve that's been contributing to competition in certain markets, particularly in the Sun Belt cities where institutional activity has been most concentrated.
+The law does try to address supply through other provisions, covered below. But to be straightforward: anyone waiting for this law to bring prices down significantly before buying may be waiting a long time. The better framing is that this law removes one pressure valve that's been contributing to competition in certain markets, particularly in the Sun Belt cities where institutional activity has been most concentrated.
 
 ## The Less-Discussed Provisions That Could Actually Move the Needle
 
@@ -61,13 +61,13 @@ If you're in the market today or planning to buy in the next twelve months, here
 
 In most markets, you probably won't feel the investor ban immediately. The buyers who were competing against you at the 350-plus home threshold likely weren't your direct competition for a $350,000 starter home anyway. The most active institutional buyers have generally concentrated in specific price bands and geographies, and their absence won't suddenly flood the market with available homes.
 
-What might shift, gradually, is the dynamic in specific metros where institutional concentration has been highest. Jacksonville, Atlanta, Phoenix, and parts of the Carolinas have seen the most activity. If you're a buyer in those markets, you might see slightly less competition at certain price points over the next year or two, though I wouldn't bet a purchase timeline on it.
+What might shift, gradually, is the dynamic in specific metros where institutional concentration has been highest. Jacksonville, Atlanta, Phoenix, and parts of the Carolinas have seen the most activity. If you're a buyer in those markets, you might see slightly less competition at certain price points over the next year or two, though it would be unwise to bet a purchase timeline on it.
 
 For FHA borrowers specifically, watch for updated multifamily loan limit guidance, which should come through HUD rulemaking after the law is signed. Those changes won't affect single-family purchase loans directly, but they signal a broader federal commitment to loosening financing friction in the housing market.
 
 The law also doesn't touch mortgage rates, obviously. If you're waiting for rates and affordability to align, that's a separate calculation entirely from what Congress just passed.
 
-Bipartisan legislation this sweeping passing with only five dissenting votes is genuinely rare right now. Whether this law delivers on its promise depends on implementation, on how aggressively the penalties are enforced, and on whether the supply-side provisions produce real housing starts over the next several years. Getting a consultation with a HUD-approved housing counselor or a mortgage professional familiar with your local market is still the most valuable step you can take before making any decisions. But understanding what you just signed up for as a citizen and potential borrower is a reasonable place to start.
+Bipartisan legislation this sweeping passing with only five dissenting votes is rare right now. Whether this law delivers on its promise depends on implementation, on how aggressively the penalties are enforced, and on whether the supply-side provisions produce real housing starts over the next several years. Getting a consultation with a HUD-approved housing counselor or a mortgage professional familiar with your local market is still the most valuable step you can take before making any decisions. But understanding what you just signed up for as a citizen and potential borrower is a reasonable place to start.
 
 ## Sources
 
@@ -77,7 +77,3 @@ Bipartisan legislation this sweeping passing with only five dissenting votes is 
 - [Could the ROAD to Housing Act actually lower home prices?](https://www.cbsnews.com/news/road-to-housing-act-home-prices-senate/) (June 23, 2026)
 - [The Five Republican Senators Who Voted Against the Bipartisan Housing Affordability Bill](https://time.com/article/2026/06/23/housing-bill-congress-senators-voted-against/) (June 23, 2026)
 - [What's in the 21st Century ROAD to Housing Act?](https://bipartisanpolicy.org/explainer/whats-in-the-21st-century-road-to-housing-act/) (June 24, 2026)
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

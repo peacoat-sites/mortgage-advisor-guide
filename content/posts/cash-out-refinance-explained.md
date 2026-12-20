@@ -42,7 +42,7 @@ Say your home is worth $400,000 and you owe $220,000. You want $60,000 for a ren
 
 What actually changes: your loan balance, your monthly payment, your interest rate, and the clock on your loan term. If you were 8 years into a 30-year mortgage, you've been paying it down for nearly a decade. A new 30-year mortgage resets that clock to zero. You're not just borrowing money. You're restructuring your entire mortgage.
 
-Lenders won't let you borrow against 100% of your home's value. Most conventional cash-out refinances cap your loan-to-value (LTV) ratio at 80%, meaning you must keep at least 20% equity in the home after closing. FHA cash-out loans allow up to 80% LTV as well, while VA cash-out loans can go up to 90% in some cases. Understanding the specifics of [conventional loan requirements](/conventional-loan-requirements/) and [FHA loan requirements and benefits](/fha-loan-requirements-and-benefits/) before you shop will help you figure out which program you actually qualify for.
+Lenders won't let you borrow against 100% of your home's value. Most conventional cash-out refinances cap your loan-to-value (LTV) ratio at 80%, meaning you must keep at least 20% equity in the home after closing. FHA cash-out loans allow up to 80% LTV as well, while VA cash-out loans can go up to 90% in some cases. Understanding the specifics of [conventional loan requirements](/mortgage-document-checklist/) and [FHA loan requirements and benefits](/fha-loan-requirements-and-benefits/) before you shop will help you figure out which program you actually qualify for.
 
 ## The Real Costs You Need to Calculate
 
@@ -97,13 +97,11 @@ The cash-out refinance process is similar to your original mortgage purchase, bu
 
 The right choice depends heavily on what rate you currently have and how much you need to borrow. If you locked in a sub-4% mortgage rate, doing a cash-out refi in a 6.5% to 7% rate environment could cost you hundreds of dollars more per month, even if the equity access sounds attractive. In that environment, a HELOC or home equity loan often makes more financial sense.
 
-For those still weighing what loan structure fits their longer-term financial picture, reading through the comparison of [30-year vs. 15-year mortgage](/15-year-vs-30-year-mortgage-pros-and-cons/) terms and [fixed vs. adjustable rate mortgage](/fixed-vs-adjustable-rate-mortgage/) options can sharpen your thinking before you sit down with a lender.
+For those still weighing what loan structure fits their longer-term financial picture, reading through the comparison of [30-year vs. 15-year mortgage](/15-year-vs-30-year-mortgage-pros-and-cons/) terms and [fixed vs. adjustable rate mortgage](/can-i-refinance-an-arm-mortgage/) options can sharpen your thinking before you sit down with a lender.
 
-A cash-out refinance can be a genuinely smart financial move, or it can quietly cost you years of equity and decades of higher payments. The difference usually comes down to whether the borrower did the math with clear eyes before signing. Get competing offers, calculate your true break-even, and make sure the loan you're agreeing to on paper reflects what your loan officer described verbally. If anything feels vague, ask for it in writing. You're using your home as collateral. That deserves full attention.
+A cash-out refinance can be a smart financial move, or it can quietly cost you years of equity and decades of higher payments. The difference usually comes down to whether the borrower did the math with clear eyes before signing. Get competing offers, calculate your true break-even, and make sure the loan you're agreeing to on paper reflects what your loan officer described verbally. If anything feels vague, ask for it in writing. You're using your home as collateral. That deserves full attention.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

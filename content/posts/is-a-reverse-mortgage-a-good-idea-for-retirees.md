@@ -29,7 +29,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 You've probably been thinking about this for a while. Maybe a neighbor mentioned it, or you caught an ad during the evening news, or your financial advisor brought it up and you weren't sure what to think. Reverse mortgages have been sold to retirees as a lifeline and dismissed by skeptics as a trap, and the truth is more complicated than either version.
 
-Here's what I tell people who ask me about this: a reverse mortgage can be a genuinely useful tool in the right situation. But the right situation is narrower than most people realize, and the fine print is where deals go sideways.
+Here's what I tell people who ask me about this: a reverse mortgage can be a useful tool in the right situation. But the right situation is narrower than most people realize, and the fine print is where deals go sideways.
 
 ## What You're Actually Agreeing To
 
@@ -37,7 +37,7 @@ Most reverse mortgages today are Home Equity Conversion Mortgages, or HECMs, ins
 
 That last sentence is where a lot of families get a shock they weren't expecting.
 
-The loan doesn't just disappear. Your heirs typically have about 6 months (sometimes extended to 12) to either repay the loan balance or sell the home. If the home has appreciated and there's equity left over after paying off the loan, they get it. If the loan balance has grown close to or past the home's value, they don't. The HECM program does have a non-recourse feature, meaning neither you nor your heirs can owe more than the home is worth at the time of sale, which is genuinely protective. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) has solid plain-language resources on this if you want to read the mechanics in detail before talking to a lender.
+The loan doesn't just disappear. Your heirs typically have about 6 months (sometimes extended to 12) to either repay the loan balance or sell the home. If the home has appreciated and there's equity left over after paying off the loan, they get it. If the loan balance has grown close to or past the home's value, they don't. The HECM program does have a non-recourse feature, meaning neither you nor your heirs can owe more than the home is worth at the time of sale, which is protective. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) has solid plain-language resources on this if you want to read the mechanics in detail before talking to a lender.
 
 ## When a Reverse Mortgage Actually Makes Sense
 
@@ -65,11 +65,9 @@ The research from Harold Abelson and others who've studied coordinated retiremen
 
 ---
 
-If a reverse mortgage is on your radar, the most useful thing you can do right now is get the counseling session before you talk to a lender. Go in informed. The session is genuinely useful, and it'll help you separate what the product can do from what the advertising suggests it can do. Those are often very different things.
+If a reverse mortgage is on your radar, the most useful thing you can do right now is get the counseling session before you talk to a lender. Go in informed. The session is useful, and it'll help you separate what the product can do from what the advertising suggests it can do. Those are often very different things.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

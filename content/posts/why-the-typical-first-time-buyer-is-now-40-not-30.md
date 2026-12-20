@@ -59,15 +59,13 @@ The age and market share numbers aren't just interesting statistics. They reflec
 
 If you're in your 30s and feeling behind, the data says you're not an exception. You're the median. That doesn't make affordability easier, but it does mean the strategies that made sense for a 28-year-old buyer in 2012 may not apply to you. A 30-year mortgage at 40 carries a different set of tradeoffs around retirement savings, mortgage insurance, and total interest paid than the same loan taken at 29.
 
-A few things worth considering, though none of this is personal financial advice and talking to a licensed mortgage professional before making any decisions is genuinely worth your time:
+A few things worth considering, though none of this is personal financial advice and talking to a licensed mortgage professional before making any decisions is worth your time:
 
 Builder incentives and rate buydowns are more available right now than they've been in years. If you're open to new construction, November 2026 is an unusually favorable moment to ask what a builder will do on rate or price. Resale inventory is frozen because sellers are locked in at low rates, so don't hold your breath waiting for a flood of listings. And if you're counting on a large inheritance to solve the down payment problem, you're not alone, but that's also not a plan you can count on with any certainty.
 
 The housing market has changed structurally. The 40-year-old first-time buyer isn't a temporary blip. Without meaningful shifts in supply, income growth, or rates, that number is likely to stay right where it is or keep climbing.
 
 ---
-
-*This article is for informational purposes only. Mortgage markets move quickly and individual situations vary widely. Please consult a licensed mortgage professional or housing counselor before making financing decisions.*
 
 ## Sources
 
@@ -78,7 +76,3 @@ The housing market has changed structurally. The 40-year-old first-time buyer is
 - [Prosperity Direct: Market Update, November 6, 2026](https://www.prosperity-direct.com/blog/market-update-november-6-2026) (published November 6, 2026)
 
 *Photo: [Ketut Subiyanto](https://www.pexels.com/@ketut-subiyanto) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

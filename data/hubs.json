@@ -54,7 +54,7 @@
    {
     "name": "What PMI costs each month",
     "text": "Your premium depends on your down payment, credit score, loan type and the insurer your lender uses. The same loan amount can carry very different monthly PMI costs.",
-    "url": "/average-cost-of-private-mortgage-insurance-per-month/"
+    "url": "/pmi-explained-mortgage/"
    },
    {
     "name": "Dropping PMI",
@@ -109,12 +109,12 @@
    {
     "name": "Look for down payment help",
     "text": "Many programs called grants are really forgivable or deferred second loans, so check whether you would ever have to repay the money. Also compare the rate on the first mortgage, because assistance can come with a higher one.",
-    "url": "/mortgage-down-payment-grants/"
+    "url": "/mortgage-down-payment-options/"
    },
    {
     "name": "Gather your documents",
     "text": "Expect to provide two years of W-2s, recent pay stubs, tax returns, and statements for every account you hold, with every page included. Any large deposit that isn't a paycheck will need a paper trail showing where it came from.",
-    "url": "/home-loan-application-checklist/"
+    "url": "/mortgage-document-checklist/"
    },
    {
     "name": "Budget for closing costs",
@@ -129,7 +129,7 @@
    {
     "name": "Get through underwriting",
     "text": "The underwriter checks your credit, your ability to repay, and the property itself, and will usually ask for more documents along the way. Once every condition is cleared, you get a Clear to Close and can move to settlement.",
-    "url": "/mortgage-underwriting-process/"
+    "url": "/what-do-mortgage-underwriters-look-for/"
    }
   ],
   "meta": "Start your home purchase with an affordability calculator and clear steps: preapproval, down payment, documents, closing costs, contingencies, and underwriting."
@@ -457,7 +457,7 @@
    {
     "name": "Application paperwork",
     "text": "Having your documents ready speeds things up, and self-employed borrowers need more of them, such as two years of tax returns and business bank statements. A checklist keeps everything in one place.",
-    "url": "/home-loan-application-checklist/"
+    "url": "/mortgage-document-checklist/"
    }
   ],
   "meta": "Check your debt-to-income ratio and see what else lenders weigh: credit score, income type, student loans, down payment and paperwork."
@@ -477,7 +477,7 @@
    {
     "name": "15-year vs. 30-year and ARMs",
     "text": "A 15-year fixed loan usually carries a lower rate than a 30-year but a higher monthly payment. An adjustable-rate loan often starts lower than a fixed one, with the risk that the rate can rise later.",
-    "url": "/mortgage-rates-today-explained/"
+    "url": "/current-mortgage-rates/"
    },
    {
     "name": "Interest rate vs. APR",
@@ -561,7 +561,7 @@
    {
     "name": "Itemizing vs. the standard deduction",
     "text": "Most mortgage deductions only help if your itemized deductions on Schedule A add up to more than the standard deduction. The standard deduction changes every year, so compare against the current IRS figure for your filing status.",
-    "url": "/mortgage-tax-benefits/"
+    "url": "/mortgage-interest-deduction/"
    },
    {
     "name": "Mortgage interest deduction",
@@ -571,7 +571,7 @@
    {
     "name": "Property taxes and the SALT cap",
     "text": "Property taxes are deductible only as part of the state and local tax deduction, capped at $40,400 per household in 2026. This area keeps changing, so confirm current rules with a tax professional.",
-    "url": "/mortgage-tax-benefits/"
+    "url": "/mortgage-interest-deduction/"
    },
    {
     "name": "Points on a purchase loan",
@@ -591,12 +591,12 @@
    {
     "name": "Capital gains exclusion when you sell",
     "text": "If you lived in the home as your primary residence for at least two of the five years before the sale, you can exclude up to $250,000 of gain, or $500,000 for married couples filing jointly.",
-    "url": "/mortgage-tax-benefits/"
+    "url": "/mortgage-interest-deduction/"
    },
    {
     "name": "Mortgage insurance premiums",
     "text": "The rules for deducting PMI or FHA mortgage insurance premiums have changed several times. Confirm whether the deduction applies for your tax year with a tax professional before counting on it.",
-    "url": "/mortgage-tax-benefits/"
+    "url": "/mortgage-interest-deduction/"
    }
   ],
   "meta": "See which mortgage tax breaks may apply to you: interest, property taxes, points, closing costs and the home sale exclusion, and when itemizing pays off."

@@ -26,7 +26,7 @@ faqs:
     a: "This is the scenario lenders worry about, which is why builder vetting is strict. Your loan agreement will specify what happens; typically you'd need to find a replacement builder approved by the lender and negotiate how remaining draws are handled. It's messy. Vet your builder thoroughly before you close. Check their license status, get references from recent clients (not the references they hand you, actual recent buyers you find independently), and verify they have adequate general liability and workers' comp coverage."
 ---
 
-Only about 22% of new-home builders are aware that a one-time close construction loan even exists as an option. That number comes from a National Association of Home Builders survey, and every time I see it, I think about all the people who went the harder, more expensive route simply because nobody told them there was a better one.
+Only about 22% of new-home builders are aware that a one-time close construction loan even exists as an option. That number comes from a National Association of Home Builders survey, and it points to all the people who went the harder, more expensive route simply because nobody told them there was a better one.
 
 If you're reading this, you're probably somewhere between "we want to build instead of buy" and "okay but how does any of this actually work." Maybe you've done some searching and hit walls of jargon. Maybe someone at a bank mentioned a construction loan and then your eyes glazed over. That's fine. That's exactly where most people start.
 
@@ -83,7 +83,7 @@ The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) sets the conf
 
 **First-time buyer in suburban Ohio, $310,000 build, FHA one-time close, 620 credit score** → 3.5% down ($10,850), single qualification → Project finished 6 weeks late due to supply delays; because the loan was already closed and the rate was locked, the delay was inconvenient but not financially catastrophic the way it might have been with an expiring rate lock on a second loan.
 
-That last scenario is something I want to emphasize. Build delays are normal. Supply chains are still inconsistent in many regions. A one-time close loan's locked rate doesn't expire the way a standard mortgage rate lock does during construction. That's not marketing language. It's a genuine structural advantage.
+That last scenario deserves emphasis. Build delays are normal. Supply chains are still inconsistent in many regions. A one-time close loan's locked rate doesn't expire the way a standard mortgage rate lock does during construction. That's not marketing language. It's a structural advantage.
 
 ## Things to Watch Out For
 
@@ -104,7 +104,3 @@ Also: read the builder contract carefully before you close. The lender will want
 ---
 
 *Photo: [Ryan  Stephens](https://www.pexels.com/@rstephens) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

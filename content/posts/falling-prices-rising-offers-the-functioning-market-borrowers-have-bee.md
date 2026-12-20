@@ -75,7 +75,7 @@ But here's the nuance: this market still varies dramatically by region and prope
 
 ---
 
-The housing market in mid-2026 is genuinely different than it was in 2023 or 2024, but it's not the fantasy scenario that early-stage buyers have been imagining. Sellers have lost leverage, which is real and valuable. Rates, however, have not budged. The advantage you've gained is negotiating power, not financing power. That's still worth something. It means you can buy without desperation. It means the price you pay is closer to what something is actually worth. In a market that's been irrational for years, functioning is actually a huge step forward. Just don't mistake it for cheap.
+The housing market in mid-2026 is different than it was in 2023 or 2024, but it's not the fantasy scenario that early-stage buyers have been imagining. Sellers have lost leverage, which is real and valuable. Rates, however, have not budged. The advantage you've gained is negotiating power, not financing power. That's still worth something. It means you can buy without desperation. It means the price you pay is closer to what something is actually worth. In a market that's been irrational for years, functioning is actually a huge step forward. Just don't mistake it for cheap.
 
 ## Sources
 
@@ -83,7 +83,3 @@ The housing market in mid-2026 is genuinely different than it was in 2023 or 202
 - [A 'functioning' housing market has arrived, report suggests](https://www.realestatenews.com/2026/07/01/a-functioning-housing-market-has-arrived-report-suggests) (July 1, 2026)
 - [Fed interest rate decision June 2026: Fed holds rates steady](https://www.cnbc.com/2026/06/17/fed-interest-rate-decision-june-2026.html) (June 17, 2026)
 - [June 2026 Real Estate Market Update](https://www.churchillmortgage.com/articles/june-2026-real-estate-market-update) (June 2026)
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

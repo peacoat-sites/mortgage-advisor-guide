@@ -34,11 +34,11 @@ Here's a concrete look at how the rate spike translates to actual monthly paymen
 | 6.30% (Apr 2026) | $320,000 | $1,983 | +$64/mo |
 | 6.69% (Aug 2026) | $320,000 | $2,063 | +$144/mo |
 
-That's $144 more [per month](/average-cost-of-private-mortgage-insurance-per-month/) than a buyer would have paid in February. Over a year, that's $1,728 out of pocket just because of timing. Nobody can control rates. But you should go in with clear eyes about what today's rate actually costs you, not what you hoped rates would be six months ago.
+That's $144 more [per month](/pmi-explained-mortgage/) than a buyer would have paid in February. Over a year, that's $1,728 out of pocket just because of timing. Nobody can control rates. But you should go in with clear eyes about what today's rate actually costs you, not what you hoped rates would be six months ago.
 
 ## The Weird Upside: Sellers Are Hurting Too
 
-Here's what makes this market genuinely strange. Rates are at a year-high AND buyers have more negotiating power than they've had in years. Those two things don't usually go together.
+Here's what makes this market strange. Rates are at a year-high AND buyers have more negotiating power than they've had in years. Those two things don't usually go together.
 
 Redfin data shows there are currently 51% more home sellers than buyers. That's not a slight imbalance. That's a real buyer's market in terms of supply. Sellers sitting on homes that won't move are offering concessions: closing cost credits, rate buydowns, repair allowances, price cuts. A seller paying 1.5 points toward your rate buydown on a $400,000 loan is worth $6,000 at closing. That's real money and it directly offsets some of the rate pain.
 
@@ -56,7 +56,7 @@ This mistake costs many people more than almost anything else in home financing.
 
 First, if rates drop significantly, every buyer sitting on the sidelines re-enters the market at once. Prices spike. Your lower rate saves you $150 a month but the home costs $30,000 more. You've lost.
 
-Second, nobody knows when rates will drop or by how much. The Realtor.com forecast mentioned above is genuinely uncertain, and the Fed's posture right now is not pointing toward imminent cuts.
+Second, nobody knows when rates will drop or by how much. The Realtor.com forecast mentioned above is uncertain, and the Fed's posture right now is not pointing toward imminent cuts.
 
 Third, you're still paying rent while you wait. If your rent is $2,000 a month and you wait 18 months, that's $36,000 that built zero equity.
 
@@ -64,13 +64,13 @@ Waiting isn't inherently wrong. If you can't afford the payments at today's rate
 
 ## How to Think About Buying in August 2026
 
-If you're genuinely financially ready, here's the real decision framework. Can you afford the payment at 6.69% without it breaking your budget? Not "kind of," not "we'll make it work." Actually comfortably afford it? If yes, the inventory and concession environment right now is genuinely favorable. Negotiate hard. Ask for closing cost credits or a seller-funded rate buydown. Get an inspection. Take your time.
+If you're financially ready, here's the real decision framework. Can you afford the payment at 6.69% without it breaking your budget? Not "kind of," not "we'll make it work." Actually comfortably afford it? If yes, the inventory and concession environment right now is favorable. Negotiate hard. Ask for closing cost credits or a seller-funded rate buydown. Get an inspection. Take your time.
 
 If the payment is a stretch at today's rates, don't buy right now. Not because rates will definitely fall and save you, but because stretching into a mortgage that stresses your monthly cash flow is how people end up in real trouble when anything else goes wrong, and things always go wrong eventually.
 
 Talk to a HUD-approved housing counselor (free, and they're not trying to sell you a loan) and at least two or three lenders before committing to anything. The spread between lender quotes right now can be meaningful, sometimes half a point or more, and that's worth the extra few hours of shopping.
 
-This market is genuinely complicated, and the honest answer to "should I buy in August 2026" is: it depends on your specific numbers, not on where rates might go. What I can tell you is that the conditions for buyers who ARE ready are better than the scary headline rate suggests. Don't let the rate freeze you into paralysis, but don't let anyone minimize what 6.69% actually costs you either.
+This market is complicated, and the honest answer to "should I buy in August 2026" is: it depends on your specific numbers, not on where rates might go. What I can tell you is that the conditions for buyers who ARE ready are better than the scary headline rate suggests. Don't let the rate freeze you into paralysis, but don't let anyone minimize what 6.69% actually costs you either.
 
 ## Sources
 - [Mortgage Rates Hit Highest Level Since August 2025](https://www.rismedia.com/2026/07/16/mortgage-rates-hit-highest-level-since-august-2025/) (July 16, 2026)
@@ -81,7 +81,3 @@ This market is genuinely complicated, and the honest answer to "should I buy in 
 - [August Mortgage Outlook: Rates Heading Higher](https://www.nerdwallet.com/mortgages/news/mortgage-outlook-august-2026) (August 3, 2026)
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

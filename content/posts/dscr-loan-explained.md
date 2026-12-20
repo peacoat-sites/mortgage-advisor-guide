@@ -31,7 +31,7 @@ Roughly 40% of DSCR loan applications get denied not because the property is a b
 
 DSCR loans have quietly become one of the most popular tools for real estate investors since conventional lenders tightened [income documentation](/mortgage-income-documentation/) requirements. But most of the coverage out there is either written by someone trying to sell you one, or so full of acronyms it reads like a compliance manual. Let's fix that.
 
-The short version: a DSCR loan lets you qualify based on the property's rental income instead of your personal W-2. No tax returns. No pay stubs. No employer verification call. The lender is betting on the cash flow of the building, not your salary. That's genuinely powerful if you understand the mechanics. It's also how people end up with loans they can't manage if they don't.
+The short version: a DSCR loan lets you qualify based on the property's rental income instead of your personal W-2. No tax returns. No pay stubs. No employer verification call. The lender is betting on the cash flow of the building, not your salary. That's powerful if you understand the mechanics. It's also how people end up with loans they can't manage if they don't.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>DSCR = gross rental income divided by monthly debt payment; most lenders require 1.20 or higher.</li><li>No personal income documentation required, the property qualifies itself.</li><li>Down payments typically run 20-25%; rates currently run 1-2 points above conventional investor loans.</li><li>Short-term rentals (Airbnb) count, but lenders use conservative income estimates, often 75% of projected gross.</li><li>Credit score floors are real: most DSCR lenders want 660+, with better pricing at 720+.</li></ul></div>
 
@@ -89,7 +89,7 @@ The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.go
 
 The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) doesn't back DSCR loans (Fannie and Freddie don't purchase them), which is exactly why they exist in the non-QM space. Without GSE backing, lenders hold these loans or sell them to private investors, which is also why rates run higher and guidelines vary more from lender to lender than they do with conventional products.
 
-That variability is actually something I tell people to use in their favor. I made the mistake early on of assuming all DSCR lenders had similar guidelines. They don't. One lender might cap loan amounts at $1.5 million; another goes to $3 million. One might allow a 0.75 DSCR in certain markets; another has a hard 1.20 floor. Shopping two or three lenders before committing is not just advisable, it's genuinely likely to change your outcome.
+That variability is actually something I tell people to use in their favor. I made the mistake early on of assuming all DSCR lenders had similar guidelines. They don't. One lender might cap loan amounts at $1.5 million; another goes to $3 million. One might allow a 0.75 DSCR in certain markets; another has a hard 1.20 floor. Shopping two or three lenders before committing is not just advisable, it's likely to change your outcome.
 
 ## Sources
 
@@ -102,7 +102,3 @@ That variability is actually something I tell people to use in their favor. I ma
 ---
 
 *Photo: [Lukas Kosc](https://www.pexels.com/@lukas-kosc-525097851) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

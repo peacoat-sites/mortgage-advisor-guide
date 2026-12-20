@@ -15,7 +15,7 @@ faqs:
  - q: "Will a loan modification hurt my credit score?"
    a: "Yes, typically. The missed payments leading up to the modification will have already done damage, and the modification itself may be noted on your credit report. However, a modification that keeps you in the home and current going forward generally causes far less long-term credit damage than a completed foreclosure."
  - q: "Can I get a loan modification if I'm not yet behind on payments?"
-   a: "Some servicers offer what's called a 'non-delinquent modification' for borrowers facing imminent hardship. This is harder to get than it sounds, and not all servicers participate. If you can see the problem coming before you miss a payment, call immediately. That's genuinely the best time to start the conversation."
+   a: "Some servicers offer what's called a 'non-delinquent modification' for borrowers facing imminent hardship. This is harder to get than it sounds, and not all servicers participate. If you can see the problem coming before you miss a payment, call immediately. That's the best time to start the conversation."
  - q: "What's the difference between a forbearance and a deferral?"
    a: "Forbearance pauses or reduces your payments for a defined period. A deferral typically moves the missed payments to the end of your loan as a non-interest-bearing balance due at payoff. Deferral is often the resolution offered after a forbearance period ends, if your financial situation has stabilized. They work in sequence, not as alternatives to each other."
  - q: "If I do a short sale, will I owe taxes on the forgiven debt?"
@@ -44,7 +44,7 @@ One more thing: don't lead with panic. Lead with a request for a "complete loss 
 
 Forbearance is a temporary pause or reduction in payments. It does not erase what you owe.
 
-This seems obvious when stated plainly, but during the COVID-19 forbearance programs, thousands of borrowers genuinely believed their missed payments were forgiven. They weren't. When the forbearance period ended, servicers had to offer options for repaying those months, but the debt was always there. Some servicers initially tried to demand lump-sum repayment of all missed payments immediately, which caused a separate wave of panic. The CFPB stepped in with guidance to prevent that from happening automatically, but the point stands: always ask exactly how the deferred amounts will be collected before you agree to anything.
+This seems obvious when stated plainly, but during the COVID-19 forbearance programs, thousands of borrowers believed their missed payments were forgiven. They weren't. When the forbearance period ended, servicers had to offer options for repaying those months, but the debt was always there. Some servicers initially tried to demand lump-sum repayment of all missed payments immediately, which caused a separate wave of panic. The CFPB stepped in with guidance to prevent that from happening automatically, but the point stands: always ask exactly how the deferred amounts will be collected before you agree to anything.
 
 Forbearance works best for temporary hardship. A job loss with a new job already lined up. A medical event with a defined recovery window. A natural disaster. If your hardship is permanent or open-ended, forbearance mostly delays the reckoning rather than solving it. Use the breathing room to pursue something more durable.
 
@@ -68,13 +68,13 @@ One honest caveat: modifications typically extend the life of your loan, and the
 | Repayment Plan | 6+ months | 1-2 months behind with stabilized income | Adds to regular payment; requires monthly budget cushion |
 | Partial Claim | Varies | Borrowers with FHA loans and temporary hardship | Program-specific eligibility rules |
 
-These three options are less discussed but genuinely useful depending on your situation.
+These three options are less discussed but useful depending on your situation.
 
 **Reinstatement** means paying everything owed in one lump sum: all missed payments, all late fees, all servicer-assessed costs. The loan resumes as if nothing happened. It's the cleanest exit from delinquency, but obviously it requires having the money. If you have family who can help, or a 401(k) loan (worth thinking through carefully with a financial advisor), reinstatement closes the door on foreclosure immediately.
 
 **Repayment plans** spread the overdue balance across several months on top of your regular payment. If you're one or two months behind and your income has stabilized, this is often the fastest path back to current status. A common structure might add a fixed amount per month for six months until the arrears are cleared. Servicers are generally willing to offer these for smaller delinquencies. The catch: you need enough cushion in your monthly budget to handle the higher payment during the catch-up period. If you're already stretched thin, a repayment plan that loads $400 extra onto your payment for six months may just create the next default.
 
-**Partial claims** are specific to FHA loans and a few other government-backed products. With an FHA partial claim, HUD essentially makes an interest-free second loan to bring your first mortgage current. You don't repay that second loan until you sell the home, refinance, or pay off the first mortgage. It's genuinely useful, and lots of FHA borrowers don't know it exists. If your loan is FHA-insured, ask specifically about this before you accept any other loss mitigation offer.
+**Partial claims** are specific to FHA loans and a few other government-backed products. With an FHA partial claim, HUD essentially makes an interest-free second loan to bring your first mortgage current. You don't repay that second loan until you sell the home, refinance, or pay off the first mortgage. It's useful, and lots of FHA borrowers don't know it exists. If your loan is FHA-insured, ask specifically about this before you accept any other loss mitigation offer.
 
 ## When the House Has to Go
 
@@ -102,7 +102,3 @@ If you want to go in better prepared, Erik Whitman's *Foreclosure Prevention Wor
 - [CFPB, What to do if you can't pay your mortgage](https://www.consumerfinance.gov/housing/housing-insecurity/help-for-homeowners/), Steps for contacting servicers and loss mitigation options
 
 *Photo: [Kris Møklebust](https://www.pexels.com/@moklebust) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

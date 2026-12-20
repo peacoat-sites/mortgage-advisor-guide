@@ -24,7 +24,7 @@ faqs:
   - q: "What happens if one of my two years of income was much lower than the other?"
     a: "Lenders typically average the two years. If the lower year pulls your average down significantly, some lenders will look at a declining income trend as a red flag and may decline the file even if the average technically qualifies. If year two is higher than year one, you're generally fine. If year two is lower, expect more scrutiny."
   - q: "Does my business structure (LLC, S-Corp, sole proprietor) affect how I qualify?"
-    a: "Yes, meaningfully. Sole proprietors (Schedule C filers) have the most straightforward documentation path. S-Corp owners need to provide both personal returns and the corporate return (Form 1120S), and lenders typically add back your share of net business income from the K-1. Partnership income adds another layer. The more complex the structure, the more critical it is to find a loan officer who genuinely understands business returns, not just someone who says they do."
+    a: "Yes, meaningfully. Sole proprietors (Schedule C filers) have the most straightforward documentation path. S-Corp owners need to provide both personal returns and the corporate return (Form 1120S), and lenders typically add back your share of net business income from the K-1. Partnership income adds another layer. The more complex the structure, the more critical it is to find a loan officer who understands business returns, not just someone who says they do."
 ---
 
 Roughly 16% of American workers are self-employed. And yet, based on mortgage industry data, you'd think that number was closer to 2%, because self-employed applicants are almost always braced for a fight before the conversation even begins.
@@ -33,7 +33,7 @@ A 2023 Fannie Mae survey found that **self-employed borrowers are approved at a 
 
 It is worth being direct about how difficult the process can be. A freelance graphic designer with $140,000 in annual revenue, a 760 credit score, and two years of clean tax returns should not be harder to approve than a salaried employee making $85,000. But in practice, it often was. The rules aren't designed to be cruel, they're just blunt instruments.
 
-So let's talk about what actually happens, what the numbers look like, and where self-employed borrowers genuinely can make things easier for themselves.
+So let's talk about what actually happens, what the numbers look like, and where self-employed borrowers can make things easier for themselves.
 
 ---
 
@@ -120,7 +120,7 @@ That's why your choice of loan officer matters more than you might think. A brok
 
 ## What You Can Actually Control
 
-The system is imperfect. You know that. But there are things that genuinely move the needle.
+The system is imperfect. You know that. But there are things that move the needle.
 
 **Your two-year tax picture matters more than this year's revenue.** If you're planning to buy in 2027, your 2025 and 2026 tax returns are what lenders will use. Think carefully about aggressive deductions in 2025 if you want to maximize your qualifying income for a purchase 18 months from now. Your CPA and your mortgage goals may pull in different directions here. Acknowledge that tension explicitly, and decide which priority wins for those years.
 
@@ -128,7 +128,7 @@ Credit score matters significantly for self-employed borrowers. Above a 740, len
 
 **Keep two years of business bank statements clean and accessible.** This is less about what the statements show and more about whether you can produce them quickly. A 30-day delay in document gathering can kill a deal if the seller is impatient or rates are moving.
 
-**Consider talking to a mortgage broker before a banker.** The flexibility genuinely exists more on the broker side. That said, the FHFA has resources that explain what conforming loan guidelines look like, so you can go into any lender conversation knowing what the standard is.
+**Consider talking to a mortgage broker before a banker.** The flexibility exists more on the broker side. That said, the FHFA has resources that explain what conforming loan guidelines look like, so you can go into any lender conversation knowing what the standard is.
 
 A good home-buying checklist or financial planning workbook can also help you track all of this in one place. [Books like this one](https://www.amazon.com/s?k=self+employed+mortgage+home+buying+guide&tag=contentportfo-20) (note: the site may earn a small commission from purchases) can be surprisingly useful for mapping out your document timeline months before you apply.
 
@@ -141,7 +141,3 @@ A good home-buying checklist or financial planning workbook can also help you tr
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/): Conforming loan limit data and access-to-credit research
 - [CFPB Home Mortgage Disclosure Act (HMDA) Annual Report, 2024](https://www.consumerfinance.gov/data-research/hmda/): Loan approval rates by lender and borrower type
 - [IRS Schedule C Instructions](https://www.irs.gov/instructions/i1040sc): Reference for what counts as net self-employment income for tax (and therefore lending) purposes
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

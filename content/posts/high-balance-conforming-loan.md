@@ -27,8 +27,6 @@ lastmod: 2026-11-23T18:00:00Z
 ---
 Most borrowers have never heard of a high-balance conforming loan until they actually need one. Then they're staring at two loan offers that look nearly identical, and nobody at the closing table can explain why one costs more than the other.
 
-Let me fix that.
-
 <div class="value-module">
  <div class="vm-head">High-Balance vs Standard Loan Cost Comparison</div>
  <div class="vm-body">
@@ -90,7 +88,3 @@ If you're buying in a high-cost market and your loan amount hovers near these th
 - [CFPB, What is a conforming loan?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-conforming-loan-en-1791/), Consumer-facing explanation of conforming loan basics
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

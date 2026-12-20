@@ -79,7 +79,7 @@ Many lenders don't automatically apply extra payments to principal. Don't assume
 
 ## Is This Actually Better Than Investing?
 
-I'll be honest: this is where I get a little more cautious, because the research here is genuinely mixed and depends heavily on your specific situation.
+I'll be honest: this is where I get a little more cautious, because the research here is mixed and depends heavily on your specific situation.
 
 The argument for investing instead goes like this: if your mortgage rate is 6.5% and the stock market historically returns 7-10% annually, you're better off putting extra dollars in an index fund. Mathematically, over long periods, that argument has held.
 
@@ -116,7 +116,3 @@ For anyone who wants personalized guidance, [HUD-approved housing counselors](ht
 ---
 
 *Photo: [Mikhail Nilov](https://www.pexels.com/@mikhail-nilov) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

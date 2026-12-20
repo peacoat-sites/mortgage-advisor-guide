@@ -70,7 +70,7 @@ For conventional loans, most lenders want back-end DTI at or below 43%. Some aut
 
 Here's a concrete example. Say your gross income is $7,000 per month. A 43% DTI means your total monthly debt load, including the new mortgage, can't exceed $3,010. If you're already paying $400 for a car and $300 in student loans, that leaves $2,310 for your mortgage payment. At current rate levels, that caps your buying power considerably. Many first-time buyers are shocked to discover their car payment is quietly strangling their homebuying budget.
 
-The fix, in most cases, is [paying down debt before applying](/how-much-house-can-i-afford/). Not after. Before.
+The fix, in most cases, is [paying down debt before applying](/home-affordability-calculator/). Not after. Before.
 
 ---
 
@@ -96,7 +96,7 @@ Not all mortgages are created equal, and the requirements shift significantly de
 
 FHA loans carry mortgage insurance premium (MIP) for the life of the loan if you put down less than 10%. That's different from conventional PMI, which falls off automatically once you reach 20% equity under federal law. Over a 30-year loan, that difference in how long you pay insurance can cost you tens of thousands of dollars. Borrowers sometimes choose FHA loans for easier qualification without realizing they'll pay insurance for the life of the loan.
 
-VA loans are genuinely the best deal available for eligible veterans and service members. Zero down, no PMI, and competitive rates. The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) regularly publishes data on loan performance and conforming loan limits, which affect how VA and conventional loan limits are set each year. If you're eligible and not using a VA loan, it's worth asking why.
+VA loans are the best deal available for eligible veterans and service members. Zero down, no PMI, and competitive rates. The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) regularly publishes data on loan performance and conforming loan limits, which affect how VA and conventional loan limits are set each year. If you're eligible and not using a VA loan, it's worth asking why.
 
 USDA loans are underused because people don't realize how broadly the eligible geographic areas extend. Many suburban and semi-rural areas qualify. Check the USDA's official property eligibility map before you assume your target area doesn't qualify.
 
@@ -121,7 +121,7 @@ Look at your checking and savings account balances. Are they seasoned for at lea
 **Step 5: Get a proper pre-approval, not a pre-qualification**
 Pre-qualification is basically nothing. It's a lender taking your word for your income and assets and spitting out a ballpark number. Pre-approval involves actual documentation review. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) has a thorough explanation of this distinction and what to look for when comparing loan offers. A real pre-approval is the only way to know with any confidence that you'll actually close.
 
-If you want to go deeper on preparing financially before you apply, a solid home-buying guide or financial readiness workbook can walk you through the full process in a structured way. Resources like these on [Amazon](https://www.amazon.com/s?k=home+buying+guide+mortgage) can be genuinely useful starting points. (Note: this site may earn a commission on qualifying purchases.)
+If you want to go deeper on preparing financially before you apply, a solid home-buying guide or financial readiness workbook can walk you through the full process in a structured way. Resources like these on [Amazon](https://www.amazon.com/s?k=home+buying+guide+mortgage) can be useful starting points. (Note: this site may earn a commission on qualifying purchases.)
 
 ---
 
@@ -149,7 +149,3 @@ Getting a mortgage isn't about impressing a loan officer. It's about presenting 
 - [HUD, FHA loan requirements](https://www.hud.gov/buying/loans), Official FHA credit score and down payment minimums
 
 *Photo: [Tara Winstead](https://www.pexels.com/@tara-winstead) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

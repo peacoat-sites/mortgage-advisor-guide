@@ -62,7 +62,7 @@ $4,000 divided by $67 equals roughly 60 months. Five years.
 
 You need to stay in that loan for more than five years before the points pay off. Sell or refinance before that, and you've lost money.
 
-If you haven't run the numbers on [how much house you can actually afford](/how-much-house-can-i-afford/), do that first. The size of your loan changes everything about this calculation.
+If you haven't run the numbers on [how much house you can actually afford](/home-affordability-calculator/), do that first. The size of your loan changes everything about this calculation.
 
 ---
 
@@ -86,7 +86,7 @@ Paying points isn't good or bad. It's a bet on time. The longer you stay in the 
 
 A borrower who pays two points for a lower rate and then refinances 18 months later when rates drop has essentially paid money to their lender twice with little to show for it.
 
-Before you layer points into an ARM, read through [fixed vs. adjustable rate mortgages](/fixed-vs-adjustable-rate-mortgage/). The math changes significantly when your rate can move.
+Before you layer points into an ARM, read through [fixed vs. adjustable rate mortgages](/can-i-refinance-an-arm-mortgage/). The math changes significantly when your rate can move.
 
 ---
 
@@ -105,7 +105,7 @@ Not all loan products treat points the same way. This distinction matters.
 
 **FHA loans** allow points, but here's the catch: FHA loans already carry mortgage insurance premiums that don't go away until you've built enough equity or refinance. You need to factor that MIP cost into your break-even calculation, not just the rate difference. For a full breakdown of whether [FHA loans](/fha-loan-requirements-and-benefits/) make sense for you, read that first before you talk points with a loan officer.
 
-**VA loans** allow discount points and they're tax deductible in most cases. But VA lenders can't charge origination points under VA guidelines. This makes the conversation cleaner: anything you're paying upfront is genuinely buying you a lower rate.
+**VA loans** allow discount points and they're tax deductible in most cases. But VA lenders can't charge origination points under VA guidelines. This makes the conversation cleaner: anything you're paying upfront is buying you a lower rate.
 
 **Jumbo loans** behave differently. Lenders have more discretion with jumbo pricing, so the rate reduction per point might be larger or smaller than on a conforming loan. Never assume a standard conversion.
 
@@ -144,7 +144,7 @@ The [debt-to-income ratio for mortgage](/what-debt-to-income-ratio-do-you-need-f
 
 ---
 
-The honest truth: loan officers have a financial incentive to sell you the loan structure that works best for their company, not always for your 30-year horizon. No one else in that closing room is running your break-even calculation. You have to do it yourself, or at minimum understand it well enough to ask the right questions. Before you sit down with a lender, review [mortgage qualification requirements](/mortgage-qualification-requirements/) alongside your points decision so you know where you actually stand.
+The honest truth: loan officers have a financial incentive to sell you the loan structure that works best for their company, not always for your 30-year horizon. No one else in that closing room is running your break-even calculation. You have to do it yourself, or at minimum understand it well enough to ask the right questions. Before you sit down with a lender, review [mortgage qualification requirements](/what-do-mortgage-underwriters-look-for/) alongside your points decision so you know where you actually stand.
 
 *If mortgage math feels overwhelming, a home-buying guide or financial planning workbook can help organize your thinking before you talk to a lender. You'll find several highly-rated options on Amazon (note: this site may earn a commission from purchases through external links). But for decisions with this much money at stake, nothing replaces a conversation with a qualified mortgage professional or housing counselor who can look at your full financial picture.*
 
@@ -155,7 +155,3 @@ The honest truth: loan officers have a financial incentive to sell you the loan 
 - [IRS, Mortgage Interest Deduction](https://www.irs.gov/publications/p936), Covers tax deductibility rules for mortgage points
 
 *Photo: [Mikhail Nilov](https://www.pexels.com/@mikhail-nilov) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

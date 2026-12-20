@@ -31,7 +31,7 @@ What most people don't realize is that appraisal waivers already exist on a mean
 
 I've sat at more closing tables than I can count, and the ritual of signing your name 40 times in wet ink while a notary watches the clock is, to put it plainly, absurd. The technology to do this remotely and electronically has existed for years. The regulatory patchwork preventing it from becoming standard practice is what the executive order is now targeting.
 
-EO 14393 directs HUD, VA, USDA, and FHFA to eliminate unnecessary wet-signature requirements and standardize electronic signatures, e-notes, and [remote online notarization](/the-housing-bill-that-passed-congress-but-stalled-at-the-white-house/) across federally backed mortgage programs. According to analysis from Mayer Brown published March 27, 2026, this represents a significant push to harmonize closing standards that have varied wildly by agency, by state, and by investor.
+EO 14393 directs HUD, VA, USDA, and FHFA to eliminate unnecessary wet-signature requirements and standardize electronic signatures, e-notes, and [remote online notarization](/the-road-to-housing-act-just-passed-what-it-means-for-buyers/) across federally backed mortgage programs. According to analysis from Mayer Brown published March 27, 2026, this represents a significant push to harmonize closing standards that have varied wildly by agency, by state, and by investor.
 
 The practical timeline here matters. Standardization doesn't happen overnight. Lenders have to build systems, title companies have to adapt, and state laws have to align. But if you're closing on a refinance this fall rather than this June, there's a real possibility your experience looks meaningfully different, especially if you're using a lender that has already invested in remote online notarization infrastructure. Ask your loan officer what closing options they currently support. The answer tells you a lot about how forward-looking their operation is.
 
@@ -69,7 +69,3 @@ The borrowers who benefit most from regulatory overhauls are the ones who were a
 - [National Mortgage Professional, What Trump's Mortgage Credit Executive Order Means for LOs](https://nationalmortgageprofessional.com/news/what-trumps-mortgage-credit-executive-order-means-los) (March 19, 2026)
 - [CNBC, Mortgage Rates Hit Highest Level in a Month, Causing First-Time Homebuyers to Drop Out](https://www.cnbc.com/2026/05/06/mortgage-rates-hit-the-highest-level-in-a-month-causing-lower-income-homebuyers-to-drop-out.html) (May 6, 2026)
 - [America's Credit Unions, The President's Housing Executive Orders: Which Regulations Might Be Affected?](https://www.americascreditunions.org/blogs/compliance/presidents-housing-executive-orders-which-regulations-might-be-affected) (April 7, 2026)
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

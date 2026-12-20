@@ -72,11 +72,11 @@ The fix is to ensure the VA formally releases the seller from liability as part 
 
 ## How the Assumption Process Actually Works
 
-It's slower than a standard origination. That's the honest answer. Expect two to four months in some cases, because the servicer (not always the original lender) has to process the application, verify the new borrower's qualifications, and generate new paperwork. Some servicers are better at this than others. Some will drag it out. A few are genuinely terrible at it.
+It's slower than a standard origination. That's the honest answer. Expect two to four months in some cases, because the servicer (not always the original lender) has to process the application, verify the new borrower's qualifications, and generate new paperwork. Some servicers are better at this than others. Some will drag it out. A few are terrible at it.
 
 The rough sequence goes like this. Buyer and seller agree on price and terms and include the assumption in the purchase contract. Buyer applies directly to the loan servicer to assume the loan (this is separate from working with any broker or bank for new financing). The servicer underwrites the buyer pretty much like a new loan. If approved, the servicer transfers the loan to the buyer, issues a release of liability for the seller, and the transaction closes.
 
-You'll pay assumption fees. They vary, but FHA caps the assumption fee at around $900 for servicers, plus any title and escrow costs. VA fees are modest as well. This is genuinely cheap compared to origination costs on a new loan, which can run 2% to 3% of the loan amount.
+You'll pay assumption fees. They vary, but FHA caps the assumption fee at around $900 for servicers, plus any title and escrow costs. VA fees are modest as well. This is cheap compared to origination costs on a new loan, which can run 2% to 3% of the loan amount.
 
 One thing to ask your real estate attorney about: whether you need a formal "novation" versus a simple assumption. Novation fully substitutes the buyer as the obligated party and definitively releases the seller. Not every assumption automatically achieves that. The distinction is worth understanding before you close.
 
@@ -91,8 +91,6 @@ If you're selling a home with an assumable low-rate government loan, mention it 
 (If you want to go deeper on evaluating mortgage products before buying or selling, something like a structured home-buying guide can save you hours of research. Amazon has several solid options, and the site may earn a commission on purchases.)
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

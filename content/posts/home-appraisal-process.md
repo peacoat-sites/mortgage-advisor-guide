@@ -76,7 +76,7 @@ Not automatic disaster. You have four real options, and I'd encourage you to thi
 3. **Request a reconsideration of value (ROV).** You can ask your lender to formally request that the appraiser reconsider, and you can submit evidence: comps they may have missed, errors in the report, properties that closed after the appraiser's search cutoff. This is worth doing if you have real ammunition. If you're just disagreeing on principle, it won't go anywhere.
 4. **Walk away.** If your contract has an appraisal contingency (and it should), you can exit without losing your earnest money.
 
-I'd also mention: if you genuinely think the appraisal was done carelessly (wrong square footage, comps from a different neighborhood, clear factual errors), you can escalate through your lender to request a second appraisal. That's a higher bar, and the lender controls that process, but it happens.
+I'd also mention: if you think the appraisal was done carelessly (wrong square footage, comps from a different neighborhood, clear factual errors), you can escalate through your lender to request a second appraisal. That's a higher bar, and the lender controls that process, but it happens.
 
 ## Timelines and Costs
 
@@ -112,7 +112,3 @@ One practical thing: if you want a resource to help you track your numbers and t
 ---
 
 *Photo: [Thirdman](https://www.pexels.com/@thirdman) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

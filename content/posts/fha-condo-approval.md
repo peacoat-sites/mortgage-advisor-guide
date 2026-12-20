@@ -35,7 +35,7 @@ So let me give you the real story on how FHA condo approval actually works, what
 
 FHA doesn't just approve borrowers. The agency also maintains a list of condo projects it considers eligible for FHA-backed financing. If the project you want to buy into isn't on that list (or doesn't qualify for a single-unit exception, more on that in a minute), your loan won't close with FHA, period.
 
-The approval is technically called project approval, and it can happen two ways. Either the entire condo project is on the FHA-approved list, meaning the HOA (or a lender acting on their behalf) went through a full review process, or the individual unit qualifies through what FHA calls Single Unit Approval (SUA). SUA was reintroduced in late 2019 under Mortgagee Letter 2019-01 and has been genuinely useful, but it comes with its own conditions that trip people up.
+The approval is technically called project approval, and it can happen two ways. Either the entire condo project is on the FHA-approved list, meaning the HOA (or a lender acting on their behalf) went through a full review process, or the individual unit qualifies through what FHA calls Single Unit Approval (SUA). SUA was reintroduced in late 2019 under Mortgagee Letter 2019-01 and has been useful, but it comes with its own conditions that trip people up.
 
 The approved project list lives on HUD's Condo Project Search tool, which you can find through HUD.gov. Current as of July 2026, that database has around 25,000 approved projects nationwide. Sounds like a lot until you realize there are well over 350,000 condo associations in the U.S. Rough math: less than 10% of condo communities are FHA-approved.
 
@@ -60,7 +60,7 @@ There are more conditions, but those are the ones that kill deals most often. Th
 
 Here is a hypothetical example that illustrates how this plays out:
 
-For example, consider a buyer in metropolitan Phoenix, a solid FHA borrower, who targets a 72-unit condo complex. The project isn't on the approved list. Loan officer checks SUA eligibility. Owner-occupancy rate: 44%. Doesn't meet the 50% threshold. → SUA denied. Buyer had to either switch to a [conventional loan](/conventional-loan-requirements/) (which required a higher down payment she didn't have) or find a different property. She found a different property. It cost her six weeks.
+For example, consider a buyer in metropolitan Phoenix, a solid FHA borrower, who targets a 72-unit condo complex. The project isn't on the approved list. Loan officer checks SUA eligibility. Owner-occupancy rate: 44%. Doesn't meet the 50% threshold. → SUA denied. Buyer had to either switch to a [conventional loan](/mortgage-document-checklist/) (which required a higher down payment she didn't have) or find a different property. She found a different property. It cost her six weeks.
 
 That six-week delay was entirely preventable if someone had run the project data at the beginning.
 
@@ -99,7 +99,3 @@ For example, a first-time buyer in Chicago, pre-approved for FHA with 3.5% down,
 - [Consumer Financial Protection Bureau, Owning a Home](https://www.consumerfinance.gov/owning-a-home/): CFPB's homebuying resource covering loan types, closing costs, and what to expect in the approval process
 - HUD Handbook 4000.1 (FHA Single Family Housing Policy Handbook): The definitive source for FHA underwriting guidelines, including condo project approval standards
 - Community Associations Institute (CAI): Industry research on HOA financial health and reserve fund adequacy across U.S. associations
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

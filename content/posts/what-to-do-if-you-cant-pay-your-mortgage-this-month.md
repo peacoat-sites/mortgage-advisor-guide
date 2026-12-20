@@ -55,15 +55,15 @@ Before you call, get a few things ready. A rough explanation of why you can't pa
 | Principal Deferral | Varies | Permanent hardship | Deferred amount may be moved to loan end |
 | Short Sale or Deed-in-Lieu | Varies | Deciding to exit home | Last resort; less damaging than foreclosure |
 
-This is where things get genuinely complicated, and where loan officers sometimes oversimplify. The options available to you depend on what kind of loan you have, how far behind you are, and whether your hardship is temporary or permanent.
+This is where things get complicated, and where loan officers sometimes oversimplify. The options available to you depend on what kind of loan you have, how far behind you are, and whether your hardship is temporary or permanent.
 
 **Forbearance** is the one most people heard about during COVID. It means your servicer temporarily pauses or reduces your required payment. You don't erase what you owe, you defer it. After the forbearance period ends, that deferred amount has to be resolved, and how it gets resolved matters enormously. With federally backed loans (FHA, VA, USDA, Fannie/Freddie conventional), the [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) has pushed for repayment options that spread those deferred payments out or move them to the end of the loan as a lump sum due when you sell or refinance. With non-QM or private loans, the terms can be much harsher. Ask specifically: "When forbearance ends, how is the deferred amount handled? Is a lump sum payment required?"
 
-**Repayment plans** are different. You've missed one or two payments and can afford to catch up over time. A repayment plan lets you pay your regular mortgage plus a little extra each month until you're current. Simple. Genuinely helpful if your hardship was truly short-term.
+**Repayment plans** are different. You've missed one or two payments and can afford to catch up over time. A repayment plan lets you pay your regular mortgage plus a little extra each month until you're current. Simple. Helpful if your hardship was truly short-term.
 
-**[Loan modification](/mortgage-loan-modification-options/)** is the heavy-duty option that actually changes the terms of your loan. Typically by extending the repayment period, reducing the interest rate, or rolling the missed amounts into the principal. It's not fast, it requires a formal application, documentation of income and hardship, and review by the servicer or investor. Modifications typically take two to five months from application to approval. But for borrowers facing a genuinely permanent income reduction, it can be the difference between keeping the home and losing it.
+**[Loan modification](/mortgage-loan-modification-options/)** is the heavy-duty option that actually changes the terms of your loan. Typically by extending the repayment period, reducing the interest rate, or rolling the missed amounts into the principal. It's not fast, it requires a formal application, documentation of income and hardship, and review by the servicer or investor. Modifications typically take two to five months from application to approval. But for borrowers facing a permanent income reduction, it can be the difference between keeping the home and losing it.
 
-There are also less common options: [partial claims](/partial-claim-mortgage/) (common with FHA loans), principal deferral, and in worst-case scenarios, short sales or deeds-in-lieu of foreclosure if you've decided to exit the home. Those are last resorts, but they're not as catastrophic as foreclosure on your credit report.
+There are also less common options: [partial claims](/how-does-a-mortgage-forbearance-agreement-work/) (common with FHA loans), principal deferral, and in worst-case scenarios, short sales or deeds-in-lieu of foreclosure if you've decided to exit the home. Those are last resorts, but they're not as catastrophic as foreclosure on your credit report.
 
 Here's what most people don't realize. You have the right to apply for loss mitigation before a servicer can initiate foreclosure, assuming you apply within a certain timeline. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/) has clear rules on this: if a complete loss mitigation application is submitted more than 37 days before a foreclosure sale, the servicer generally cannot proceed until the application has been fully evaluated. Knowing that changes the calculus on when to ask for help.
 
@@ -75,7 +75,7 @@ Servicer quality and responsiveness vary widely. Some move quickly through the m
 
 If you're hitting a wall, your next call should be to a HUD-approved housing counselor. These are free. You can find them at the CFPB's website. They know the loss mitigation rules, they know which servicers are playing games, and they'll often advocate on your behalf in ways you can't easily do yourself because you don't know the regulatory levers to pull.
 
-A foreclosure defense attorney is worth consulting if foreclosure proceedings have already started. Not a general practice attorney who dabbles in closings. Someone who actually specializes in foreclosure defense. Many offer free initial consultations, and in some states the foreclosure timeline is long enough that legal intervention genuinely changes the outcome.
+A foreclosure defense attorney is worth consulting if foreclosure proceedings have already started. Not a general practice attorney who dabbles in closings. Someone who actually specializes in foreclosure defense. Many offer free initial consultations, and in some states the foreclosure timeline is long enough that legal intervention changes the outcome.
 
 One thing to absolutely avoid: any company that charges upfront fees to "negotiate" with your servicer or promises to stop foreclosure for a flat fee. HUD-approved counseling is free. The paid versions are, with very few exceptions, scams targeting people at their most vulnerable.
 
@@ -89,7 +89,7 @@ Here's the part nobody mentions: if you enter forbearance, your servicer is not 
 
 If you're choosing between your mortgage and other debt, financial planners generally prioritize secured debt (mortgage, car) over unsecured debt (credit cards, medical bills). Losing housing is categorically harder to recover from than a collection account on a credit card.
 
-For borrowers who want deeper grounding in loan structures, Jack M. Guttentag's *The Mortgage Encyclopedia* is dense but genuinely useful. [You can find it on Amazon here](https://www.amazon.com/s?k=mortgage+encyclopedia+guttentag) (note: this site may earn a commission on qualifying purchases).
+For borrowers who want deeper grounding in loan structures, Jack M. Guttentag's *The Mortgage Encyclopedia* is dense but useful. [You can find it on Amazon here](https://www.amazon.com/s?k=mortgage+encyclopedia+guttentag) (note: this site may earn a commission on qualifying purchases).
 
 ---
 
@@ -101,7 +101,7 @@ Borrowers who avoid contact during hardship often face worse outcomes: servicers
 
 Miss one payment and call immediately. You're in a vastly better position than someone who's missed four and hasn't returned a call.
 
-Respond to every piece of mail from your servicer, even the ones that look like form letters. Some of them have response deadlines that, if missed, genuinely reduce your options.
+Respond to every piece of mail from your servicer, even the ones that look like form letters. Some of them have response deadlines that, if missed, reduce your options.
 
 ---
 
@@ -113,7 +113,3 @@ The situation doesn't have to become a foreclosure. Most borrowers who reach out
 - [HUD, Housing counseling resources](https://www.hud.gov/counseling), Free HUD-approved counseling and foreclosure prevention help
 
 *Photo: [Jakub Zerdzicki](https://www.pexels.com/@jakubzerdzicki) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

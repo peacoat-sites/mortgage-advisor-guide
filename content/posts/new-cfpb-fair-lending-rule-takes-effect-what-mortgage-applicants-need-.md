@@ -63,7 +63,7 @@ On the FHA side, HUD announced 14 policy changes on June 23, 2026 that cut some 
 - **Appraisal field reviews**: HUD streamlined requirements in ways that are projected to save roughly $3.3 million annually across the program. That's not dramatic savings per borrower, but reduced process friction means faster closings on FHA loans.
 - **Limited 203(k) rehab loans**: The program, which lets buyers finance renovation costs into their purchase mortgage, is being expanded. If you're looking at fixer-uppers, this broadens your options.
 
-These FHA changes are independent of the CFPB rule and generally buyer-friendly. The regulatory picture is genuinely mixed right now: some protections narrowing, some processes loosening.
+These FHA changes are independent of the CFPB rule and generally buyer-friendly. The regulatory picture is mixed right now: some protections narrowing, some processes loosening.
 
 ## What to Actually Do Right Now
 
@@ -87,7 +87,3 @@ The regulatory ground shifted on July 21. It didn't disappear. Knowing which foo
 - [CFPB Releases Semiannual Regulatory Agenda: A Surprisingly Active Rulemaking Program, Consumer Finance Monitor](https://www.consumerfinancemonitor.com/2026/07/14/cfpb-releases-semiannual-regulatory-agenda-a-surprisingly-active-rulemaking-program/) (July 14, 2026)
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

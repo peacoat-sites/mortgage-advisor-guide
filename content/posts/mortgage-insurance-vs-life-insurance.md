@@ -36,7 +36,7 @@ These aren't competing versions of the same thing. They're built around differen
 
 **Mortgage protection insurance (MPI)** is decreasing term life insurance sold specifically to cover your mortgage balance if you die. The payout goes to the lender, not your family. The death benefit shrinks as your loan balance drops, but your premium usually stays flat. So in year 14 you're paying the same amount as year one, even though your coverage has declined significantly.
 
-**Private mortgage insurance (PMI):** A completely different product that gets confused with MPI all the time, protects the lender when you put down less than 20%. It does nothing for your family. Nothing. I've talked to borrowers who genuinely thought their PMI payments were building some kind of safety net for them. They weren't.
+**Private mortgage insurance (PMI):** A completely different product that gets confused with MPI all the time, protects the lender when you put down less than 20%. It does nothing for your family. Nothing. I've talked to borrowers who thought their PMI payments were building some kind of safety net for them. They weren't.
 
 **Term life insurance** pays a fixed death benefit to whoever you name: your spouse, your kids, a trust, whoever. The benefit doesn't decrease. Buy a 30-year term policy for $400,000, your beneficiary gets $400,000 in year two or year 28.
 
@@ -88,9 +88,9 @@ The portability thing deserves attention. If you refinance or sell and buy a new
 
 The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) has published extensive material on how PMI works within the conventional loan system, and the distinction between lender-protecting products and borrower-protecting products matters. Understanding that distinction is step one.
 
-For borrowers genuinely confused about weaving insurance planning into a home purchase, [HUD-approved housing counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) are free or low-cost independent advisors with nothing to sell you. A single session with a good housing counselor beats hours of brochure reading.
+For borrowers confused about weaving insurance planning into a home purchase, [HUD-approved housing counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) are free or low-cost independent advisors with nothing to sell you. A single session with a good housing counselor beats hours of brochure reading.
 
-The research on whether MPI is "worth it" is genuinely mixed. Consumer advocacy groups are skeptical. Insurance groups defend it. What I'll say is this: the structural features, specifically the decreasing benefit and lender-directed payout, are not in dispute. Those are facts.
+The research on whether MPI is "worth it" is mixed. Consumer advocacy groups are skeptical. Insurance groups defend it. What I'll say is this: the structural features, specifically the decreasing benefit and lender-directed payout, are not in dispute. Those are facts.
 
 If you want to do your own homework, a solid home-buying guide or financial planning workbook helps you think through insurance needs in the context of your full picture. Resources like these are on [Amazon](https://www.amazon.com/), and taking that step before your closing conversation puts you in a much stronger position. *(Note: We recommend browsing independently for highly-rated titles on home buying and personal finance planning.)*
 
@@ -99,8 +99,6 @@ If you want to do your own homework, a solid home-buying guide or financial plan
 The real story: mortgage protection insurance is a product designed to be sold at closing, when you're exhausted, trusting, and not inclined to compare. That doesn't make it fraudulent. It just means you deserve to know exactly what you're buying before signing. A good term life policy bought independently, from a carrier you researched on your own time, is almost always worth exploring first.
 
 ---
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
 
 ---
 

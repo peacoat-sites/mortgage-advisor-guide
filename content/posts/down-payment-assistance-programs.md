@@ -70,7 +70,7 @@ Other eligibility factors programs commonly evaluate:
 - Property type (single-family homes are most widely covered; condos and multi-units sometimes need extra approval)
 - Purchase price limits (many programs cap the home's price, often tied to conforming loan limits)
 - Occupancy requirements (you must live in the home as your primary residence)
-- Homebuyer education completion (genuinely valuable, not just a box to check)
+- Homebuyer education completion (valuable, not just a box to check)
 
 ---
 
@@ -114,7 +114,7 @@ Some programs require a home inspection or specific appraisal conditions. Read t
 
 ## The Tradeoffs You Should Understand Before You Apply
 
-DPA is not always the right choice. Being honest about the tradeoffs is part of making a genuinely informed decision.
+DPA is not always the right choice. Being honest about the tradeoffs is part of making a informed decision.
 
 Programs tied to specific mortgage products can limit your rate options. Some DPA programs require you to use a specific loan type, often a government-sponsored mortgage through the state housing agency, which may carry an interest rate slightly higher than what you'd find elsewhere. Over a 30-year loan, a rate that's 0.25% higher adds up. Run those numbers.
 
@@ -126,7 +126,7 @@ For buyers who are financially stable, have good income, and plan to stay long-t
 
 ---
 
-The path to homeownership doesn't always look the way you expected. A full 20% down payment is solid, but it's not the only viable option. For buyers in high-cost markets or with steady income but modest savings, assistance programs can be genuinely useful. Do the research. Work with people who know these programs well. Ask every question before you sign anything. That's not overcaution. That's being a smart borrower.
+The path to homeownership doesn't always look the way you expected. A full 20% down payment is solid, but it's not the only viable option. For buyers in high-cost markets or with steady income but modest savings, assistance programs can be useful. Do the research. Work with people who know these programs well. Ask every question before you sign anything. That's not overcaution. That's being a smart borrower.
 
 ## Sources & References
 
@@ -134,7 +134,3 @@ The path to homeownership doesn't always look the way you expected. A full 20% d
 - [USA.gov, Help Buying a Home](https://www.usa.gov/buying-home), federal resource on assistance programs for homebuyers
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*

@@ -1,8 +1,8 @@
 ---
-title: "A December Fed Hike Looks Likely: What Buyers Should Do Now"
+title: "The Fed Raised Rates in December 2026: What Buyers Should Do Now"
 date: 2026-11-19T22:48:35.335084+00:00
 draft: false
-description: "A December Fed rate hike appears probable. Learn what homebuyers should do now to protect themselves and make informed decisions before rates potentially rise f"
+description: "The Fed raised its target range to 4.00%-4.25% on Dec 9, 2026. See what it meant for fixed mortgages, ARMs and HELOCs, and what buyers should do next."
 image: "/img/heroes/7937316.jpg"
 categories: ["trending"]
 tags: ["federal reserve", "mortgage rates"]
@@ -12,60 +12,76 @@ author_title: "Editorial team"
 author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "a-december-fed-hike-looks-likely-what-buyers-should-do-now"
 affiliate_disclosure: true
+faqs:
+ - q: "What did the Fed do at its December 2026 meeting?"
+   a: "On Dec 9, 2026, the Federal Reserve raised the federal funds target range by 0.25 point to 4.00%-4.25%. The vote was 12-0, and it was the second hike of 2026 after September."
+ - q: "Did mortgage rates go up after the Fed hike?"
+   a: "Freddie Mac's 30-year fixed average was 7.15% on Dec 17, 2026, below the 7.28% it reported on Nov 19. The Fed does not set mortgage rates directly, and a single weekly reading does not show where rates will go next."
+ - q: "Which loans are affected most directly by a Fed hike?"
+   a: "HELOCs and adjustable-rate mortgages past their initial fixed period. HELOCs are tied to the prime rate, which moves with the Fed. A 30-year fixed loan is only indirectly affected, and an existing fixed rate does not change."
+ - q: "Are more rate increases expected?"
+   a: "The median FOMC projection points to further increases in 2027, with a median end-2027 rate of about 4.6%. Projections are not commitments and can change with new data."
+ - q: "Should I wait for rates to fall before buying?"
+   a: "Waiting only makes sense if you have a specific reason to expect better terms. Base the decision on whether the payment fits your budget today, with the option to refinance later if rates fall."
+ - q: "How high can my debt-to-income ratio be on a conventional loan?"
+   a: "Fannie Mae allows up to 50% total DTI through Desktop Underwriter. A ceiling of 45% is common with manual underwriting. Higher rates raise your payment and can push your ratio closer to these limits."
+lastmod: 2026-12-20T12:00:00Z
 ---
+The Federal Reserve raised the federal funds target range by 0.25 point to 4.00%-4.25% on Dec 9, 2026. The vote was 12-0. It was the Fed's second hike of 2026, following the increase in September, and it matched what traders had expected going into the meeting.
 
-The mortgage market just had a rude awakening. After four straight weeks of falling rates, the 30-year fixed jumped from 7.11% to 7.28% in a single week, according to Freddie Mac's November 19 data. Mortgage News Daily's daily tracker was even grimmer, pegging the rate at 7.45% on that same date, nearly matching the 2026 peak of 7.40% hit on October 8. The culprit? October's CPI report came in at 6.5% year-over-year, the biggest inflation reading in four years, and that one number reshuffled everything.
+For buyers, refinancers and anyone carrying an adjustable-rate mortgage or a HELOC, the question is no longer whether the hike would happen. It is what the decision changes in your loan and what to do about it.
 
-Here's where it gets directly relevant to anyone buying, refinancing, or carrying an adjustable-rate mortgage: CME FedWatch data now shows 77 to 85% of interest-rate traders expect the Fed to raise its benchmark rate by another 25 basis points at the December 8 to 9 FOMC meeting. That would push the federal funds target range from 3.75 to 4.00% up to 4.00 to 4.25%. The Fed doesn't set [mortgage rates](/current-30-year-fixed-mortgage-rates-forecast/) directly, but when traders price in a hike with that level of confidence, mortgage rates tend to move before the meeting ever happens. They already did.
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>The Fed raised the target range to 4.00%-4.25% on Dec 9, 2026, in a 12-0 vote.</li><li>Freddie Mac's 30-year fixed average was 7.15% on Dec 17, 2026, down from 7.28% on Nov 19.</li><li>The median FOMC projection points to further increases in 2027, with a median end-2027 rate of about 4.6%.</li><li>HELOC and adjustable-rate borrowers feel a Fed hike most directly. Existing fixed-rate loans do not change.</li><li>Existing-home sales fell to 3.75 million annualized in October, the lowest since 2010.</li></ul></div>
 
-The window between now and December 9 is real, but it's narrow. If you're a buyer sitting on the fence, an ARM holder approaching a reset, or a HELOC borrower watching your payment creep up, understanding what's likely to happen, and what your actual options are, matters more than waiting to see how it plays out.
+## What Led Up to the December Decision
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>30-year fixed rates jumped to 7.28% (Freddie Mac) and 7.45% (Mortgage News Daily) on Nov. 19.</li><li>77–85% of traders expect a 25-bps Fed hike at the Dec. 8–9 FOMC meeting.</li><li>October CPI hit 6.5% year-over-year, the highest in four years, driving renewed rate pressure.</li><li>Existing-home sales fell to 3.75 million annualized in October, the lowest since 2010.</li><li>ARM and HELOC holders face the most immediate risk if December's hike goes through.</li></ul></div>
+Mortgage rates had a sharp week ahead of the meeting. After four straight weeks of declines, Freddie Mac's 30-year fixed average jumped from 7.11% to 7.28% in its November 19 data. Mortgage News Daily's tracker put the rate at 7.45% that day, close to the 2026 peak of 7.40% reached on October 8 (the two surveys measure rates differently, so their levels are not directly comparable).
 
-## Why This Rate Jump Is Different From the Others
+The trigger was October's CPI report, which showed inflation at 6.5% year-over-year, the highest reading in four years. That report raised expectations of another hike. CME FedWatch data showed 77 to 85% of interest-rate traders expecting a 25-basis-point increase at the December 8 to 9 meeting.
 
-Rates have spiked before in 2026 and then pulled back. The October 8 peak of 7.40% faded relatively quickly. So why treat this one differently?
+The Fed does not set [mortgage rates](/current-30-year-fixed-mortgage-rates-forecast/) directly. Fixed mortgage rates follow the 10-year Treasury yield more closely than the federal funds rate, and that yield reflects inflation and rate expectations. That is why mortgage rates moved in November, before the Fed acted.
 
-Because the data driving it is stickier. A single month of hot inflation can be written off. A 6.5% annual CPI print, the highest in four years, signals that the Fed's rate campaign isn't finished yet, and bond markets are reflecting that. Mortgage rates track the 10-year Treasury yield closely, and when inflation expectations rise, Treasury yields rise, and mortgage rates follow. That sequence is already in motion.
+## Where Mortgage Rates Stood After the Hike
 
-Mortgage application volume dropped 2.3% for the week ending November 13, after a brief 6.2% bounce the prior week, according to the Mortgage Bankers Association's weekly applications survey. That kind of volatility in applications, up sharply, then down again, reflects buyers who are hesitating and locking only to pull back. It's a fragile demand picture, and a December hike could break more of that confidence.
+Freddie Mac's Primary Mortgage Market Survey (FRED series MORTGAGE30US) showed the 30-year fixed average at 7.15% on Dec 17, 2026. That was lower than the 7.28% reported on Nov 19, and the same survey series shows the November spike had not carried through to mid-December.
 
-## What a December Hike Actually Does to Your Loan
+One weekly reading does not show a trend. The Fed's own projections point the other way for short-term rates: the median FOMC projection calls for further increases in 2027, with a median end-2027 rate of about 4.6%. Projections are not promises, but they argue against planning around a quick return to lower rates.
 
-The Fed rate and your mortgage rate are not the same thing, and conflating them is one of the most common mistakes buyers make. Here's a plain comparison of how different loan types respond to a Fed hike:
+## What the Hike Does to Each Type of Loan
 
-| Loan Type | How It Responds to a Fed Hike | Timing of Impact |
+The Fed rate and your mortgage rate are not the same thing. Here is how different loan types respond to a hike like the December one:
+
+| Loan type | How it responds to a Fed hike | Timing of impact |
 |---|---|---|
-| 30-year fixed | Indirect. Already priced in by markets before the meeting. | Happening now, before Dec. 9 |
-| 5/1 ARM (past initial period) | Rate adjusts based on index + margin at next reset date | At next adjustment, often 60–90 days |
-| HELOC | Tied directly to prime rate, which moves with the Fed | Within 1–2 billing cycles |
-| New ARM (initial period) | Rate locked during initial period, not affected yet | Only after fixed period ends |
+| Existing fixed-rate mortgage | No change. Your rate is set for the life of the loan. | None |
+| New 30-year fixed | Indirect. Priced off Treasury yields and market expectations, which often move before the meeting. | Already reflected in quotes |
+| ARM past its initial period | Rate resets to index plus margin at the next adjustment date, subject to caps. | At the next reset |
+| HELOC | Tied to the prime rate, which moves with the Fed. | Typically within a billing cycle or two |
+| New ARM in its initial period | Rate is locked during the initial period. | Only after the fixed period ends |
 
-If you have a HELOC with a $60,000 balance and your rate goes from 8.75% to 9.00% after a 25-bps hike, your monthly interest cost goes up by roughly $12.50. That sounds small until you realize the Fed has moved multiple times this cycle. Those small jumps stack.
+Consider a hypothetical HELOC with a $60,000 balance whose rate moves from 8.75% to 9.00% after a 25-basis-point hike. Monthly interest rises by roughly $12.50. The amount looks small, but with two hikes in 2026 and more projected for 2027, the increases add up.
 
-Fixed-rate buyers face a different problem. The hike may be "baked in" to some degree, but lenders don't always price it in evenly, and volatility around the actual announcement can push rates in either direction for a short window.
+## The Housing Market Behind the Rate Move
 
-## The Housing Market Context You Need to Know
+Rates rose into a weak sales market rather than a hot one. Existing-home sales fell 5.5% in October to an annualized rate of 3.75 million, the lowest since 2010, according to the National Association of Realtors. Mortgage application volume was also unsteady: the Mortgage Bankers Association reported a 6.2% bounce in one week followed by a 2.3% drop in the week ending November 13.
 
-Rates aren't rising into a hot market. Existing-home sales fell 5.5% in October to an annualized rate of 3.75 million, the lowest since 2010, per the National Association of Realtors. That's a housing market running on fumes.
+The pattern points to buyers who hesitate, lock a rate, and then pull back. Affordability is stretched, volume is low, and prices in many metros have held up better than sales. Whether sellers give ground depends on your local market, so check recent sold prices and days on market in your area rather than relying on national figures. The holiday slowdown from Thanksgiving through January also typically softens activity.
 
-What that means for buyers is counterintuitive. Yes, fewer people are buying. But sellers haven't dropped prices enough to compensate for 7%-plus rates in most markets. So affordability is still brutal, volume is down, and prices in many metros remain sticky. A December hike could push some marginal buyers out entirely and give the remaining inventory a bit more leverage in negotiations. That's not guaranteed. It depends heavily on your local market. But it's worth factoring in.
+## What Buyers and Borrowers Should Do Now
 
-If you're a seller hoping rates fall enough to bring buyers back, a November 19 analysis described the current environment as a "tough backdrop" with little relief expected before year-end. The holiday slowdown, which typically softens activity from Thanksgiving through January anyway, is arriving just as rate pressure returns.
+The hike is done, so the useful move is to work from current numbers rather than wait for a clearer picture.
 
-## What Buyers and ARM Holders Should Actually Do
+**If you are under contract or about to make an offer:** Ask your lender about a rate lock. Locks typically run 30 to 60 days, and most standard purchase loans do not charge for them, though longer locks may carry a fee. A lock removes rate movement from the list of things that can change before closing.
 
-This isn't a moment to panic. It is a moment to make a decision rather than drift.
+**If you have an ARM approaching a reset:** Get the specifics from your servicer: the index your loan uses (usually SOFR, though some older loans are LIBOR-based), your cap structure, and your next adjustment date. A periodic cap limits how much the rate can rise at one adjustment. Know the likely new payment before it appears on your statement.
 
-**If you're under contract or close to making an offer:** Talk to your lender today, not next week, about a rate lock. Locks typically run 30 to 60 days and cost nothing on most standard purchase loans, though longer locks may carry a small fee. With the December 9 meeting less than three weeks out, locking before the FOMC decision removes one variable from an already complicated process.
+**If you have a HELOC:** This is the loan type most directly exposed to Fed hikes, and the Fed's projections point to more of them in 2027. If you have been considering converting the balance to a fixed-rate home equity loan, compare the fixed rate against your current HELOC rate and your repayment plan. Fixed home equity rates have also risen, but a fixed rate removes ongoing payment uncertainty.
 
-**If you have an ARM approaching a reset:** Get the specifics from your servicer: what index your loan uses (usually SOFR now, sometimes still LIBOR-based older loans), what your cap structure is, and when your next adjustment date falls. A 25-bps hike won't necessarily trigger a catastrophic jump if your periodic cap limits increases to 2% per adjustment. But you should know the number before it shows up on your statement.
+**If you are still searching for a home:** Do not buy a house that does not fit just to beat a possible increase. Test the monthly payment at today's rate against your budget. Higher payments also raise your debt-to-income ratio. Fannie Mae allows up to 50% total DTI through Desktop Underwriter, and 45% is a common ceiling in manual underwriting, so a loan that was comfortable at a lower rate may leave less room now. Loan size matters too: the 2027 conforming loan limit is $855,400 for one-unit homes in most areas, with a high-cost ceiling of $1,283,100.
 
-**If you have a HELOC:** This is the loan type most directly and immediately exposed to a Fed hike. If you've been thinking about converting the balance to a fixed-rate home equity loan, that conversation is worth having now. Rates on fixed home equity products have also risen, but locking eliminates the ongoing uncertainty.
+**If you already have a fixed-rate mortgage:** Nothing about your loan changed on Dec 9. A refinance only makes sense if current rates beat your existing rate by enough to cover closing costs, which is unlikely if you locked in at a lower rate.
 
-**If you're still searching for a home:** A December hike doesn't necessarily mean you should rush into a purchase you're not ready for. Buying at 7.4% because you're scared of 7.65% rarely makes financial sense if the house isn't right or the numbers don't work. What it does mean is that if you're genuinely ready, waiting for a rate drop that may not come before Q1 2027 carries its own cost.
-
-The situation is uncomfortable but not unusual. Rates have been elevated all year. The buyers who fared best in 2026 were the ones who stopped waiting for 2024's rates to return and made decisions based on current reality. That same logic applies now. Get a professional opinion from a licensed mortgage advisor or HUD-approved housing counselor who can run your specific numbers before you decide.
+Rates have been elevated all year, and waiting for earlier, lower rates to return has not been a workable plan. A licensed mortgage advisor or HUD-approved housing counselor can run your specific numbers before you decide.
 
 ## Sources
 
@@ -77,6 +93,4 @@ The situation is uncomfortable but not unusual. Rates have been elevated all yea
 
 *Photo: [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk) via Pexels*
 
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
+*Photo: [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk) via Pexels*

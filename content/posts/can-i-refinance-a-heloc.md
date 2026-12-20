@@ -85,7 +85,7 @@ Interest on a HELOC is deductible only if the funds were used to "buy, build, or
 
 When you refinance, the same use-of-funds test follows the debt. Refinancing a HELOC you used to pay off a car doesn't suddenly make the interest deductible. The IRS looks at the original purpose.
 
-One 2026 development that's genuinely useful for some people: mortgage insurance premiums are deductible again for itemizers starting this year, with income limits applying. This doesn't directly affect HELOC refinancing decisions for most people, but it's worth knowing if you're weighing a cash-out refi into a high-LTV first mortgage that requires PMI. The CFPB's [owning a home resources](https://www.consumerfinance.gov/owning-a-home/) have solid, plain-language guidance on mortgage-related tax rules and when to loop in a tax professional, which you should do for anything complex.
+One 2026 development that's useful for some people: mortgage insurance premiums are deductible again for itemizers starting this year, with income limits applying. This doesn't directly affect HELOC refinancing decisions for most people, but it's worth knowing if you're weighing a cash-out refi into a high-LTV first mortgage that requires PMI. The CFPB's [owning a home resources](https://www.consumerfinance.gov/owning-a-home/) have solid, plain-language guidance on mortgage-related tax rules and when to loop in a tax professional, which you should do for anything complex.
 
 ## Who Should Not Refinance Their HELOC Right Now
 
@@ -108,7 +108,3 @@ And if you're within two to three years of paying the HELOC off entirely, the cl
 ---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
-
----
-
-*This article is for educational purposes only and does not constitute financial or mortgage advice. Mortgage rates change daily and vary by lender, loan type, credit profile, and property details. Consult a HUD-approved housing counselor (find one at hud.gov) or licensed mortgage professional for guidance specific to your financial situation.*
