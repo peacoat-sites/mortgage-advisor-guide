@@ -29,7 +29,7 @@ Down payment grants are real, but they're not free money you can count on findin
 
 The first thing to sort out is what the word means in practice. A true grant never has to be repaid. A forgivable loan is erased after you live in the home for a set number of years. A deferred loan sits quietly until you sell, refinance, or pay off the first mortgage, and then it comes due. All three get marketed as "assistance," and they feel very different at closing time.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">A true grant is never repaid; many "grants" are actually forgivable or deferred second loans.</li><li style="margin:5px 0">Most programs require a homebuyer education course and income limits tied to your area's median income.</li><li style="margin:5px 0">Selling or refinancing early can trigger repayment of recapture-style assistance.</li><li style="margin:5px 0">Rates on assistance-linked first mortgages can run higher, so compare the total cost, not just the cash saved.</li><li style="margin:5px 0">Check your state housing finance agency first, then local city or county programs.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>A true grant is never repaid; many "grants" are actually forgivable or deferred second loans.</li><li>Most programs require a homebuyer education course and income limits tied to your area's median income.</li><li>Selling or refinancing early can trigger repayment of recapture-style assistance.</li><li>Rates on assistance-linked first mortgages can run higher, so compare the total cost, not just the cash saved.</li><li>Check your state housing finance agency first, then local city or county programs.</li></ul></div>
 
 ## Who actually hands this money out
 
@@ -37,7 +37,7 @@ Almost none of it comes from the federal government directly to you. Nobody at t
 
 State housing finance agencies (HFAs) are the biggest source. Every state has one, though the name varies. They typically pair a below-market or standard-rate first mortgage with a [down payment assistance](/down-payment-assistance-programs/) (DPA) layer. Cities and counties run smaller programs, often funded through federal block grants like HOME and CDBG, which is where the federal money sneaks in.
 
-Lender-based programs exist too. Some large lenders offer a grant of a few thousand dollars toward [closing costs](/mortgage-closing-costs-explained/) if you use their loan. Read the rate carefully there, because the "free" money is sometimes paid for by a slightly higher interest rate.
+Lender-based programs exist too. Some large lenders offer a grant of a few thousand dollars toward closing costs if you use their loan. Read the rate carefully there, because the "free" money is sometimes paid for by a slightly higher interest rate.
 
 Then there are gifts from family. That's not a grant, but it's the most common way people actually cover a down payment, and it has its own paperwork rules (more on that below).
 

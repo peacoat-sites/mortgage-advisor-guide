@@ -33,7 +33,7 @@ You've found the house. The seller accepted your offer. You're already mentally 
 
 So let me do that now.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Appraisals typically cost $300–$650 for a single-family home and take 1–2 weeks from order to report.</li><li style="margin:5px 0">The appraiser works for the lender, not you, even though you pay the fee.</li><li style="margin:5px 0">A low appraisal doesn't automatically kill a deal; you have real options.</li><li style="margin:5px 0">Appraisers use recent comparable sales (usually within 6 months, within 1 mile) to determine value.</li><li style="margin:5px 0">You can request a copy of your appraisal report, it's legally yours.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Appraisals typically cost $300–$650 for a single-family home and take 1–2 weeks from order to report.</li><li>The appraiser works for the lender, not you, even though you pay the fee.</li><li>A low appraisal doesn't automatically kill a deal; you have real options.</li><li>Appraisers use recent comparable sales (usually within 6 months, within 1 mile) to determine value.</li><li>You can request a copy of your appraisal report, it's legally yours.</li></ul></div>
 
 ## What an Appraisal Actually Is
 

@@ -1,0 +1,27 @@
+{
+  "hero_image": "/img/heroes/210617.jpg",
+  "hero_alt": "Single-story house with a front lawn under a blue sky",
+  "sample_loan": 350000,
+  "finding": {
+    "title": "Refinancing gets turned down more often than buying",
+    "lead": "Of applications that reached a decision in 2025, lenders denied 13.9% of home purchase loans but 20.4% of rate-and-term refinances and 30.1% of cash-out refinances.",
+    "scale": 40,
+    "bars": [
+      {"label": "Home purchase", "value": 13.9},
+      {"label": "Rate-and-term refinance", "value": 20.4},
+      {"label": "Cash-out refinance", "value": 30.1},
+      {"label": "Home improvement", "value": 34.8}
+    ],
+    "note": "Share of decided applications denied, all US states, 2025.",
+    "retrieved": "December 4, 2026"
+  },
+  "state_default": "Texas",
+  "limit": {
+    "year": 2027,
+    "baseline": "$855,400",
+    "high_count": 127,
+    "ceiling": "$1,283,100",
+    "source": "FHFA, Conforming Loan Limits for Calendar Year 2027, announced November 24, 2026."
+  },
+  "topics": ["Getting Started", "Qualification", "Loan Types", "Cost Factors", "Rates", "Refinancing", "Home Equity", "Closing", "Hardship Options"]
+}

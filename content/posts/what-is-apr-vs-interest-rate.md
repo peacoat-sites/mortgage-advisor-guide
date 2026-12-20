@@ -29,7 +29,7 @@ APR is the interest rate plus certain lender fees, spread over the loan's life a
 
 If you've seen a quote like "6.50% rate, 6.72% APR" and wondered what the extra 0.22 points is, that's the fees talking.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The interest rate sets your monthly payment; the APR folds in certain fees to compare total cost.</li><li style="margin:5px 0">A bigger gap between rate and APR usually means more upfront fees or points.</li><li style="margin:5px 0">APR assumes you keep the loan for its full term, which most people don't.</li><li style="margin:5px 0">Compare APRs only between loans of the same type and term, and check the Loan Estimate.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>The interest rate sets your monthly payment; the APR folds in certain fees to compare total cost.</li><li>A bigger gap between rate and APR usually means more upfront fees or points.</li><li>APR assumes you keep the loan for its full term, which most people don't.</li><li>Compare APRs only between loans of the same type and term, and check the Loan Estimate.</li></ul></div>
 
 ## What each number actually measures
 
@@ -72,12 +72,12 @@ Discount points are prepaid interest. You pay money now for a lower rate. One po
 
 The decision rule: divide the cost of the points by the monthly savings. That's your break-even in months. If you expect to stay past it, points can pay off. If you're unsure you'll stay, skip them. Hoping to refinance if rates fall? Points on a loan you'll replace are mostly money thrown away.
 
-The reverse exists too. A lender credit lowers your upfront costs in exchange for a higher rate. For someone short on cash or planning a quick sale, that can [make sense](/when-does-it-make-sense-to-refinance-your-mortgage-in-2026/), even though the APR looks worse.
+The reverse exists too. A lender credit lowers your upfront costs in exchange for a higher rate. For someone short on cash or planning a quick sale, that can make sense, even though the APR looks worse.
 
 ## How to compare offers in practice
 
 {{< ib "steps" >}}
-1. **Get [Loan Estimates](/loan-estimate-mortgage-guide/) from at least three lenders on the same day** if you can, with the same loan type, term, and lock period. Rates move daily, and mismatched dates ruin the comparison.
+1. **Get Loan Estimates from at least three lenders on the same day** if you can, with the same loan type, term, and lock period. Rates move daily, and mismatched dates ruin the comparison.
 2. **Read page 1 for the rate and monthly payment**, then page 3 for the APR and the "total interest percentage" (TIP). Those are standard parts of the federal Loan Estimate form.
 3. **Check Section A, Origination Charges:** On page 2. That's where lender-controlled fees live, and it's the part you can negotiate.
 4. **Ask whether points or credits are included**, and how much of the rate is bought down.

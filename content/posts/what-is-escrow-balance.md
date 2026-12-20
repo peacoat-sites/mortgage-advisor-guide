@@ -30,7 +30,7 @@ Your escrow balance is the money your mortgage servicer is currently holding in 
 That's the definition. The part people actually care about is why the balance moves, why the monthly payment sometimes jumps, and what to do when the number on your statement looks wrong.
 
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Escrow balance is your money, held by the servicer to pay taxes and insurance.</li><li style="margin:5px 0">Servicers must run an escrow analysis at least once every 12 months.</li><li style="margin:5px 0">Federal rules let servicers keep a cushion of up to two months of escrow payments.</li><li style="margin:5px 0">A shortage means a payment increase; a surplus of $50 or more must be refunded.</li><li style="margin:5px 0">Your escrow balance is not part of your loan principal.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Escrow balance is your money, held by the servicer to pay taxes and insurance.</li><li>Servicers must run an escrow analysis at least once every 12 months.</li><li>Federal rules let servicers keep a cushion of up to two months of escrow payments.</li><li>A shortage means a payment increase; a surplus of $50 or more must be refunded.</li><li>Your escrow balance is not part of your loan principal.</li></ul></div>
 
 
 ## What the balance actually is

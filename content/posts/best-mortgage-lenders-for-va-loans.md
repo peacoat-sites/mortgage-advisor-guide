@@ -27,13 +27,13 @@ A VA loan is only as good as the lender handling it, and the "best" one is usual
 
 So I won't hand you a ranked list of company names. Rankings go stale, and the right pick depends on your credit, your state, and whether you're buying or refinancing. What I can do is show you how to judge lenders yourself, what the VA actually controls, and where veterans tend to lose money without noticing.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Compare at least three VA lenders on the same day using Loan Estimates, not advertised rates.</li><li style="margin:5px 0">The VA funding fee can be 0% to 3.6% of the loan, depending on use and down payment.</li><li style="margin:5px 0">Veterans with a service-connected disability rating are exempt from the funding fee.</li><li style="margin:5px 0">Lender credit score minimums for VA loans often sit around 580 to 640, though the VA sets none.</li><li style="margin:5px 0">A VA IRRRL refinance has its own rules and doesn't need a new appraisal in most cases.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Compare at least three VA lenders on the same day using Loan Estimates, not advertised rates.</li><li>The VA funding fee can be 0% to 3.6% of the loan, depending on use and down payment.</li><li>Veterans with a service-connected disability rating are exempt from the funding fee.</li><li>Lender credit score minimums for VA loans often sit around 580 to 640, though the VA sets none.</li><li>A VA IRRRL refinance has its own rules and doesn't need a new appraisal in most cases.</li></ul></div>
 
 ## What the VA controls, and what it doesn't
 
 The Department of Veterans Affairs doesn't lend you money. It guarantees part of a loan made by a private lender, which lets that lender take on a no-down-payment loan with less risk. That's the whole deal.
 
-The VA does set some things: the funding fee schedule, rules on which closing costs a veteran can be charged, the appraisal process (VA-assigned appraisers), and minimum property requirements. It also limits which fees a lender can charge you, and lenders can charge a flat [origination fee](/mortgage-origination-fee/) of up to 1% of the loan amount.
+The VA does set some things: the funding fee schedule, rules on which closing costs a veteran can be charged, the appraisal process (VA-assigned appraisers), and minimum property requirements. It also limits which fees a lender can charge you, and lenders can charge a flat origination fee of up to 1% of the loan amount.
 
 The VA does not set interest rates. It doesn't set a minimum credit score, either. Each lender adds its own overlay, meaning its own stricter rule on top of VA guidelines. That's why one lender might turn you down at a 600 score while another approves you.
 
@@ -43,9 +43,9 @@ Overlays are the single biggest reason "best lender" is personal. A lender with 
 
 Your rate comes from a base rate sheet that the lender adjusts for your credit score, loan size, and sometimes property type. Then the lender decides how much profit to bake in. Two lenders with identical costs can quote you different rates because one wants more margin, or because one is trying to win volume this month.
 
-You can pay for a lower rate with discount points, each typically costing 1% of the loan amount. Or you can take a higher rate and get a lender credit that offsets [closing costs](/mortgage-closing-costs-explained/). Neither is good or bad. It depends on how long you'll keep the loan.
+You can pay for a lower rate with discount points, each typically costing 1% of the loan amount. Or you can take a higher rate and get a lender credit that offsets closing costs. Neither is good or bad. It depends on how long you'll keep the loan.
 
-A lender who advertises a rock-bottom rate may be quoting it with points you haven't noticed. That's why comparing the rate alone is a trap. Compare the APR and, more usefully, the line items on page 2 of the [Loan Estimate](/loan-estimate-mortgage-guide/).
+A lender who advertises a rock-bottom rate may be quoting it with points you haven't noticed. That's why comparing the rate alone is a trap. Compare the APR and, more usefully, the line items on page 2 of the Loan Estimate.
 
 ## The funding fee, in real numbers
 

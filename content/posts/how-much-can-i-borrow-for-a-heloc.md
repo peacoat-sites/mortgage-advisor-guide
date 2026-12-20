@@ -29,7 +29,7 @@ Most lenders cap a HELOC so that your first mortgage plus the new credit line ad
 
 So the real question isn't "what's the max?" It's "what will this lender actually approve for me, and how much of that should I touch?" Those are different numbers.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Typical max: (home value x 80% to 85%) minus your current mortgage balance.</li><li style="margin:5px 0">Lenders also check debt-to-income, often wanting roughly 43% to 50% or lower.</li><li style="margin:5px 0">A $400,000 home with a $250,000 mortgage usually supports about $90,000 at 85% CLTV.</li><li style="margin:5px 0">Appraised value, not purchase price or online estimates, sets your limit.</li><li style="margin:5px 0">HELOC rates are usually variable, so borrow less than the approved maximum.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Typical max: (home value x 80% to 85%) minus your current mortgage balance.</li><li>Lenders also check debt-to-income, often wanting roughly 43% to 50% or lower.</li><li>A $400,000 home with a $250,000 mortgage usually supports about $90,000 at 85% CLTV.</li><li>Appraised value, not purchase price or online estimates, sets your limit.</li><li>HELOC rates are usually variable, so borrow less than the approved maximum.</li></ul></div>
 
 ## The formula, with real numbers
 
@@ -60,7 +60,7 @@ Those are ceilings, not promises. Notice how fast the room disappears as your ba
 
 It comes from the lender's valuation, not from Zillow and not from what a neighbor's house sold for last spring. Depending on the lender and the amount, that might be a full appraisal, a drive-by appraisal, or an automated valuation model (a software estimate built from public records and recent sales).
 
-If the number comes in lower than you expected, your limit drops with it. A $20,000 miss on value at 85% CLTV costs you $17,000 of borrowing power. And since you often pay for an appraisal or some of the [closing costs](/mortgage-closing-costs-explained/), ask upfront which valuation method the lender uses and whether any fee is refundable if you don't proceed.
+If the number comes in lower than you expected, your limit drops with it. A $20,000 miss on value at 85% CLTV costs you $17,000 of borrowing power. And since you often pay for an appraisal or some of the closing costs, ask upfront which valuation method the lender uses and whether any fee is refundable if you don't proceed.
 
 ## Income and debt still matter
 

@@ -30,7 +30,7 @@ Yes, you can refinance an FHA loan, and you have more than one way to do it. You
 The part most people miss is the mortgage insurance. FHA loans carry it, and on many of them it never goes away unless you refinance. That's often the real reason to do this.
 
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">FHA loans can be refinanced into FHA (Streamline or Cash-Out) or into a conventional loan.</li><li style="margin:5px 0">FHA Streamline generally needs 210 days since closing and at least six on-time payments.</li><li style="margin:5px 0">Conventional loans let you request removal of mortgage insurance at 80% loan-to-value; most newer FHA loans with under 10% down keep it for life.</li><li style="margin:5px 0">Run a break-even calculation: closing costs divided by monthly savings gives your months to recoup.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>FHA loans can be refinanced into FHA (Streamline or Cash-Out) or into a conventional loan.</li><li>FHA Streamline generally needs 210 days since closing and at least six on-time payments.</li><li>Conventional loans let you request removal of mortgage insurance at 80% loan-to-value; most newer FHA loans with under 10% down keep it for life.</li><li>Run a break-even calculation: closing costs divided by monthly savings gives your months to recoup.</li></ul></div>
 
 
 ## Your three main options
