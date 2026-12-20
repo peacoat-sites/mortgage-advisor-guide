@@ -36,7 +36,7 @@ These aren't competing versions of the same thing. They're built around differen
 
 **Mortgage protection insurance (MPI)** is decreasing term life insurance sold specifically to cover your mortgage balance if you die. The payout goes to the lender, not your family. The death benefit shrinks as your loan balance drops, but your premium usually stays flat. So in year 14 you're paying the same amount as year one, even though your coverage has declined significantly.
 
-**Private mortgage insurance (PMI)**, a completely different product that gets confused with MPI all the time, protects the lender when you put down less than 20%. It does nothing for your family. Nothing. I've talked to borrowers who genuinely thought their PMI payments were building some kind of safety net for them. They weren't.
+**Private mortgage insurance (PMI):** A completely different product that gets confused with MPI all the time, protects the lender when you put down less than 20%. It does nothing for your family. Nothing. I've talked to borrowers who genuinely thought their PMI payments were building some kind of safety net for them. They weren't.
 
 **Term life insurance** pays a fixed death benefit to whoever you name: your spouse, your kids, a trust, whoever. The benefit doesn't decrease. Buy a 30-year term policy for $400,000, your beneficiary gets $400,000 in year two or year 28.
 

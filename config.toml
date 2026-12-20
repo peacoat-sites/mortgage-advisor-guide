@@ -21,7 +21,6 @@ enableEmoji = true
 
 [params]
   hide_amazon = true
-  beams_url = "https://playgama.ai/play/tjefnosq46dadt"
   youtube_channel = "UCNhJxb3kyipoKYjwehMRmfQ"
   page_bg = "#faf7ff"
   nav_style = "dark"

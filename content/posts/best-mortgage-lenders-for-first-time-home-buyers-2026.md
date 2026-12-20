@@ -95,7 +95,7 @@ The range of loan programs available to first-time buyers has expanded considera
 
 **USDA Loans** are genuinely overlooked. If you're buying in a rural or suburban area (the USDA's definition of "rural" is broader than you'd expect), you may qualify for a zero-down-payment loan with competitive rates. Income limits apply, but many moderate-income buyers qualify.
 
-**VA Loans**, if you're an eligible veteran or active-duty service member, are the best mortgage product available to first-time buyers. Period. No down payment. No PMI. Competitive rates. No income limit. If you're eligible and you're not using this program, talk to a VA-approved lender before you do anything else.
+**VA Loans:** If you're an eligible veteran or active-duty service member, are the best mortgage product available to first-time buyers. Period. No down payment. No PMI. Competitive rates. No income limit. If you're eligible and you're not using this program, talk to a VA-approved lender before you do anything else.
 
 **State and local first-time buyer programs** are the wild card that can dramatically reduce your out-of-pocket costs. These vary dramatically by location. Your state's housing finance agency is the starting point, and a lender experienced with your specific market should be able to tell you exactly which programs you qualify for.
 

@@ -79,7 +79,7 @@ The reverse exists too. A lender credit lowers your upfront costs in exchange fo
 {{< ib "steps" >}}
 1. **Get [Loan Estimates](/loan-estimate-mortgage-guide/) from at least three lenders on the same day** if you can, with the same loan type, term, and lock period. Rates move daily, and mismatched dates ruin the comparison.
 2. **Read page 1 for the rate and monthly payment**, then page 3 for the APR and the "total interest percentage" (TIP). Those are standard parts of the federal Loan Estimate form.
-3. **Check Section A, Origination Charges**, on page 2. That's where lender-controlled fees live, and it's the part you can negotiate.
+3. **Check Section A, Origination Charges:** On page 2. That's where lender-controlled fees live, and it's the part you can negotiate.
 4. **Ask whether points or credits are included**, and how much of the rate is bought down.
 5. **Pick based on your timeline**, not the lowest single number. Compute break-even for any points.
 {{< /ib >}}
