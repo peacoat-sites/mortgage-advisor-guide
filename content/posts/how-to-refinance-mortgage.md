@@ -29,7 +29,7 @@ Your neighbor just mentioned she refinanced and cut her monthly payment by sever
 
 Maybe you have. Or maybe refinancing right now would actually cost you more than you'd ever save, and you won't figure that out until after you've signed the papers.
 
-Refinancing isn't free. It isn't automatic. It definitely isn't right for everyone. But when it's the right move at the right time, it can save you tens of thousands of dollars over the life of your loan, shorten your payoff timeline, or give you access to equity you've been building for years. Let me walk you through exactly how it works, what it costs, and how to decide if it makes sense for your specific situation.
+Refinancing isn't free. It isn't automatic. It definitely isn't right for everyone. But when it's the right move at the right time, it can save you tens of thousands of dollars over the life of your loan, shorten your payoff timeline, or give you access to equity you've been building for years. This article explains exactly how it works, what it costs, and how to decide if it makes sense for your specific situation.
 
 ## What Refinancing Actually Means (and What It Doesn't)
 

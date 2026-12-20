@@ -64,7 +64,7 @@ The research here is genuinely mixed on which of these products is "always" pred
 
 ## Who Gets Targeted, and Why It Matters
 
-I'll be honest about something the industry doesn't like to say directly: predatory lending is not randomly distributed. It concentrates in communities of color, in elderly homeowners with significant equity, and in borrowers who've had past credit problems and feel like they don't have options.
+Predatory lending is not randomly distributed, a fact the industry doesn't like to say directly. It concentrates in communities of color, in elderly homeowners with significant equity, and in borrowers who've had past credit problems and feel like they don't have options.
 
 The equity-rich elderly borrower is especially vulnerable to a specific flavor of this. A lender or broker identifies a homeowner with a paid-off or nearly paid-off home, proposes a cash-out refinance or a home equity loan with a high rate and unfavorable terms, and the borrower, who may not have a financial advisor or adult children involved in the decision, signs. The risk is real because the borrower is often alone at the table. If you or a parent is in this position, ask a trusted person to review the paperwork before anything is signed, and ask why the loan is needed at all if the home is already paid off.
 

@@ -65,7 +65,7 @@ VA loans follow a similar approval-list logic for condos. If you're a veteran us
 
 When a lender orders a "condo questionnaire," they're asking the HOA to answer a long list of questions about the building's finances, insurance, and ownership structure. That document is incredibly revealing, and the answers often expose problems the buyer didn't know existed.
 
-Here's what I tell people: ask to see the HOA meeting minutes from the last two years before you even make an offer. Those minutes will tell you if there are major deferred repairs, ongoing disputes with residents, special assessments being planned, or early hints of legal trouble. Lenders will catch some of this later, but you don't want to fall in love with a unit and then find out in week four that the building needs a $2.3 million roof replacement and the HOA has $180,000 in reserves.
+Ask to see the HOA meeting minutes from the last two years before even making an offer. Those minutes will tell you if there are major deferred repairs, ongoing disputes with residents, special assessments being planned, or early hints of legal trouble. Lenders will catch some of this later, but you don't want to fall in love with a unit and then find out in week four that the building needs a $2.3 million roof replacement and the HOA has $180,000 in reserves.
 
 A common mistake is skipping the HOA minutes. If a structural inspection is pending, it can affect financing and the deal's viability.
 

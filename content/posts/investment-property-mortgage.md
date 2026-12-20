@@ -40,7 +40,7 @@ Down payments are where a lot of first-time investors get caught. Conventional l
 
 ## What Underwriters Actually Look At
 
-Here's what I tell people: you can have a strong credit score and still get declined for an investment property loan. The qualifying criteria are just different enough from primary home underwriting to trip people up.
+A strong credit score does not guarantee approval for an investment property loan. The qualifying criteria are just different enough from primary home underwriting to trip people up.
 
 **Credit score.** You'll typically need a minimum of 680 to qualify for conventional investment property financing. 720 or above gets you meaningfully better pricing. Below 680, your options narrow fast, and you're likely looking at portfolio lenders or hard money, which I'll get to.
 

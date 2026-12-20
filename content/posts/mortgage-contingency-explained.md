@@ -63,7 +63,7 @@ If you think you're having any trouble with financing, notify your agent before 
 
 ## What Happens When You Waive It
 
-In competitive markets, buyers' agents sometimes suggest waiving the mortgage contingency to make an offer more attractive, and there are cases where it works. But I want you to know what you're agreeing to.
+In competitive markets, buyers' agents sometimes suggest waiving the mortgage contingency to make an offer more attractive, and there are cases where it works. But it is important to understand what waiving it means.
 
 When you waive the mortgage contingency, you are essentially telling the seller: even if I can't get a loan, I'll either find another way to close or forfeit my earnest money. Period. There's no protective language left.
 

@@ -44,7 +44,7 @@ One detail that surprises many borrowers: the lender's required minimum coverage
 
 ## What Flood Insurance Actually Costs
 
-This is where I want to be honest with you, because the range is genuinely wide.
+The range is genuinely wide.
 
 FEMA's National Flood Insurance Program (NFIP), which has historically been the main source of flood coverage, rolled out a new pricing model called Risk Rating 2.0 back in late 2021. As of 2026, all existing and new policies are priced under this system. The idea was to make premiums reflect actual risk more accurately rather than just your flood zone designation. In practice, that meant some homeowners saw their premiums drop, and a lot of coastal homeowners saw significant increases.
 

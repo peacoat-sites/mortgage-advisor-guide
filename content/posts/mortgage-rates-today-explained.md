@@ -113,7 +113,7 @@ A rate lock is a lender's commitment to hold your rate for a set period, usually
 
 ## What "Today's Rate" Means for Your Actual Payment
 
-I want to be honest about something. The rate headlines you see online are often based on ideal borrower profiles, typically 20% down, 780+ credit score, primary residence, conforming loan amount. Your rate may be different. That's not a criticism. It's just how mortgage pricing works.
+The rate headlines you see online are often based on ideal borrower profiles, typically 20% down, 780+ credit score, primary residence, conforming loan amount. Your rate may be different. That's not a criticism. It's just how mortgage pricing works.
 
 To get a sense of what different rates actually mean for your budget, use a mortgage calculator. You'll find solid financial planning resources, including mortgage calculators and home-buying guides, [on Amazon](https://www.amazon.com/s?k=mortgage+calculator+home+buying+guide&tag=contentportfo-20) (note: this site may earn a commission from qualifying purchases). Running scenarios at different rate levels before you talk to a lender gives you real negotiating context.
 

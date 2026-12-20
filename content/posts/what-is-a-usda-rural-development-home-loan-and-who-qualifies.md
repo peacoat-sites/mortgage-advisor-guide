@@ -54,7 +54,7 @@ The USDA property eligibility maps were updated in 2023, and as of July 2026, so
 
 ## Who Actually Qualifies: Income Limits Are the Real Filter
 
-This is the part most explainers write badly. Income limits for the Guaranteed program are set at 115% of the median household income for the area. In practice, a family of four in a rural county in Tennessee might have a limit around $103,500. The same family in coastal California could have a limit north of $180,000. It's area-specific, household-size-specific, and you can look it up through the [Consumer Financial Protection Bureau's (CFPB)](https://www.consumerfinance.gov/owning-a-home/) homebuying resources or directly through USDA's income eligibility tool.
+This is the part most explainers write badly. Income limits for the Guaranteed program are set at 115% of the median household income for the area. For example, suppose a family of four lives in a rural county in Tennessee. Their limit might be around $103,500. If the same family lived in coastal California, the limit could be north of $180,000. It's area-specific, household-size-specific, and you can look it up through the [Consumer Financial Protection Bureau's (CFPB)](https://www.consumerfinance.gov/owning-a-home/) homebuying resources or directly through USDA's income eligibility tool.
 
 Important nuance: USDA counts all household income, not just the borrowers on the loan. If your adult child lives with you and earns income, that counts. This often catches borrowers off guard, so be sure to account for all household income when applying.
 

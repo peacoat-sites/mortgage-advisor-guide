@@ -50,7 +50,7 @@ One thing forecasters broadly agree on: we're not going back to 3%. That window 
 
 ## Why the Fed Matters Less Than Most People Think
 
-Here's what I tell people when they panic after a Fed announcement: the Fed doesn't set your mortgage rate. The Federal Reserve controls the federal funds rate, an overnight lending rate between banks. Your 30-year mortgage rate is priced off a completely different instrument.
+The Fed doesn't set mortgage rates, which is worth remembering when an announcement causes panic. The Federal Reserve controls the federal funds rate, an overnight lending rate between banks. A 30-year mortgage rate is priced off a completely different instrument.
 
 What actually drives your rate is the yield on the [10-year U.S. Treasury note](/current-mortgage-rates/), plus a spread reflecting the additional risk of holding mortgage-backed securities. That spread typically runs 150 to 200 basis points above the 10-year Treasury. When the spread widens, which it did dramatically in 2022 and 2023, mortgage rates go up even if Treasury yields are flat.
 

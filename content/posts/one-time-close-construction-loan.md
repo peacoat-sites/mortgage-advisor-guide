@@ -36,8 +36,6 @@ Building a home involves two distinct money problems. First, you need cash to bu
 
 ## How the Money Actually Moves
 
-This is the part that trips people up the most, so let me walk through it concretely.
-
 When you close on a one-time close loan, you're signing for the full amount you'll eventually owe: say, $380,000 for land, construction costs, and the finished-home mortgage. But you don't get that money. Your builder does, in pieces, called draws.
 
 Here's how a typical draw schedule looks: the lender releases a chunk when the foundation is poured, another when framing is done, another after rough plumbing and electrical are inspected, and so on. Before each draw, a lender-ordered inspector visits the site to verify the work was actually completed. Borrowers are sometimes surprised to learn that this inspection isn't the same as a home inspection protecting them. It's protecting the lender. If you want your own eyes on the build quality, budget for a separate independent inspector at each phase. It costs around $300–$500 per visit and is almost always worth it.
@@ -59,7 +57,7 @@ The two-loan route often means paying twice for the same service. Here's where t
 | Lender availability | Fewer lenders offer it | Widely available |
 | Typical build period allowed | Up to 12–18 months | Up to 12 months (varies) |
 
-That rate-risk row is the one I want you to sit with. If your build takes 14 months and rates move up by a point during that time, a two-time close borrower refinancing into a permanent mortgage is now looking at a materially higher monthly payment for 30 years. That happened to a lot of people in recent cycles. A one-time close borrower doesn't have that problem because the permanent rate was set at the start.
+The rate-risk row is the one worth pausing on. If a build takes 14 months and rates move up by a point during that time, a two-time close borrower refinancing into a permanent mortgage is now looking at a materially higher monthly payment for 30 years. That has happened to many borrowers in recent cycles. A one-time close borrower doesn't have that problem because the permanent rate was set at the start.
 
 The downside of the OTC? Less flexibility. If your project balloons in cost, your loan amount is already set. You'll need to negotiate a change order or pay out of pocket. That's a real constraint.
 

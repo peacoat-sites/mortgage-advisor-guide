@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Land contracts often appeal to borrowers who've been turned down by traditional lenders, have lower credit scores, or are self-employed with tax returns that complicate income verification. If you're considering one, it's reasonable to feel both intrigued and cautious. That's completely reasonable.
 
-Here's what I tell people who ask me about land contracts: they can be genuinely useful tools, and they can also be traps. Which one you're walking into depends almost entirely on how well you understand what you're agreeing to before you sign anything.
+Land contracts can be genuinely useful tools, and they can also be traps. Which one a buyer is walking into depends almost entirely on how well they understand what they're agreeing to before signing anything.
 
 So let's get into it.
 

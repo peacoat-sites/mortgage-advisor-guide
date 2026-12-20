@@ -41,7 +41,7 @@ If your deal falls apart and you can't complete the purchase, you have a workaro
 
 ## The Honest Math Problem
 
-I'll be direct: $10,000 is not a down payment in most U.S. housing markets right now. Median home prices in many metro areas sit well above $350,000. At 3.5% down on an FHA loan, you'd need over $12,000 just for the down payment, before closing costs, prepaid items, and reserves.
+$10,000 is not a down payment in most U.S. housing markets right now. Median home prices in many metro areas sit well above $350,000. At 3.5% down on an FHA loan, you'd need over $12,000 just for the down payment, before closing costs, prepaid items, and reserves.
 
 So the IRA exemption is usually one piece of a larger funding strategy, not the whole plan. Borrowers who treat it as a silver bullet often come up short and start asking about taking more from their IRA above the $10,000 limit. That's where things get expensive: anything above $10,000 gets hit with both the 10% penalty and income tax on a traditional IRA.
 

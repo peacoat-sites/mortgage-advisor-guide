@@ -25,7 +25,7 @@ If you've been watching mortgage rates tick down this week and wondering whether
 | Post-peace deal | June 18, 2026 | 6.37%-6.56% | After preliminary agreement signed |
 | Premium vs. baseline | June 2026 | +0.37-0.56% | Still elevated despite relief |
 
-This connection might feel abstract, so let me walk through it. Mortgage rates don't move in lockstep with the Fed funds rate. They track the 10-year Treasury yield, and Treasury yields move on inflation expectations. When the Iran conflict began in late February 2026 and the Strait of Hormuz became a pressure point, oil markets tightened. Energy prices surged. That fed directly into inflation data, and spooked bond investors pushed yields higher. Mortgage rates followed. At their worst, they hit 6.75% on May 19.
+This connection might feel abstract, so here is how it works. Mortgage rates don't move in lockstep with the Fed funds rate. They track the 10-year Treasury yield, and Treasury yields move on inflation expectations. When the Iran conflict began in late February 2026 and the Strait of Hormuz became a pressure point, oil markets tightened. Energy prices surged. That fed directly into inflation data, and spooked bond investors pushed yields higher. Mortgage rates followed. At their worst, they hit 6.75% on May 19.
 
 Now the math is running in reverse. Oil prices dropping eases inflation pressure. Bond investors relax. Yields fall. Mortgage rates fall with them. It's straightforward cause and effect, which is why the market responded so quickly to the peace deal news. As HousingWire noted, the deal's timing during an already-sensitive Fed week compressed a lot of rate movement into just a few days.
 
@@ -33,7 +33,7 @@ Here's the honest part though: before the Iran conflict started, the 30-year fix
 
 ## The Inflation Problem Isn't Solved
 
-This is the part I want you to pay attention to, because it's easy to feel relieved by a good week and miss what's actually happening underneath. May 2026 CPI came in at 4.2% year-over-year, the fastest pace since 2023. The energy index alone was up 23.5% year-over-year. Even with a ceasefire, those numbers don't disappear overnight. Energy prices embedded in the supply chain for months don't deflate the moment a deal gets signed. U.S. News reported that while the agreement offers hope for lower rates, economists aren't expecting a dramatic or immediate drop.
+This is the part to pay attention to, because it's easy to feel relieved by a good week and miss what's actually happening underneath. May 2026 CPI came in at 4.2% year-over-year, the fastest pace since 2023. The energy index alone was up 23.5% year-over-year. Even with a ceasefire, those numbers don't disappear overnight. Energy prices embedded in the supply chain for months don't deflate the moment a deal gets signed. U.S. News reported that while the agreement offers hope for lower rates, economists aren't expecting a dramatic or immediate drop.
 
 Here's how to read these signals: geopolitical relief can create a short window, but it doesn't reset the underlying inflation math. The Federal Reserve responds to data, not headlines. And the data right now is still hot. Before treating a one-week dip as a trend, check whether the next CPI report and the 10-year Treasury yield are also moving in the right direction.
 
@@ -55,7 +55,7 @@ Mortgage Professional America made exactly this point: the relief is genuine, bu
 
 ## How to Think About Your Decision Right Now
 
-I'm not going to tell you this is the moment to buy, because that depends on your finances, your timeline, and your local market. What I can tell you is how I'd frame the decision if you were sitting across from me.
+This is not necessarily the moment to buy, because that depends on finances, timeline, and the local market. What follows is a way to frame the decision.
 
 The rate drop is real and it's happening now. The factors that could reverse it, sticky inflation, [potential Fed action](/a-december-fed-hike-looks-likely-what-buyers-should-do-now/), and the 60-day uncertainty of whether a preliminary deal becomes a final one, are also real. A preliminary agreement is not a permanent treaty. If talks break down over the next two months, oil markets could tighten again and rates could climb back toward those May highs.
 

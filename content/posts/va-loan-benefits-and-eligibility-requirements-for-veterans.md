@@ -71,7 +71,7 @@ The VA's foreclosure avoidance assistance program provides a meaningful safety n
 
 ## The VA Funding Fee: The Part Nobody Loves
 
-I'm going to be honest with you here. The VA loan isn't free. There's a funding fee.
+The VA loan isn't free. There's a funding fee.
 
 The funding fee is a one-time charge paid to the VA to help sustain the program. It's calculated as a percentage of the loan amount and it depends on a few variables: your down payment (if any), whether it's your first time using the benefit, and your military category (regular military vs. Reserves/Guard).
 

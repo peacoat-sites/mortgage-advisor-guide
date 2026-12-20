@@ -36,7 +36,7 @@ The framing from the government side is worth noticing. The joint announcement f
 
 ## The Conventional Loan Precedent
 
-I'll be honest: FHA is actually late to this particular party. Fannie Mae and Freddie Mac began accepting FICO 10T and VantageScore 4.0 for conventional loans in 2025. Lenders and mortgage servicers have had roughly a year to build out systems and start learning how these models behave in practice. FHA's adoption now brings government-backed loans into alignment with that conventional market shift and, critically, extends it to the lower-down-payment borrowers who rely on FHA most heavily.
+FHA is actually late to this particular party. Fannie Mae and Freddie Mac began accepting FICO 10T and VantageScore 4.0 for conventional loans in 2025. Lenders and mortgage servicers have had roughly a year to build out systems and start learning how these models behave in practice. FHA's adoption now brings government-backed loans into alignment with that conventional market shift and, critically, extends it to the lower-down-payment borrowers who rely on FHA most heavily.
 
 That's the population this really matters for. FHA loans allow down payments as low as 3.5% for borrowers with scores of 580 or higher, and they've historically been the entry point for first-generation homebuyers and lower-income households. If VantageScore 4.0 or FICO 10T can score and qualify borrowers who couldn't get there under Classic FICO, the downstream effects on homeownership rates could be substantial. Whether they will be is a harder question, and the research on how lenders actually deploy multiple scoring models in their underwriting workflows is still early.
 

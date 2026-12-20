@@ -67,7 +67,7 @@ The legal documents issue is one I want to flag specifically. Some HOA governing
 
 ## The Approval Process, Step by Step
 
-If you want to buy in an unapproved project and you're committed to using your VA benefit, here's how it actually works. I'll be honest: this usually requires the HOA's cooperation, which isn't guaranteed.
+If you want to buy in an unapproved project and you're committed to using your VA benefit, here's how it actually works. This usually requires the HOA's cooperation, which isn't guaranteed.
 
 **Step 1: Identify who manages the HOA.** This is usually a property management company. Get their contact info from the listing agent.
 

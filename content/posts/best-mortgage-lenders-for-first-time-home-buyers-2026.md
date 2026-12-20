@@ -29,7 +29,7 @@ You've found the house. The offer got accepted. And now your loan officer is rat
 
 Choosing the right mortgage lender as a first-time buyer in 2025 and heading into 2026 is more consequential than ever. Rates have been volatile. Down payment assistance programs have multiplied. The range of lenders competing for your business, traditional banks, credit unions, online-only operations, broker networks, has never been wider. That's good news in theory. In practice, more options with more fine print means more ways to end up in the wrong loan.
 
-Here's what I want you to understand before we go any further: this article won't tell you which specific lender to use, because the right lender genuinely depends on your credit profile, income type, down payment size, and the state you're buying in. What it will do is give you the framework to evaluate lenders the way an underwriter would, so you can walk into that conversation on equal footing.
+Before going any further, note that this article won't recommend a specific lender, because the right lender genuinely depends on credit profile, income type, down payment size, and the state where the purchase is happening. What it will do is give readers a framework to evaluate lenders the way an underwriter would, so they can walk into that conversation on equal footing.
 
 ## What Actually Makes a Lender "Good" for First-Time Buyers
 
