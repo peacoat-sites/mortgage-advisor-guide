@@ -28,8 +28,6 @@ faqs:
 
 **Mortgage underwriting typically takes about 3 to 10 business days, but the real figure depends on the loan type and how complete the file is when it arrives.** A conventional purchase loan usually runs 5 to 10 business days, while VA, jumbo and USDA loans often take longer, and repeated rounds of conditions can push any file past three weeks.
 
-The rest of this article explains what underwriters review, compares timelines by loan type, covers the most common causes of delay, walks through three example files, and lists ways to keep an application moving.
-
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Underwriting alone typically takes 3–10 business days, but can stretch to 3+ weeks.</li><li>"Suspended" or "conditional" approvals (not outright denials) are the most common delay trigger.</li><li>Purchase loans take longer on average than refinances due to added complexity.</li><li>A complete, organized application package at submission cuts underwriting time significantly.</li><li>Conventional loans currently process faster than FHA/VA loans on average.</li></ul></div>
 
 ## What underwriting actually is (and why it's slower than it sounds)

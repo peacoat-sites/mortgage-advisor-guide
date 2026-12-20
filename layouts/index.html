@@ -105,7 +105,7 @@
   <h2 id="h-g-t">What readers look up most</h2>
   <ol class="h-guides">
     {{- range first 8 (where $ranked "Params.googlebot_noindex" "!=" true) }}
-    <li><a href="{{ .RelPermalink }}"><span class="h-gt">{{ .Title }}</span><span class="h-gd">{{ with .Description }}{{ . | truncate 150 }}{{ else }}{{ .Summary | plainify | truncate 150 }}{{ end }}</span></a></li>
+    <li><a href="{{ .RelPermalink }}">{{ with .Params.image }}<img class="h-gi" src="{{ . }}" alt="" width="600" height="338" loading="lazy" decoding="async">{{ end }}<span class="h-gt">{{ .Title }}</span><span class="h-gd">{{ with .Description }}{{ . | truncate 150 }}{{ else }}{{ .Summary | plainify | truncate 150 }}{{ end }}</span></a></li>
     {{- end }}
   </ol>
 </section>

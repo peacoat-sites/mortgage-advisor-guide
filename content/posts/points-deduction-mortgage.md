@@ -28,8 +28,6 @@ faqs:
 
 **Mortgage points are often tax deductible, but ordinary closing fees for services are not, and the deduction only helps if you itemize.** Points count as prepaid interest, while charges for services such as underwriting or document preparation do not. On a purchase loan secured by a primary residence, points are often fully deductible in the year paid, and seller-paid points can also be deductible for the buyer. Refinance points usually must be spread over the life of the loan.
 
-The rest of this article shows how to spot points on a Closing Disclosure, how purchase and refinance rules differ, why the standard deduction can cancel the benefit, how to claim points on Schedule A, and worked examples.
-
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Mortgage points are deductible as prepaid interest under IRS rules if you meet specific conditions.</li><li>One point equals 1% of the loan amount; on a $400,000 loan, one point = $4,000.</li><li>On a purchase loan, points are often fully deductible in the year paid. Refinance points must usually be spread over the loan's life.</li><li>You must itemize deductions (Schedule A) to claim this; it won't help if you take the standard deduction.</li><li>Seller-paid points are also deductible for the buyer, which almost nobody knows.</li></ul></div>
 
 ## What a Point Actually Is (Before We Get to the Deduction)

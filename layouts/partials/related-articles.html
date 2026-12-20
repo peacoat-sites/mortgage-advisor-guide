@@ -1,9 +1,9 @@
 {{ with after 1 (partialCached "related-list.html" . .RelPermalink) }}
 <section class="dw-related" aria-labelledby="dw-rel-h">
   <h2 id="dw-rel-h">Related guides</h2>
-  <ol class="dw-rowlist dw-rowlist-compact">
+  <ol class="dw-rowlist dw-rowlist-compact has-thumb">
     {{ range . }}
-    <li data-path="{{ .RelPermalink }}"><span class="dw-rl-time">{{ .ReadingTime }} min</span><div><a href="{{ .RelPermalink }}">{{ .Title }}</a></div><svg class="dw-tick" viewBox="0 0 20 14" aria-hidden="true"><path d="M2 8l5 4L18 2"/></svg></li>
+    <li data-path="{{ .RelPermalink }}"><span class="dw-rl-time">{{ .ReadingTime }} min</span><div><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>{{ with .Params.image }}<img class="dw-thumb" src="{{ . }}" alt="" width="300" height="200" loading="lazy" decoding="async">{{ else }}<span></span>{{ end }}<svg class="dw-tick" viewBox="0 0 20 14" aria-hidden="true"><path d="M2 8l5 4L18 2"/></svg></li>
     {{ end }}
   </ol>
 </section>

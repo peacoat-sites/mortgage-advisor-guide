@@ -2,7 +2,7 @@
 {{- $cat := "" -}}{{- $catURL := "" -}}{{- with .Params.categories -}}{{- $cat = partial "topic-label.html" (index . 0) -}}{{- end -}}{{- with .GetTerms "categories" -}}{{- $catURL = (index . 0).RelPermalink -}}{{- end -}}
 {{- $authorSlug := "" -}}{{- with .Params.author -}}{{- $authorSlug = $.Params.author_slug | default (urlize .) -}}{{- end -}}
 {{- $hasToc := and .TableOfContents (gt (len .TableOfContents) 150) -}}
-<header class="dw-art">
+<header class="dw-art{{ with .Params.image }} has-img{{ end }}">
   <div class="dw-art-in">
     <div class="dw-art-tb">
       <span class="dw-tbc"><small>Topic</small>{{ with $catURL }}<a href="{{ . }}">{{ $cat }}</a>{{ else }}General{{ end }}</span>
@@ -21,6 +21,7 @@
       </div>
       <a class="dw-resume" href="#" hidden><svg viewBox="0 0 16 20" aria-hidden="true"><path d="M2 1v18M2 2h11l-3 4 3 4H2"/></svg><span>Pick up where you stopped: <b></b></span></a>
     </div>
+    {{ with .Params.image }}<figure class="dw-art-fig"><img src="{{ . }}" alt="{{ $.Params.image_alt | default "" }}" width="680" height="850" fetchpriority="high" decoding="async"></figure>{{ end }}
   </div>
 </header>
 

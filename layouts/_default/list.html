@@ -70,11 +70,12 @@
     {{ end }}
     <section class="dw-listblock" aria-labelledby="dw-all">
       <h2 id="dw-all">{{ if $hub }}All guides on this topic{{ else if $isTerm }}Every {{ lower $label }} guide{{ else }}Every guide{{ end }}</h2>
-      <ol class="dw-rowlist">
+      <ol class="dw-rowlist has-thumb">
         {{ range .Pages.ByPublishDate.Reverse }}
         <li data-path="{{ .RelPermalink }}">
           <time datetime="{{ .PublishDate.Format "2006-01-02" }}">{{ .PublishDate.Format "Jan 2, 2006" }}</time>
           <div><a href="{{ .RelPermalink }}">{{ .Title }}</a><p>{{ .Summary | plainify | htmlUnescape | truncate 150 }}</p></div>
+          {{ with .Params.image }}<img class="dw-thumb" src="{{ . }}" alt="" width="300" height="200" loading="lazy" decoding="async">{{ else }}<span></span>{{ end }}
           <svg class="dw-tick" viewBox="0 0 20 14" aria-hidden="true"><path d="M2 8l5 4L18 2"/></svg>
         </li>
         {{ end }}

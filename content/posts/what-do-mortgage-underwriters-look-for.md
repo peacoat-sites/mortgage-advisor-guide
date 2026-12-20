@@ -28,8 +28,6 @@ faqs:
 
 **An underwriter looks at four things: credit, capacity, capital and collateral.** They check your credit history, whether your income covers the payment (measured by debt-to-income ratio), what savings you have left after closing, and whether the appraised value of the home supports the loan amount. Exact limits depend on the loan type, the lender and the borrower's situation, such as being self-employed.
 
-The rest of this article explains each of the four, how your documents need to tell a consistent story, how employment type changes the paperwork, typical debt-to-income limits by loan type, and what conditions, suspensions and denials mean.
-
 ## The Four Things That Actually Drive the Decision
 
 Underwriters don't look at your application and have a gut feeling. There's a framework. You'll hear it called "the four C's" in the industry, which sounds like a catchy slogan, but it genuinely describes how the analysis works: Credit, Capacity, Capital, and Collateral.

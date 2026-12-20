@@ -28,8 +28,6 @@ lastmod: 2026-12-14T16:00:00Z
 
 **The Federal Reserve affects mortgage rates indirectly: it sets the short-term federal funds rate, while mortgage rates follow longer-term yields, especially the 10-year Treasury, and the mortgage-backed securities market.** Fed decisions matter mainly as signals about inflation and the economy, so mortgage rates can rise, fall or hold steady ahead of, after or even against what the Fed does. The rate a borrower is actually quoted also depends on the lender, the loan type and the credit score.
 
-The rest of this article explains what the Fed controls, how its decisions reach mortgage rates, what else moves rates day to day, and how to think about timing when rates are rising or falling.
-
 ## What the Fed Actually Controls
 
 The Federal Reserve sets the federal funds rate. That's the interest rate banks charge each other for overnight loans. It's not your mortgage rate. This is where almost everyone gets confused.

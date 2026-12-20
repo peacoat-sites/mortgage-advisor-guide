@@ -27,8 +27,6 @@ lastmod: 2026-12-14T16:00:00Z
 ---
 **Yes, the mortgage interest deduction exists, but it only helps if your itemized deductions add up to more than the standard deduction.** It covers interest on up to $750,000 of mortgage debt (for loans originated after December 15, 2017) and is claimed on Schedule A. For 2025, the standard deduction was $15,000 for single filers and $30,000 for married couples filing jointly, so a couple with $18,000 in interest and $5,000 in other deductions got no benefit that year.
 
-The rest of this article covers who tends to benefit, how the property tax (SALT) deduction works, the capital gains exclusion when you sell, and how points and mortgage insurance are treated. Rules change, so confirm current details with a tax professional.
-
 ## The Mortgage Interest Deduction: What It Actually Does
 
 The [mortgage interest deduction](/mortgage-interest-deduction/) (MID) lets you deduct the interest you pay on a home loan from your federal taxable income, up to $750,000 of mortgage debt (for loans originated after December 15, 2017). On a $600,000 loan at 7%, you might pay roughly $41,000 in interest in year one. If you're in the 24% tax bracket, deducting that saves you around $9,840 in taxes.

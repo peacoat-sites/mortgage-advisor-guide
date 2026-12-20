@@ -28,8 +28,6 @@ lastmod: 2026-12-14T16:00:00Z
 
 **Funding on a primary residence refinance typically happens about four days after signing, because federal law gives borrowers a three-business-day right of rescission before the lender can disburse.** Cash-out proceeds are released only after that window ends, and the old loan is paid off within a few days after that. The rescission period does not apply to investment properties or vacation homes.
 
-The rest of this article covers the full timeline from application to closing, which runs 30 to 60 days for most borrowers depending on loan type. It also explains where time gets lost at each stage, what borrowers can control, and how rate locks affect the schedule.
-
 ## The Stages, and Where Time Actually Gets Lost
 
 | Refinance Type | Timeline | Key Variables |

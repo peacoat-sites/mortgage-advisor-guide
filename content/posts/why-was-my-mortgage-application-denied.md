@@ -28,8 +28,6 @@ faqs:
 
 **A mortgage is denied in underwriting when the file falls outside the loan program's limits, and which limit applies depends on the loan type and lender.** Common causes are a low credit score, a high debt-to-income ratio, short employment history, thin cash reserves, a property that fails condition rules, or a recent bankruptcy or foreclosure. Denial is usually fixable once the lender names the specific item.
 
-The rest of this article explains how to read the coded wording in a denial letter, covers each common reason with examples and waiting periods, and lays out what to do after a denial, including when to reapply and when to wait.
-
 ## The Denial Letter Says One Thing, the Real Problem Is Often Another
 
 Lenders are required by the Equal Credit Opportunity Act to give you a specific reason for denial. What they give you is usually a coded category, not a useful explanation. If you want to know how common denials are where you live, our [mortgage denial rates by state](/mortgage-denial-rates-by-state/) table calculates them from federal HMDA data.

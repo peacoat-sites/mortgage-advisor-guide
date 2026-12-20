@@ -27,8 +27,6 @@ lastmod: 2026-12-14T16:00:00Z
 ---
 **Closing costs when buying a house typically run 2% to 5% of the loan amount**, and 3% to 4% is more realistic in most markets. On a $350,000 mortgage, the full range is roughly $7,000 to $17,500. The total depends on the state, loan type, lender and title company, and high-cost areas with transfer taxes, such as New York and Maryland, can exceed 5%.
 
-The rest of this article breaks the total into lender fees, third-party costs and prepaids, then covers which items can be negotiated and the extra upfront costs that come with FHA, VA and USDA loans.
-
 ## The Two Big Buckets: Lender Fees vs. Third-Party Costs
 
 | Cost Category | Typical Range | Notes |
