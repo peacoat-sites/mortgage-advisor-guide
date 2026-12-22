@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "Plan a second mortgage refinance",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Pull both loan statements",
+   "Estimate value and compute CLTV",
+   "",
+   "Compare Loan Estimates",
+   "",
+   "Lock the rate last"
+  ],
+  "watch": {
+   "3": "Ask the second lender early, before you pay for an appraisal.",
+   "6": "For example, a borrower might find out in week five of a refinance that the second lender won't cooperate, and by then the rate lock clock is running."
+  }
+ }
+}
