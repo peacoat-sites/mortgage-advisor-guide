@@ -3,7 +3,8 @@ title: "How to Choose a VA Loan Lender: What to Compare"
 date: 2026-12-16T07:35:31.957037+00:00
 draft: false
 description: "No ranked list here: a framework for choosing a VA loan lender, covering overlays, the funding fee, Loan Estimates, lender types, and a shopping process."
-image: ""
+image: "/img/heroes/7983768.jpg"
+image_alt: "Man in blue shirt greets woman and child indoors in casual family reunion setting"
 categories: ["Getting Started"]
 tags: ["va loans", "mortgage rates", "mortgage approval"]
 author: "Mortgage Advisor Guide Editorial Team"

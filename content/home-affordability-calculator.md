@@ -6,7 +6,8 @@ slug: "home-affordability-calculator"
 description: "Use our free home affordability calculator to estimate how much house you can afford based on your income, debts, and down payment. Get instant results."
 author: "Mortgage Advisor Guide Editorial Team"
 author_slug: "editorial-team"
-image: "https://images.pexels.com/photos/27920274/pexels-photo-27920274.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+image: "/img/heroes/7579045.jpg"
+image_alt: "A young couple stands together in front of their two-story suburban home and driveway"
 ---
 
 Buying a home is one of the largest financial decisions you'll ever make, and figuring out your price range before you start shopping can save you hours of frustration, and protect you from overcommitting. Lenders use two key ratios to decide how much they'll approve: the **front-end ratio** (your housing costs vs. your gross income) and the **back-end ratio** (all debts vs. your gross income). Most conventional lenders want to see a front-end ratio below 28% and a back-end ratio below 36%.

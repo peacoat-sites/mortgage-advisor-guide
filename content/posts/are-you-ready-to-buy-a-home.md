@@ -10,6 +10,8 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
+image: "/img/heroes/7641834.jpg"
+image_alt: "Real estate agent showing property documents to young couple in modern kitchen"
 ---
 Buying a home is one of the biggest moves most people ever make, and "Am I ready?" rarely has a simple yes-or-no answer. It's less about hitting one magic number and more about how your habits, plans, and life stage all line up at the same time.
 

@@ -3,7 +3,8 @@ title: "APR vs Interest Rate: Why the Difference Matters"
 date: 2026-12-17T20:06:57.859241+00:00
 draft: false
 description: "Understand how APR and interest rates differ and why lenders show both. Learn which number actually determines your loan cost."
-image: ""
+image: "/img/heroes/7841821.jpg"
+image_alt: "Loan agreement document lying on a wooden desk surface in natural light"
 categories: ["Cost Factors"]
 tags: ["mortgage rates", "closing costs"]
 author: "Mortgage Advisor Guide Editorial Team"

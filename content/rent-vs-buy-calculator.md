@@ -6,7 +6,8 @@ slug: "rent-vs-buy-calculator"
 description: "Compare the true cost of renting vs. buying a home over 5, 10, 15, or 20 years. Our calculator factors in equity, appreciation, taxes, and maintenance."
 author: "Mortgage Advisor Guide Editorial Team"
 author_slug: "editorial-team"
-image: "https://images.pexels.com/photos/27920274/pexels-photo-27920274.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+image: "/img/heroes/7641906.jpg"
+image_alt: "One person handing house keys to another person during a property transaction or rental agreement"
 ---
 
 The rent vs. buy debate comes up constantly, and for good reason, it's one of the biggest financial decisions most people will ever face. The "buying is always better" crowd points to equity and appreciation. The "renting gives you flexibility" camp points to maintenance, transaction costs, and the opportunity cost of a down payment. Both sides have valid points, which is why a real comparison requires running the actual numbers for your situation.
