@@ -40,6 +40,8 @@ You're entitled to a free copy of your credit report if you're denied, and the [
 
 ## The Six Real Reasons Applications Get Denied
 
+![A closed door on a house with a repair toolbox on the doorstep](/img/heroes/z2-why-was-my-mortgage-application-denied.jpg)
+
 Most denials trace back to a handful of issues. Not dozens. Here's where they actually cluster:
 
 **Credit score below the loan's threshold.** Different loan types have different floors. Conventional loans (backed by Fannie Mae or Freddie Mac) generally want a 620 minimum; FHA loans go down to 580 with 3.5% down. Drop below 500 and almost no federally backed program will touch you. As of July 2026, many lenders have layered additional overlays (their own stricter requirements) on top of these minimums, so even if you technically qualify for an FHA loan at 580, specific lenders may require 620 or 640.

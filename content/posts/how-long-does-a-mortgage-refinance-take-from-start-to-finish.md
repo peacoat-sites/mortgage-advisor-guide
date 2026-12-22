@@ -67,6 +67,8 @@ Respond to every lender request the same day it arrives. Underwriting conditions
 
 The second thing: don't open new credit, make large undocumented deposits, or change jobs during the process. Any of these can re-trigger underwriting review and add days. This sounds obvious, but Applying for new credit during the mortgage process, such as a furniture store credit card, can trigger underwriting review. If caught in the final credit refresh, this can add days and create complications.
 
+![A set of house keys resting on a sealed envelope beside an hourglass on a table](/img/heroes/z2-how-long-does-a-mortgage-refinance-take-from-start-to-fini.jpg)
+
 And get your paperwork ready before you apply. A solid starting checklist: last two years of federal tax returns (all pages), last two years W-2s or 1099s, last 30 days of pay stubs, last two months of all financial account statements, your current mortgage statement, and your homeowner's insurance declaration page. If you have rental properties, business ownership, or other complexity, that list gets longer. Ask your loan officer for the full list on day one so nothing surfaces later as a condition. [Freddie Mac's home buyer resources](https://myhome.freddiemac.com/) also has a solid document checklist if you want a second opinion on what to gather.
 
 ## Rate Locks and Why the Timeline Matters

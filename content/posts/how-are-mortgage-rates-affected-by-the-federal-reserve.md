@@ -49,6 +49,8 @@ The Fed does buy and sell these mortgage-backed securities as part of their broa
 
 Here's where the connection gets real. The Fed's interest rate decisions signal their view of the economy's health. When the Fed raises rates, they're usually saying "inflation is a problem, and we need to cool things down." Markets listen. Investors get nervous about inflation, and they demand higher yields on longer-term investments, including mortgage bonds. So mortgage rates rise.
 
+![A columned bank building connected by a thin thread to a small house](/img/heroes/z2-how-are-mortgage-rates-affected-by-the-federal-reserve.jpg)
+
 The timing is usually quick. Mortgage rates can shift within hours of a Fed announcement. For example, a rate of 6.1 percent on a Tuesday morning could move to 6.35 percent by Wednesday afternoon after an unexpected Fed statement hinting at future rate hikes.
 
 Mortgage rates can move in the opposite direction from Fed rates. This happens regularly. The Fed could hold rates steady, but if inflation data comes in hotter than expected, the mortgage market reprices itself upward anyway. Or the Fed could raise rates, but a recession fear might send mortgage rates down because investors flee to the safety of bonds.

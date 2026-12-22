@@ -53,6 +53,8 @@ Lender workload also matters. A file that takes five days in a slow market can s
 
 Underwriting is the part where a human being (or an automated system that a human then reviews) decides whether you're a risk worth taking. They're checking your income, your assets, your credit, the property's appraisal, the title work, and whether the whole package meets whatever loan program guidelines apply. It's not a vibe check. There are checklists, guidelines from entities like the [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/), and investor overlays on top of those.
 
+![An hourglass beside a small house and a neat stack of papers](/img/heroes/z2-how-long-does-mortgage-underwriting-take.jpg)
+
 The part most borrowers don't realize: underwriting isn't a single decision. It's often a back-and-forth. You get a conditional approval (which means "yes, but we need these 14 things first"), you gather the documents, your loan officer resubmits, the underwriter reviews again, issues maybe four more conditions, rinse, repeat. A loan that technically could close in a week can easily take three because of one small document that nobody flagged upfront. Ask your loan officer for the full list of likely conditions on day one, and check each one against your file before anything is submitted.
 
 ## The timeline, by loan type

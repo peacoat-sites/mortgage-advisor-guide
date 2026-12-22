@@ -62,6 +62,8 @@ A 30-year mortgage rate is not set by one institution. Four forces do most of th
 
 The relationship between Fed policy and mortgage rates is looser than headlines suggest. In late 2024, the Fed cut rates and mortgage rates still rose, because bond markets were pricing in stickier inflation and stronger growth. The reverse can happen too: if investors believe hikes will bring inflation under control, long-term yields can ease even as the Fed tightens.
 
+![A house at the end of a long winding path with a gentle rising and falling line of hills behind it](/img/heroes/z2-current-30-year-fixed-mortgage-rates-forecast-2026.jpg)
+
 For 2027, that means the Fed's projected path is one input, not the answer. What matters is how the bond market reads that path. Hikes that convince investors inflation is under control can leave long-term rates steadier than expected. Hikes that signal inflation is proving hard to contain can push them higher.
 
 Mortgage rates would need several things to line up to fall meaningfully: inflation moving convincingly toward the Fed's 2% target, a cooling labor market, and a stable or narrowing mortgage spread. All three at once is possible, but it requires cooperation from several moving parts.

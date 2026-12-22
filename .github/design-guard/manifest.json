@@ -2,6 +2,7 @@
  "files": {
   "data/home.json": "4e80f90f52ff84b70443b089e2414a13a5c06db8",
   "layouts/404.html": "f307e532e854247294370d3a316bd0454e3398c6",
+  "layouts/_default/_markup/render-image.html": "12abf774eb914652ddbaacf0f33e11fe9ceed966",
   "layouts/_default/_markup/render-link.html": "04d6903314e71cba3b831208b54887d667577c8a",
   "layouts/_default/about-page.html": "f5a989087bb0d90d0b42bfe20f68494a73840ece",
   "layouts/_default/author-page.html": "b115e153b86d6d11cec7059d63f05d418c3f5d81",

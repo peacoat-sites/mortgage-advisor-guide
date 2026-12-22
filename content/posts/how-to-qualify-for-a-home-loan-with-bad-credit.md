@@ -52,6 +52,8 @@ Still, scores below 580 do shut off most conventional lending options. Here's wh
 
 Most borrowers don't dig deep here because most loan officers only mention one or two options. There are actually several distinct paths.
 
+![A small house at the top of a ladder](/img/heroes/z2-how-to-qualify-for-a-home-loan-with-bad-credit.jpg)
+
 **FHA Loans** are the best-known route for borrowers with credit issues, and there's a good reason. The Federal Housing Administration backs these loans, letting lenders take on more risk than they'd accept with a conventional product. The minimum credit score for FHA is technically 500, but here's the catch nobody mentions: borrowers with scores between 500 and 579 must put down at least 10%. Hit 580 and that minimum drops to 3.5%. Most lenders also impose their own "lender overlays," meaning their internal minimum might be 580 or 620 even though FHA technically allows 500. You have to shop around.
 
 **VA Loans** have no official credit score minimum set by the Department of Veterans Affairs. The VA doesn't make the loans themselves; approved lenders do. Those lenders typically set their own minimums around 580 to 620. VA loans also come with favorable underwriting guidelines overall, and a strong residual income can offset credit weakness. If you're a veteran or active-duty service member, this is your first call.

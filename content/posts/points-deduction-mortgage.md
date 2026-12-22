@@ -53,6 +53,8 @@ Your Loan Estimate and [Closing Disclosure](/how-to-read-a-closing-disclosure-be
 
 How points are deducted depends on whether the loan is a purchase or a refinance. The two are treated very differently.
 
+![A closed folder with a pen, house keys and coins on a wooden desk](/img/heroes/z2-points-deduction-mortgage.jpg)
+
 **For a home purchase:** Points are generally deductible in full in the year you paid them if the loan is secured by your primary residence, paying points is an established practice in your area, and the points were not paid in place of amounts ordinarily listed separately on the settlement sheet. IRS Publication 936 spells out the full list of conditions.
 
 **For a refinance:** You generally cannot deduct points all at once. Instead, you spread the deduction over the life of the loan. On a 30-year refinance, you deduct 1/360th of the total points each month, or about 1/30th per year. On a 15-year refinance, you deduct 1/180th per month.

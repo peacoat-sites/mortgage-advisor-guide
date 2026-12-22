@@ -53,6 +53,8 @@ Here is how a low appraisal plays out. Suppose you buy a $400,000 home with 10% 
 
 Underwriting is a sequence, and knowing which stage your file is in explains why things take time.
 
+![A desk with a magnifying glass over a folder, a small house model and a calculator with blank keys](/img/heroes/z2-what-do-mortgage-underwriters-look-for.jpg)
+
 1. **File submission.** Your loan officer sends the complete package to underwriting: application, credit report, income documents, asset statements, appraisal, title search and more. Missing documents here cause delays before review even begins.
 2. **Initial review.** The underwriter reads the file front to back, flagging inconsistencies and missing items. A file can be marked Suspended at this point if critical information is missing.
 3. **Conditions issued.** Almost every file gets conditions, which are requests for more information. Examples include a letter explaining a bank deposit, pay stubs that are now more than 30 days old, or proof of homeowners insurance. Some conditions must be met before approval, and others only before closing.
