@@ -84,8 +84,6 @@ For borrowers who want to go deeper, there are good guides to mortgage contracts
 
 ---
 
----
-
 ## Sources
 
 - [HUD-approved housing counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor)

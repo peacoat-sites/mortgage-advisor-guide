@@ -81,8 +81,6 @@ If you want to go deeper on the financial modeling side before you start shoppin
 
 ---
 
----
-
 ## Sources
 
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/)

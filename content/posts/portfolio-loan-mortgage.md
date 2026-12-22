@@ -93,8 +93,6 @@ Portfolio loans work best for borrowers rejected by the conventional market desp
 
 ---
 
----
-
 ## Sources
 
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/)

@@ -109,6 +109,8 @@ Save time comparing lenders by building your own tracking sheet: [home-buying ch
 
 ---
 
+The fee on your Loan Estimate is a starting point for a conversation, not a final number. Most borrowers treat it as the latter, which is exactly what lenders are counting on.
+
 ## Sources
 
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/): Reports and consumer data on mortgage cost components, including origination charges.
@@ -116,7 +118,3 @@ Save time comparing lenders by building your own tracking sheet: [home-buying ch
 - HUD.gov: [HUD-approved Housing Counseling Agencies](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor), offering free Loan Estimate review services.
 - Freddie Mac Primary Mortgage Market Survey: Weekly rate and fee benchmarking data, cited for typical origination cost ranges.
 - National Association of Mortgage Brokers (NAMB): Compensation structure guidelines and broker fee disclosure requirements.
-
----
-
-The fee on your Loan Estimate is a starting point for a conversation, not a final number. Most borrowers treat it as the latter, which is exactly what lenders are counting on.

@@ -96,6 +96,8 @@ One more thing that surprises people: if you're married, both spouses typically 
 
 ---
 
+The deed in lieu process has real costs: to your credit, potentially to your taxes, and to your sense of stability. But for borrowers in genuine hardship with no realistic path to keeping the home, it can be a controlled, dignified exit from an impossible situation. That matters more than most people give it credit for.
+
 ## Sources
 
 - [Consumer Financial Protection Bureau (CFPB), Owning a Home resource center](https://www.consumerfinance.gov/owning-a-home/): Official guidance on alternatives to foreclosure, including deeds in lieu and short sales.
@@ -103,7 +105,3 @@ One more thing that surprises people: if you're married, both spouses typically 
 - [Fannie Mae Servicing Guide](https://servicing-guide.fanniemae.com/): Fannie Mae's servicing requirements for conforming loans.
 - [IRS Publication 4681](https://www.irs.gov/pub/ebook/p4681.epub): Canceled debts, foreclosures, repossessions, and abandonments.
 - [HUD: FHA Loss Mitigation](https://www.hud.gov/helping-americans/fha-loss-mitigation): HUD page on FHA loss mitigation, including deed-in-lieu of foreclosure.
-
----
-
-The deed in lieu process has real costs: to your credit, potentially to your taxes, and to your sense of stability. But for borrowers in genuine hardship with no realistic path to keeping the home, it can be a controlled, dignified exit from an impossible situation. That matters more than most people give it credit for.

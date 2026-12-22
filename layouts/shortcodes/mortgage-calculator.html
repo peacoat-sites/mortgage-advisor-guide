@@ -110,7 +110,6 @@
     var rows='';[[15,R15],[30,R30]].forEach(function(t){var a=amortize(P,t[1]/100/12,t[0]*12,0);rows+='<tr><td>'+t[0]+' years</td><td>'+t[1]+'%</td><td>'+fmt(a.payment)+'</td><td>'+fmt(a.interest)+'</td></tr>';});
     $('ac-cmp').innerHTML=rows;
     $('ac-int').textContent=fmt(xt.interest);
-    $('ac-tot').textContent=fmt(P+xt.interest);
     $('ac-payoff').textContent='paid off '+payoffDate(xt.months)+' · '+fmtTime(xt.months);
     var sv=$('ac-savings');
     if(ex>0 && isFinite(xt.months)){

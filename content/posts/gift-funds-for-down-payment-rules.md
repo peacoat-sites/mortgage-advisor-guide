@@ -120,8 +120,6 @@ This is mortgage fraud territory. If an underwriter finds evidence that a gift i
 
 ---
 
----
-
 ## Sources
 
 - [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/)

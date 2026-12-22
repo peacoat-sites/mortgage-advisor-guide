@@ -84,8 +84,6 @@ If you're planning to buy or refinance within two years of a forbearance, pull y
 
 ---
 
----
-
 ## Sources
 
 - [their documentation](https://myhome.freddiemac.com/)

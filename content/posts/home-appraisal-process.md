@@ -65,7 +65,7 @@ Now flip it:
 
 **Scenario:** Same situation, but the buyer is in a market where prices jumped fast over the past eight months and the recent sales haven't caught up yet. → Appraiser can only use closed sales, not active listings or pending contracts. → Appraised value comes in at $329,000 on a $347,000 contract. → Buyer has a $18,000 gap to negotiate.
 
-That second scenario is called a "[low appraisal](/low-appraisal-mortgage-options/)," and it's more common in fast-moving markets than most buyers expect.
+That second scenario is called a "[low appraisal](/)," and it's more common in fast-moving markets than most buyers expect.
 
 ## What a Low Appraisal Actually Means for You
 

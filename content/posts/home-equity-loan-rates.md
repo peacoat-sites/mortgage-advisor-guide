@@ -123,8 +123,6 @@ A home equity loan can be useful when the rate is fair, the terms are understood
 
 ---
 
----
-
 ## Sources & References
 
 - [CFPB, What is a home equity loan?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-loan-en-106/), Explains home equity loan structure, risks, and key terms

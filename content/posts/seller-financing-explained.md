@@ -74,8 +74,6 @@ If any of this sounds complex, consider picking up a resource like [*The Complet
 
 ---
 
----
-
 ## Sources
 
 - [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/)

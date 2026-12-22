@@ -88,8 +88,6 @@ For general reading on this process, a solid home-buying reference like [The Com
 
 ---
 
----
-
 ## Sources
 
 - [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/)

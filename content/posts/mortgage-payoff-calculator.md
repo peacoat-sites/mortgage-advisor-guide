@@ -95,8 +95,6 @@ A prepayment penalty is a fee the lender charges if you pay off your loan (or a 
 
 ---
 
----
-
 ## Sources
 
 - [Freddie Mac's home buyer resources](https://myhome.freddiemac.com/)

@@ -103,8 +103,6 @@ A cash-out refinance can be a smart financial move, or it can quietly cost you y
 
 ---
 
----
-
 ## Sources
 
 - [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/)

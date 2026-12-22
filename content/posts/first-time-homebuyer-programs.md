@@ -133,8 +133,6 @@ First-time buyer programs are real money, but they're not automatic. The buyers 
 
 ---
 
----
-
 ## Sources & References
 
 - [HUD, Buying a Home](https://www.hud.gov/topics/buying_a_home), Federal overview of homebuyer assistance programs and resources

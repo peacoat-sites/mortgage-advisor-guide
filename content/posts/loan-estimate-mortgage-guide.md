@@ -80,6 +80,8 @@ Balloon payments and adjustable-rate terms. Page one of the Loan Estimate has a 
 
 The loan type itself. Conventional, FHA, VA, USDA: they're all listed on page one, and they carry different insurance costs, qualification rules, and long-term implications. FHA loans have mortgage insurance for the life of the loan in most cases, which matters a lot if you plan to stay long-term. That detail won't save you if you're not looking for it.
 
+The Loan Estimate isn't perfect documentation of what you'll pay, and I won't pretend it is. Prepaids shift, closing dates move, insurance quotes change. But it's the best standardized tool buyers have, and most people don't use it. Get two of them. Read page two. Check the lock expiration. That's honestly 80% of what separates the buyers who felt good about their closing from the ones who didn't.
+
 ## Sources
 
 - [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/): Official explainer on the Loan Estimate form, fee categories, and borrower rights under TRID (TILA-RESPA Integrated Disclosure rules)
@@ -89,7 +91,5 @@ The loan type itself. Conventional, FHA, VA, USDA: they're all listed on page on
 - CFPB Closing Disclosure explainer: How to compare your final Closing Disclosure against the original Loan Estimate
 
 ---
-
-The Loan Estimate isn't perfect documentation of what you'll pay, and I won't pretend it is. Prepaids shift, closing dates move, insurance quotes change. But it's the best standardized tool buyers have, and most people don't use it. Get two of them. Read page two. Check the lock expiration. That's honestly 80% of what separates the buyers who felt good about their closing from the ones who didn't.
 
 *Photo: [Jakub Zerdzicki](https://www.pexels.com/@jakubzerdzicki) via Pexels*

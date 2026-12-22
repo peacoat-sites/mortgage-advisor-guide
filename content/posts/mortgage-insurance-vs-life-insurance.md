@@ -60,16 +60,6 @@ MPI can also work as a narrow supplement. If you already have solid term coverag
 
 ## How to Compare Your Options Side by Side
 
-| Feature | Mortgage Protection Insurance | Term Life Insurance |
-|---|---|---|
-| Death benefit recipient | Lender | Your designated beneficiary |
-| Benefit amount over time | Decreases as loan pays down | Stays level for the full term |
-| Premium over time | Usually stays flat | Locked in at purchase |
-| Medical underwriting | Often simplified/guaranteed | Usually required |
-| Flexibility of payout | None, goes to mortgage only | Full flexibility |
-| Portability if you move | Typically tied to that loan | Follows you anywhere |
-| Coverage beyond the mortgage | No | Yes |
-
 Before you sign anything, run through this comparison for your situation:
 
 | Feature | Mortgage Protection Insurance | Term Life Insurance |
@@ -97,8 +87,6 @@ If you want to do your own homework, a solid home-buying guide or financial plan
 ---
 
 The real story: mortgage protection insurance is a product designed to be sold at closing, when you're exhausted, trusting, and not inclined to compare. That doesn't make it fraudulent. It just means you deserve to know exactly what you're buying before signing. A good term life policy bought independently, from a carrier you researched on your own time, is almost always worth exploring first.
-
----
 
 ---
 

@@ -48,13 +48,6 @@ Cash matters more than people expect. Your down payment is only part of it. You'
 
 ## Understand the Loan Types Actually Available to You
 
-| Loan Type | Min. Down Payment | Credit Score Min. | Mortgage Insurance | Best For |
-|---|---|---|---|---|
-| Conventional (Fannie/Freddie) | 3% | 620 | Required below 20% down; cancellable | Strong credit borrowers |
-| FHA | 3.5% (580+ score) | 580 | Required for life of loan (if <10% down) | Lower credit or limited down payment |
-| VA | 0% | No official minimum (lenders vary) | None | Eligible veterans and service members |
-| USDA | 0% | 640 recommended | Annual fee required | Rural/suburban areas, income limits apply |
-
 The loan type you choose has a bigger long-term impact than most first-timers realize. Here's a practical breakdown of the main options:
 
 | Loan Type | Min. Down Payment | Credit Score Min. | Mortgage Insurance | Best For |

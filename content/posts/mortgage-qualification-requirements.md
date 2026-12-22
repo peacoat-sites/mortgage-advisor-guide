@@ -86,14 +86,6 @@ The fix, in most cases, is [paying down debt before applying](/home-affordabilit
 
 Not all mortgages are created equal, and the requirements shift significantly depending on which product you're applying for.
 
-| Loan Type | Min. Credit Score | Min. Down Payment | DTI Limit | Mortgage Insurance |
-|---|---|---|---|---|
-| Conventional (standard) | 620 | 3% | ~43-50% | Required if < 20% down (PMI) |
-| FHA | 580 (3.5% down) / 500 (10% down) | 3.5% | ~43-57% | Required for life of loan (if < 10% down) |
-| VA | No official minimum (lenders ~620) | 0% | No hard cap (~41% guideline) | None (funding fee applies) |
-| USDA | 640 (most lenders) | 0% | ~41% | Yes (upfront and annual fee) |
-| Jumbo | 700-720+ | 10-20%+ | ~43% | Varies by lender |
-
 FHA loans carry mortgage insurance premium (MIP) for the life of the loan if you put down less than 10%. That's different from conventional PMI, which falls off automatically once you reach 20% equity under federal law. Over a 30-year loan, that difference in how long you pay insurance can cost you tens of thousands of dollars. Borrowers sometimes choose FHA loans for easier qualification without realizing they'll pay insurance for the life of the loan.
 
 VA loans are the best deal available for eligible veterans and service members. Zero down, no PMI, and competitive rates. The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) regularly publishes data on loan performance and conforming loan limits, which affect how VA and conventional loan limits are set each year. If you're eligible and not using a VA loan, it's worth asking why.

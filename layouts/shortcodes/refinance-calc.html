@@ -64,18 +64,20 @@ function calc(){
   var newRate=parseFloat(document.getElementById('rf-new-rate').value)||0;
   var newTerm=parseInt(document.getElementById('rf-new-term').value)||30;
   var costs=parseFloat(document.getElementById('rf-costs').value)||0;
-  var stay=parseFloat(document.getElementById('rf-stay').value)||0;
+  var stayRaw=parseFloat(document.getElementById('rf-stay').value), stay=isNaN(stayRaw)?Infinity:stayRaw;
   if(!bal||!oldRate||!oldTerm||!newRate){document.getElementById('rf-results').style.display='none';return;}
   var oldPmt=pmt(bal,oldRate,oldTerm);
   var newPmt=pmt(bal,newRate,newTerm);
   var savings=oldPmt-newPmt;
   if(savings<=0){
-    document.getElementById('rf-savings').textContent='$0';
+    var life=(oldPmt*oldTerm*12)-(newPmt*newTerm*12)-costs, el=document.getElementById('rf-int-saved');
+    document.getElementById('rf-savings').textContent=fmt(savings)+'/mo';
     document.getElementById('rf-breakeven').textContent='N/A';
-    document.getElementById('rf-int-saved').textContent='$0';
+    el.textContent=fmt(Math.abs(life));
+    if(el.previousElementSibling) el.previousElementSibling.textContent=life<0?'Extra interest and costs':'Total interest saved';
     var v=document.getElementById('rf-verdict');
-    v.textContent='Your new rate does not lower your payment. Refinancing would increase your monthly cost.';
-    v.className='calc-callout warn';
+    v.textContent=life>0?'Your payment rises by '+fmt(-savings)+' a month, but if you keep the loan to the end you pay about '+fmt(life)+' less in interest after costs, because the new loan is shorter. It works only if the higher payment fits your budget.':'Your payment rises and you would also pay more in total. This refinance does not help on these numbers.';
+    v.className='calc-callout '+(life>0?'good':'warn');
     document.getElementById('rf-results').style.display='block';
     return;
   }

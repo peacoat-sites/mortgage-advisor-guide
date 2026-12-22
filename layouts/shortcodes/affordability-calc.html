@@ -65,14 +65,15 @@
 (function(){
 function fmt(n){return n<0?'-$'+Math.round(-n).toLocaleString():'$'+Math.round(n).toLocaleString()}
 function fmtPct(n){return n.toFixed(1)+'%'}
+function num(id,d){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?d:Math.max(0,v);}
 function calc(){
   var income=parseFloat(document.getElementById('ac-income').value)||0;
   var debts=parseFloat(document.getElementById('ac-debts').value)||0;
   var down=parseFloat(document.getElementById('ac-down').value)||0;
-  var rate=parseFloat(document.getElementById('ac-rate').value)||7;
+  var rate=num('ac-rate',7);
   var term=parseInt(document.getElementById('ac-term').value)||30;
-  var taxRate=parseFloat(document.getElementById('ac-tax').value)||1.2;
-  var ins=parseFloat(document.getElementById('ac-ins').value)||1200;
+  var taxRate=num('ac-tax',1.2);
+  var ins=num('ac-ins',1200);
   var pmi=document.getElementById('ac-pmi').checked;
   if(!income){document.getElementById('ac-results').style.display='none';return;}
 

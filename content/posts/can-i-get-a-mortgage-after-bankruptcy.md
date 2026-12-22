@@ -92,6 +92,10 @@ I don't have great data on how often this pathway gets used nationally. But the 
 
 <div class="stat-chart"><div class="sc-title">Minimum waiting period (years) by loan type after Chapter 7</div><div class="sc-row"><span class="sc-label">FHA</span><span class="sc-track"><span class="sc-bar" style="width:40%"></span></span><span class="sc-val">2 years</span></div><div class="sc-row"><span class="sc-label">VA</span><span class="sc-track"><span class="sc-bar" style="width:40%"></span></span><span class="sc-val">2 years</span></div><div class="sc-row"><span class="sc-label">USDA</span><span class="sc-track"><span class="sc-bar" style="width:60%"></span></span><span class="sc-val">3 years</span></div><div class="sc-row"><span class="sc-label">Conventional (Fannie)</span><span class="sc-track"><span class="sc-bar" style="width:80%"></span></span><span class="sc-val">4 years</span></div><div class="sc-row"><span class="sc-label">Jumbo</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">5 years</span></div><div class="sc-src">Source: FHA, VA, USDA, Fannie Mae guidelines (2026)</div></div>
 
+The path back to homeownership after bankruptcy is longer and requires more documentation than a standard application, but it's not the dead end people assume it is. If you're in the middle of waiting, use that time strategically. If you're just coming out of discharge and don't know where to start, find a HUD-approved counselor before you find a loan officer. Sequence matters. And if a loan officer tells you that you just need to wait longer without explaining *exactly* why, ask them to show you which guideline says that.
+
+Borrowers in situations like Diane's, if given accurate guidance, could potentially buy a home a full year earlier. That's a year of building equity she didn't get. Don't let that be you.
+
 ## Sources
 
 - [HUD Housing Counselor Locator](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Free HUD-approved counseling resources for homebuyers, including post-bankruptcy situations.
@@ -101,9 +105,5 @@ I don't have great data on how often this pathway gets used nationally. But the 
 - [VA Lenders Handbook, Chapter 4](https://www.benefits.va.gov/warms/pam26_7.asp): VA loan guidelines on bankruptcy, including Chapter 13 during-repayment provisions.
 
 ---
-
-The path back to homeownership after bankruptcy is longer and requires more documentation than a standard application, but it's not the dead end people assume it is. If you're in the middle of waiting, use that time strategically. If you're just coming out of discharge and don't know where to start, find a HUD-approved counselor before you find a loan officer. Sequence matters. And if a loan officer tells you that you just need to wait longer without explaining *exactly* why, ask them to show you which guideline says that.
-
-Borrowers in situations like Diane's, if given accurate guidance, could potentially buy a home a full year earlier. That's a year of building equity she didn't get. Don't let that be you.
 
 *Photo: [AI25.Studio  AI GENERATIVE](https://www.pexels.com/@ai25studio) via Pexels*

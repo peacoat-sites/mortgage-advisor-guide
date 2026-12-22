@@ -110,8 +110,6 @@ Get an amortization calculator and model out what that higher rate actually cost
 
 ---
 
----
-
 ## Sources & References
 
 - [HUD, FHA Loan Requirements](https://www.hud.gov/buying/loans), Official FHA loan eligibility and credit score minimums

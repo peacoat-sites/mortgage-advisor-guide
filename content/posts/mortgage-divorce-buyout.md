@@ -86,13 +86,11 @@ Offset with other assets. Instead of cash from the home equity, the departing sp
 
 For example, if spouses agree to offset one person's equity share against the other's 401(k), they need to account for the fact that a 401(k) dollar isn't worth the same as a home equity dollar after taxes. A [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) can help you think through the housing side, and a financial planner can model the asset offset math.
 
+If you're working through the financial side of this, a home-buying or financial planning workbook can help you organize the numbers before you sit down with a lender or attorney. (Amazon affiliate links may apply.) The situation is hard, and anyone who tells you it's straightforward hasn't done it. But it's survivable, and knowing the mechanics puts you in a much stronger position than walking in blind.
+
 ## Sources
 
 - [Consumer Financial Protection Bureau (CFPB) - Owning a Home](https://www.consumerfinance.gov/owning-a-home/): Plain-language guides on refinancing, mortgage basics, and homeowner rights
 - [HUD Housing Counselors](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): Free or low-cost counseling for homeowners navigating major financial transitions including divorce
 - [Fannie Mae Selling Guide](https://selling-guide.fanniemae.com/): Fannie Mae underwriting and eligibility requirements for conventional loans, including debt-to-income standards.
 - [Cornell Law School Legal Information Institute](https://www.law.cornell.edu/): Free online legal resource with U.S. law and legal reference materials.
-
----
-
-If you're working through the financial side of this, a home-buying or financial planning workbook can help you organize the numbers before you sit down with a lender or attorney. (Amazon affiliate links may apply.) The situation is hard, and anyone who tells you it's straightforward hasn't done it. But it's survivable, and knowing the mechanics puts you in a much stronger position than walking in blind.

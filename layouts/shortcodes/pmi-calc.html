@@ -17,7 +17,7 @@
 </div>
 <div id="pm-dates" class="pmi-dates"></div>
 <div id="pm-save" class="pmi-callout" hidden></div>
-<p class="pmi-note">At 20% equity you can <strong>request</strong> PMI removal. At 22% equity (78% LTV) your lender must cancel it automatically under the Homeowners Protection Act. PMI rates vary 0.2–2% annually, check your loan documents for your exact rate. FHA MIP rules differ from conventional PMI.</p>
+<p class="pmi-note">Assumes a 30-year fixed loan. Under the Homeowners Protection Act you can <strong>request</strong> removal once the balance is scheduled to reach 80% of the home's <strong>original</strong> value, and the lender must cancel at 78%. Counting a higher current value usually needs an appraisal and the servicer's approval. PMI rates vary, so check your loan documents for yours. FHA MIP rules differ from conventional PMI.</p>
 </div>
 </div>
 <style>
@@ -48,10 +48,10 @@
   var $=function(id){return document.getElementById(id);};
   var fmt=function(n){return '$'+Math.round(n).toLocaleString();};
   var fmtPct=function(n){return n.toFixed(1)+'%';};
-  function monthsTo80(bal,rate,extraPay){
+  function monthsTo80(bal,rate,extraPay,orig){
     var r=rate/100/12,mo=0;
     if(r<=0)return Infinity;
-    var pmt=bal*r/(1-Math.pow(1+r,-360));
+    var pmt=orig*r/(1-Math.pow(1+r,-360));
     var target=$('pm-val')?parseFloat($('pm-val').value)*0.80:0;
     var b=bal,pay=pmt+(extraPay||0),maxIter=600;
     while(b>target&&mo<maxIter){var i=b*r;var pr=pay-i;if(pr<=0)return Infinity;if(pr>b)pr=b;b-=pr;mo++;}
@@ -72,8 +72,8 @@
     $('pm-ltv').style.color=ltv>80?'#dc2626':'#16a34a';
     $('pm-need').textContent=bal>target80?fmt(target80):fmt(bal)+' (at 80% now)';
     $('pm-pmi').textContent=fmt(monthlyPmi)+'/mo';
-    var moStd=monthsTo80(bal,rate,0);
-    var moXtr=monthsTo80(bal,rate,extra);
+    var moStd=monthsTo80(bal,rate,0,Math.max(loan,bal));
+    var moXtr=monthsTo80(bal,rate,extra,Math.max(loan,bal));
     var dates=$('pm-dates');
     if(ltv<=80){
       dates.innerHTML='<div class="pmi-date-card"><h4>Current Status</h4><p style="color:#16a34a">Already below 80% LTV</p><small>You can request PMI removal from your lender now.</small></div>';

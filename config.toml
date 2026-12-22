@@ -44,9 +44,6 @@ logo_text_1 = "Mortgage"
   hero_color_2 = "#4c1d95"
   hero_color_3 = "#6d28d9"
   hero_color_4 = "#0f172a"
-  monthly_readers = 81000
-  research_hours  = 640
-  satisfaction    = 97
   trust_extra     = "Sources linked in every guide"
   impact_verification = ""
   impact_tracking_id  = "" 
@@ -54,7 +51,6 @@ logo_text_1 = "Mortgage"
   persona_name       = "Greg Callahan"
   persona_title      = "Mortgage & Home Finance Editor"
   persona_bio        = "Greg is a finance researcher who has spent years analyzing mortgage products, lender requirements, and homebuying strategies. He writes practical guides to help first-time buyers and refinancers understand their options before signing anything."
-  persona_initials   = "GC"
   disclaimer         = "This content is for general informational purposes only and does not constitute financial or lending advice. Loan terms vary by lender and borrower profile. Always consult a licensed mortgage professional before making borrowing decisions."
 
 [taxonomies]

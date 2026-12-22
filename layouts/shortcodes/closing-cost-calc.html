@@ -6,22 +6,22 @@
   <label>Purchase price ($)<input id="cc-price" type="number" value="400000" min="0" step="5000" inputmode="numeric"></label>
   <label>Down payment ($)<input id="cc-down" type="number" value="80000" min="0" step="1000" inputmode="numeric"></label>
   <label>State<select id="cc-state">
-    <option value="0.001">Alabama</option><option value="0">Alaska</option><option value="0.002">Arizona</option>
-    <option value="0.0033">Arkansas</option><option value="0.0011">California</option><option value="0.001">Colorado</option>
-    <option value="0.0075">Connecticut</option><option value="0.02">Delaware</option><option value="0.007">Florida</option>
+    <option value="0.001">Alabama</option><option value="0">Alaska</option><option value="0">Arizona</option>
+    <option value="0.0033">Arkansas</option><option value="0.0011">California</option><option value="0.0001">Colorado</option>
+    <option value="0.01">Connecticut</option><option value="0.02">Delaware</option><option value="0.007">Florida</option>
     <option value="0.001">Georgia</option><option value="0.001">Hawaii</option><option value="0">Idaho</option>
     <option value="0.001">Illinois</option><option value="0">Indiana</option><option value="0.0016">Iowa</option>
-    <option value="0.00265">Kansas</option><option value="0.001">Kentucky</option><option value="0.0018">Louisiana</option>
+    <option value="0">Kansas</option><option value="0.001">Kentucky</option><option value="0">Louisiana</option>
     <option value="0.0044">Maine</option><option value="0.005">Maryland</option><option value="0.00456">Massachusetts</option>
     <option value="0.0086">Michigan</option><option value="0.0033">Minnesota</option><option value="0">Mississippi</option>
     <option value="0">Missouri</option><option value="0">Montana</option><option value="0.00225">Nebraska</option>
-    <option value="0.00195">Nevada</option><option value="0.015">New Hampshire</option><option value="0.01">New Jersey</option>
+    <option value="0.0039">Nevada</option><option value="0.0075">New Hampshire</option><option value="0.01">New Jersey</option>
     <option value="0">New Mexico</option><option value="0.004">New York</option><option value="0.002">North Carolina</option>
-    <option value="0">North Dakota</option><option value="0.001">Ohio</option><option value="0.0075">Oklahoma</option>
-    <option value="0">Oregon</option><option value="0.01">Pennsylvania</option><option value="0.00046">Rhode Island</option>
-    <option value="0.004">South Carolina</option><option value="0">South Dakota</option><option value="0.0037">Tennessee</option>
+    <option value="0">North Dakota</option><option value="0.004">Ohio</option><option value="0.0015">Oklahoma</option>
+    <option value="0">Oregon</option><option value="0.01">Pennsylvania</option><option value="0.0075">Rhode Island</option>
+    <option value="0.0037">South Carolina</option><option value="0.001">South Dakota</option><option value="0.0037">Tennessee</option>
     <option value="0">Texas</option><option value="0">Utah</option><option value="0.0125">Vermont</option>
-    <option value="0.0025">Virginia</option><option value="0.0128">Washington</option><option value="0.011">West Virginia</option>
+    <option value="0.0025">Virginia</option><option value="wa">Washington</option><option value="0.0033">West Virginia</option>
     <option value="0.003">Wisconsin</option><option value="0">Wyoming</option><option value="0.011">Washington DC</option>
   </select></label>
   <label>Loan type<select id="cc-type">
@@ -65,7 +65,9 @@
   function calc(){
     var price=parseFloat($('cc-price').value)||0;
     var down=parseFloat($('cc-down').value)||0;
-    var taxRate=parseFloat($('cc-state').value)||0;
+    var st=$('cc-state').value, taxRate=parseFloat(st)||0;
+    var transfer=st==='wa'?Math.min(price,525000)*0.011+Math.max(0,Math.min(price,1525000)-525000)*0.0128+Math.max(0,Math.min(price,3025000)-1525000)*0.0275+Math.max(0,price-3025000)*0.03:price*taxRate;
+    var vaRate=down/price>=0.1?0.0125:down/price>=0.05?0.015:0.0215;
     var ltype=$('cc-type').value;
     var loan=Math.max(0,price-down);
     if(!price){return;}
@@ -77,9 +79,9 @@
       {label:'Title insurance, owner policy (optional)', amt: price*0.003},
       {label:'Escrow / settlement fee', amt: 950},
       {label:'Recording fees', amt: 225},
-      {label:'Transfer taxes', amt: price*taxRate},
+      {label:'Transfer taxes (often paid by the seller)', amt: transfer},
       {label:'FHA upfront mortgage insurance premium', amt: ltype==='fha'?loan*0.0175:0},
-      {label:'VA funding fee (first use, estimate)', amt: ltype==='va'?loan*0.02:0},
+      {label:'VA funding fee (first use, '+(vaRate*100)+'%)', amt: ltype==='va'?loan*vaRate:0},
       {label:'Prepaid interest (14 days, est. 7%)', amt: isCash?0:loan*0.07/365*14},
       {label:'Property tax reserve (3 months)', amt: price*0.012/4},
       {label:'Homeowner insurance (14 months)', amt: price*0.006/12*14},

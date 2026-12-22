@@ -120,8 +120,6 @@ The mortgage process can feel rigged. But understanding what lenders actually ne
 
 ---
 
----
-
 ## Sources & References
 
 - [CFPB, Ability-to-Repay and Qualified Mortgage Rule](https://www.consumerfinance.gov/rules-policy/regulations/1026/43/), explains ATR legal requirements from Dodd-Frank

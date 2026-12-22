@@ -107,8 +107,6 @@ The frustrating truth is that student loans and mortgages are both complicated s
 
 ---
 
----
-
 ## Sources & References
 
 - [CFPB, Debt-to-income ratio guide](https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/), Explains DTI calculation and typical lender thresholds

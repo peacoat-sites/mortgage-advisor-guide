@@ -35,6 +35,9 @@
               <option value="15">15 years</option>
             </select>
           </label>
+          <label class="calc-label">Homeowners Insurance ($/yr)
+            <input class="calc-input" id="rvb-hins" type="number" min="0" value="1200">
+          </label>
           <label class="calc-label">Property Tax Rate (%/yr)
             <input class="calc-input" id="rvb-tax" type="number" min="0" step="0.01" value="1.2">
           </label>
@@ -86,18 +89,20 @@
 <script>
 (function(){
 function fmt(n){return n<0?'-$'+Math.round(-n).toLocaleString():'$'+Math.round(n).toLocaleString()}
+function num(id,d){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?d:Math.max(0,v);}
 function calc(){
   var rent=parseFloat(document.getElementById('rvb-rent').value)||0;
-  var rentInc=parseFloat(document.getElementById('rvb-rent-inc').value)||3;
-  var rins=parseFloat(document.getElementById('rvb-rins').value)||15;
+  var rentInc=num('rvb-rent-inc',3);
+  var rins=num('rvb-rins',15);
   var price=parseFloat(document.getElementById('rvb-price').value)||0;
   var down=parseFloat(document.getElementById('rvb-down').value)||0;
-  var mrate=parseFloat(document.getElementById('rvb-mrate').value)||7;
+  var mrate=num('rvb-mrate',7);
   var term=parseInt(document.getElementById('rvb-term').value)||30;
-  var taxRate=parseFloat(document.getElementById('rvb-tax').value)||1.2;
+  var taxRate=num('rvb-tax',1.2);
+  var hins=num('rvb-hins',1200);
   var hoa=parseFloat(document.getElementById('rvb-hoa').value)||0;
-  var maint=parseFloat(document.getElementById('rvb-maint').value)||1;
-  var appr=parseFloat(document.getElementById('rvb-appr').value)||3.5;
+  var maint=num('rvb-maint',1);
+  var appr=(function(){var a=parseFloat(document.getElementById('rvb-appr').value);return isNaN(a)?3.5:a;})();
   var N=parseInt(document.getElementById('rvb-years').value)||10;
   if(!rent||!price){document.getElementById('rvb-results').style.display='none';return;}
 
@@ -110,13 +115,14 @@ function calc(){
   }
 
   // Buy
-  var loanAmt=price-down;
+  var loanAmt=Math.max(0,price-down);
   var r=mrate/12/100;
   var n=term*12;
   var piPmt=r>0?loanAmt*r/(1-Math.pow(1+r,-n)):loanAmt/n;
-  var totalMortgage=piPmt*12*N;
+  var totalMortgage=piPmt*Math.min(12*N,n);
   var totalTax=price*taxRate/100*N;
   var totalMaint=price*maint/100*N;
+  var totalIns=hins*N;
   var totalHoa=hoa*12*N;
   var closingBuy=price*0.035;
   var homeValEnd=price*Math.pow(1+appr/100,N);
@@ -124,11 +130,11 @@ function calc(){
 
   // Remaining balance after N years
   var paymentsLeft=n-N*12;
-  var remBal=paymentsLeft>0?piPmt*(1-Math.pow(1+r,-paymentsLeft))/r:0;
+  var remBal=paymentsLeft>0?(r>0?piPmt*(1-Math.pow(1+r,-paymentsLeft))/r:piPmt*paymentsLeft):0;
   if(N*12>=n) remBal=0;
   var equity=homeValEnd-remBal;
 
-  var totalBuyGross=down+totalMortgage+totalTax+totalMaint+totalHoa+closingBuy+closingSell;
+  var totalBuyGross=down+totalMortgage+totalTax+totalIns+totalMaint+totalHoa+closingBuy+closingSell;
   var netBuy=totalBuyGross-equity;
 
   document.getElementById('rvb-rent-total').textContent=fmt(totalRent);

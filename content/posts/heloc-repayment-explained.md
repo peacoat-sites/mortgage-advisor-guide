@@ -91,8 +91,6 @@ For a detailed walkthrough of how to read and compare loan products before you s
 
 ---
 
----
-
 ## Sources
 
 - [Freddie Mac's home buyer resources](https://myhome.freddiemac.com/)

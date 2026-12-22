@@ -20,13 +20,13 @@ faqs:
  - q: "What causes a refinance to take longer than expected?"
    a: "The most common culprits are: a slow or complex appraisal, underwriting conditions that require multiple rounds of documentation, a borrower who takes several days to respond to requests, and lender volume backlogs. Changing jobs, opening new credit, or making large unusual bank deposits mid-process can also add significant time."
  - q: "Does the three-day right of rescission apply to all refinances?"
-   a: "No. It applies only to refinances of your primary residence. If you're refinancing a rental property or a second home, there's no rescission period and the lender can fund at closing. For primary residences, federal law requires lenders to wait three full business days after you sign before disbursing funds."
+   a: "No. It applies only to your primary residence, so a rental property or second home has no rescission period. It also doesn't apply when you refinance with the same lender and take no new cash; if you do borrow more, it covers only the new amount. For primary residences, federal law requires lenders to wait three full business days after you sign before disbursing funds."
  - q: "What happens if my rate lock expires before the loan closes?"
    a: "You'll have two options: pay a lock extension fee (typically 0.125% to 0.25% of the loan amount per extension period) or let the rate float to whatever the current market rate is. Neither is good if you were counting on a specific rate. Ask your lender before you close who bears the cost if their timeline causes the lock to expire. Some lenders absorb that cost; many don't."
 lastmod: 2026-12-14T16:00:00Z
 ---
 
-**Funding on a primary residence refinance typically happens about four days after signing, because federal law gives borrowers a three-business-day right of rescission before the lender can disburse.** Cash-out proceeds are released only after that window ends, and the old loan is paid off within a few days after that. The rescission period does not apply to investment properties or vacation homes.
+**Funding on a primary residence refinance typically happens about four days after signing, because federal law gives borrowers a three-business-day right of rescission before the lender can disburse.** Cash-out proceeds are released only after that window ends, and the old loan is paid off within a few days after that. The rescission period does not apply to investment properties, vacation homes, or a [refinance with your current lender that adds no new money](https://www.consumerfinance.gov/rules-policy/regulations/1026/23/).
 
 ## The Stages, and Where Time Actually Gets Lost
 

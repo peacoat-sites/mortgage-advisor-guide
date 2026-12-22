@@ -115,8 +115,6 @@ The break-even calculation isn't the whole decision, but it's the foundation. Do
 
 ---
 
----
-
 ## Sources
 
 - [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/)

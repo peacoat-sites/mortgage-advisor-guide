@@ -85,8 +85,6 @@ A land contract isn't a destination. At least, it shouldn't be. The goal is to g
 
 ---
 
----
-
 ## Sources
 
 - [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/owning-a-home/)

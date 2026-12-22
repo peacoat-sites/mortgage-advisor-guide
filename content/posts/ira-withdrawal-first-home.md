@@ -87,8 +87,6 @@ For most people, yes. Roth contributions come out tax-free and penalty-free with
 
 ---
 
----
-
 ## Sources
 
 - [Freddie Mac's homebuyer resources](https://myhome.freddiemac.com/)

@@ -107,8 +107,6 @@ And get quotes from multiple lenders on each product before you decide. Sometime
 
 ---
 
----
-
 ## Sources
 
 - [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/owning-a-home/)

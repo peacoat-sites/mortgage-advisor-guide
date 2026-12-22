@@ -69,8 +69,6 @@ If a reverse mortgage is on your radar, the most useful thing you can do right n
 
 ---
 
----
-
 ## Sources
 
 - [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/)

@@ -92,8 +92,6 @@ If you're selling a home with an assumable low-rate government loan, mention it 
 
 ---
 
----
-
 ## Sources
 
 - [Consumer Financial Protection Bureau's buying resources](https://www.consumerfinance.gov/owning-a-home/)
