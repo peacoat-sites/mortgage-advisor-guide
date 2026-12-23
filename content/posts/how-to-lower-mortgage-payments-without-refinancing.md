@@ -44,7 +44,7 @@ Also look for an [escrow shortage](/escrow-shortage-explained/). If your service
 
 Your tax bill is your local assessed value times the local rate. You can't negotiate the rate. You can challenge the assessed value.
 
-Appeals [make sense](/when-does-it-make-sense-to-refinance-your-mortgage-in-2026/) if your assessment is clearly higher than what similar nearby homes sold for, if the county's record has an error (wrong square footage, a finished basement you don't have, an extra bathroom), or if the market in your area softened after the assessment date. Deadlines are short, sometimes just 30 to 60 days after the notice arrives, and the process differs by county. Search your county assessor's website for "appeal" or "protest" and read the filing window before anything else.
+Appeals make sense if your assessment is clearly higher than what similar nearby homes sold for, if the county's record has an error (wrong square footage, a finished basement you don't have, an extra bathroom), or if the market in your area softened after the assessment date. Deadlines are short, sometimes just 30 to 60 days after the notice arrives, and the process differs by county. Search your county assessor's website for "appeal" or "protest" and read the filing window before anything else.
 
 Don't appeal on the grounds that your taxes are "too high." That isn't an argument. The argument is that the *value* is wrong, backed by comparable sales.
 

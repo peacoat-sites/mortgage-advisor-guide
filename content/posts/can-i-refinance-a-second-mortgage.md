@@ -48,7 +48,7 @@ No option wins automatically. The right one depends mostly on the rate on your c
 
 If your first mortgage has a rate well below what's available now, giving it up is expensive. A cash-out refinance replaces it. You'd be repricing the whole balance, not just the second loan.
 
-If your first mortgage rate is close to or above current rates, a cash-out refinance that folds everything together can [make real sense](/when-does-it-make-sense-to-refinance-your-mortgage-in-2026/).
+If your first mortgage rate is close to or above current rates, a cash-out refinance that folds everything together can make real sense.
 
 **Example:** Suppose you owe $250,000 on a first mortgage at 3.0% and $50,000 on a HELOC at 9.0%. Combined, that's $300,000. Assume a cash-out refinance today would carry 6.75% on the full amount.
 
