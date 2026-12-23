@@ -20,3 +20,9 @@ This quick quiz walks you through seven honest questions about your timing, your
 {{< quiz >}}
 
 However you scored, remember this is a self-reflection tool to help you think clearly, not a verdict. Your readiness can shift once you have a plan and the right people backing you up. Check out our beginner home-buying guides for what comes next. When you're ready to talk real numbers, loop in a licensed lender who can work through your full financial picture.
+
+## Further reading
+
+- [Buying a Home (HUD)](https://www.hud.gov/topics/buying_a_home)
+- [Your Home Loan Toolkit, PDF (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_your-home-loan-toolkit_print_small.pdf)
+- [Talk to a HUD-Approved Housing Counselor (HUD)](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor)

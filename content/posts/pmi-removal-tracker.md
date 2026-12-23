@@ -43,3 +43,7 @@ A lump-sum paydown (bonus, tax refund, inheritance) applied straight to principa
 Once you think you've crossed 80% LTV, send a written cancellation request to your servicer. It needs to include your loan account number, a statement that you're requesting removal under the Homeowners Protection Act, and evidence of current value if you're betting on appreciation (which usually means ordering an appraisal).
 
 Make a copy for yourself. Your servicer has 30 days to respond.
+
+## Further reading
+
+- [Homeowners Protection Act, 12 U.S.C. Chapter 49 (Cornell Legal Information Institute)](https://www.law.cornell.edu/uscode/text/12/chapter-49)

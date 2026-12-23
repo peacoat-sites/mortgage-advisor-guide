@@ -56,3 +56,9 @@ You can on several of them.
 Government recording fees, transfer taxes, and prepaid escrow amounts? Those are locked in.
 
 **Seller concessions** work too. In a buyer's market, sellers will sometimes cover 2-6% of your closing costs as part of negotiations.
+
+## Further reading
+
+- [What Are Closing Costs? (CFPB)](https://www.consumerfinance.gov/ask-cfpb/what-are-closing-costs-en-1845/)
+- [What Is a Loan Estimate? (CFPB)](https://www.consumerfinance.gov/ask-cfpb/what-is-a-loan-estimate-en-1995/)
+- [Your Home Loan Toolkit, PDF (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_your-home-loan-toolkit_print_small.pdf)
