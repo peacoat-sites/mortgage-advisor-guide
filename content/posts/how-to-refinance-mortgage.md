@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Your neighbor just mentioned she refinanced and cut her monthly payment by several hundred dollars. You're three years into a 30-year mortgage you took out when rates were near historic highs. Now you're wondering if you've been leaving money on the table.
+For example, suppose your neighbor mentions that she refinanced and lowered her monthly payment. You're three years into a 30-year mortgage that you took out when rates were higher, and you wonder whether you've been leaving money on the table.
 
 Maybe you have. Or maybe refinancing right now would actually cost you more than you'd ever save, and you won't figure that out until after you've signed the papers.
 

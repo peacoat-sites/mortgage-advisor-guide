@@ -62,7 +62,7 @@ Here's where deals die. When you were originally approved for that mortgage, you
 
 For example, a borrower who was perfectly creditworthy as part of a couple may come back for a buyout refi and barely qualify, or not qualify at all, because their solo income doesn't support the new loan amount. Lenders generally want your total monthly debt (including the new mortgage payment) to be under 43% of your gross monthly income, though some programs go higher with strong compensating factors.
 
-A worked example: Couple's combined income was $145,000/year when they bought. The spouse staying in the home earns $72,000 solo. New loan would be $300,000 at current rates. Monthly payment around $2,100. Debt-to-income math gets tight fast when you add in a car payment and student loans. The buyout the couple agreed on verbally may not be what the bank will actually fund.
+Suppose a couple earned a combined $145,000 a year when they bought, and the spouse keeping the home earns $72,000 alone, or $6,000 a month. If a new $300,000 loan came with a monthly payment of around $2,100, that would be 35% of gross monthly income, leaving only about $480 a month for other debts under a 43% limit. A car payment and student loans could use that up quickly, so the buyout the couple agreed on verbally might not be what the bank will actually fund.
 
 Get pre-qualified with a lender before you agree to a buyout number in your divorce settlement. Seriously. Do that first.
 

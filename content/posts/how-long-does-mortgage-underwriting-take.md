@@ -45,7 +45,7 @@ Quick reference by loan type:
 - **Jumbo purchase:** 12 to 21 business days
 - **USDA:** 14 to 21+ business days, because the agency adds a second approval
 
-The total depends less on the underwriter's speed than on how many rounds of conditions the file goes through. In one example, a W-2 buyer with a clean conventional file got a conditional approval in 4 business days and cleared the last 2 conditions in 2 more, for 6 business days total. A self-employed FHA borrower who submitted without a CPA letter or year-to-date P&L took 23 business days.
+The total depends less on the underwriter's speed than on how many rounds of conditions the file goes through.
 
 Lender workload also matters. A file that takes five days in a slow market can sit for two weeks when applications surge, so asking the loan officer for the current underwriting turn time gives a more realistic estimate.
 
@@ -91,19 +91,11 @@ Here's what actually delays underwriting, ranked roughly by how often it comes u
 
 **5. Lender capacity.** This one nobody talks about. When rates drop and applications surge, underwriting queues back up. A file that would take five days in a slow market can sit for two weeks in a refi boom. The lender's website won't tell you this. You have to ask your loan officer: "What's your current underwriting turn time?" That question alone will tell you a lot.
 
-## A worked example (this is where it gets real)
+## What can slow underwriting down
 
-**Scenario 1:** Sara, a W-2 employee buying a conventional home with 20% down, submits a clean file: two years of W-2s, one month of paystubs, two months of bank statements, no large unexplained deposits, stable employment.
-Action: Loan officer submits to underwriting with a complete package.
-Result: Conditional approval in 4 business days, 2 minor conditions (homeowner's insurance binder, updated bank statement), cleared in 2 more days. Total underwriting time: 6 business days.
+For example, suppose a self-employed borrower applies for an FHA loan without a CPA letter or year-to-date P&L. The underwriter might issue conditions requesting both, along with business bank statements to verify income consistency, and each new round of documents would add time.
 
-**Scenario 2:** Marcus, self-employed for three years, applying for an FHA loan. His tax returns show significant write-offs that reduce his qualifying income to right at the minimum threshold.
-Action: Submitted without a CPA letter or year-to-date P&L. Underwriter issues conditions requesting both, plus 12 months of business bank statements to verify income consistency.
-Result: Marcus takes 9 days to gather documents. Underwriter reviews, then requests a letter explaining a $6,800 deposit in month 8. Total underwriting time: 23 business days, plus a stress level that aged him visibly.
-
-**Scenario 3:** VA purchase loan, first-time buyer, Certificate of Eligibility (COE) hadn't been pulled before submission. Appraiser flags a peeling paint issue on the exterior (VA requires this be remediated before closing).
-Action: Seller agrees to repair. Appraiser has to re-inspect. VA appraisals have their own scheduling queue.
-Result: 18 business days in underwriting, and the closing date had to be pushed back 12 days. The buyer almost lost the rate lock and had to pay to extend it.
+Or suppose the appraiser on a VA purchase flags peeling exterior paint that must be fixed before closing. The repair and re-inspection could delay the closing date and might put the rate lock at risk.
 
 ## What you can actually do to speed this up
 

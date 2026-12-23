@@ -29,7 +29,7 @@ lastmod: 2026-12-20T12:00:00Z
 ---
 Most people believe a house requires 20% down. That belief keeps more qualified buyers on the sidelines than almost anything else. Buyers with solid income, clean credit, and real savings have talked themselves out of buying because they were chasing a number they did not need. Down payment options now run from zero to 20% and beyond, and each carries its own costs, qualifying rules, and trade-offs.
 
-This guide covers three connected topics: the minimum down payment for each loan type, the zero-down programs that let eligible buyers skip it, and the grants and second loans that help cover it. Rates add urgency to the math. Freddie Mac's weekly survey put the 30-year fixed average at 7.15% on Dec 17, 2026 (FRED series MORTGAGE30US), so the size of your loan and the insurance attached to it matter more than they did when rates were lower.
+This guide covers three connected topics: the minimum down payment for each loan type, the zero-down programs that let eligible buyers skip it, and the grants and second loans that help cover it. Mortgage rates add urgency to the math, so the size of your loan and the insurance attached to it matter more when rates are high.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>You do not need 20% down. Minimums run from 0% (VA, USDA) to 3% (HomeReady, Home Possible) to 3.5% (FHA).</li><li>Zero down usually costs more over time through fees, mortgage insurance, a larger balance, and no starting equity.</li><li>A true grant is never repaid. Many "grants" are actually forgivable or deferred second loans.</li><li>Assistance programs add income limits, education courses, and sometimes a higher first-mortgage rate, so compare the total cost, not just the cash saved.</li><li>Check your state housing finance agency first, then city and county programs, and get several loan estimates.</li></ul></div>
 
@@ -47,7 +47,7 @@ This guide covers three connected topics: the minimum down payment for each loan
 
 Requirements vary by lender and change over time, so confirm current guidelines with a licensed loan officer before applying. "Jumbo" means a loan above the conforming limit. For 2027, FHFA set that limit at $855,400 for one-unit homes in most areas, with a high-cost ceiling of $1,283,100.
 
-**Zero down.** VA loans (for eligible veterans, active-duty service members, and surviving spouses) and USDA loans (for eligible rural and suburban areas) let qualified buyers skip the down payment entirely. USDA-eligible areas cover roughly 97% of the country's land mass, including many suburbs that buyers do not think of as rural. If you qualify for either, start there.
+**Zero down.** VA loans (for eligible veterans, active-duty service members, and surviving spouses) and USDA loans (for eligible rural and suburban areas) let qualified buyers skip the down payment entirely. USDA-eligible areas cover more of the country than many buyers expect, including many suburbs that buyers do not think of as rural. If you qualify for either, start there.
 
 **3% down.** Fannie Mae's HomeReady and Freddie Mac's Home Possible offer 3% down on conventional loans. They are designed for low-to-moderate income borrowers, so income limits apply, and mortgage insurance costs are often reduced.
 

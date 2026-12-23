@@ -68,21 +68,21 @@ That said, a few patterns are consistent enough to trust.
 
 Midrange kitchen remodels recover more of their cost than luxury ones. Consistent finding, multiple years, multiple markets. Buyers price homes, not finishes. A $25,000 kitchen update in a $400,000 neighborhood recovers better than a $90,000 kitchen update in the same neighborhood, because the house can only sell for what the neighborhood supports.
 
-Exterior projects (garage door replacement, manufactured stone veneer, entry door replacement) routinely recover 90 to 100%+ of cost. They're not glamorous, but the data is consistent. Buyers form 80% of their impression in the first 30 seconds outside. Appraisers consistently find that a dated exterior hurts valuations more than dated interior finishes in most cases.
+Exterior projects (garage door replacement, manufactured stone veneer, entry door replacement) routinely recover 90 to 100%+ of cost. They're not glamorous, but the data is consistent. Appraisers consistently find that a dated exterior hurts valuations more than dated interior finishes in most cases.
 
 Master suite additions and sunroom additions tend to recover the worst. You're adding square footage to the highest-cost part of the house in a range where buyers already have cheaper options on the market. These are better built for lifestyle reasons, not financial ones.
 
 ---
 
-Here's a worked example of how this plays out in practice:
+Here's a hypothetical example of how this plays out in practice:
 
-For example, imagine a homeowner with $85,000 in available equity wanting a full kitchen remodel plus a primary bath update. Contractor quotes came in at $67,000 combined. She opened a HELOC for $70,000 and drew $18,000 for demo and rough work in month one, another $31,000 at the midpoint, and the remaining $18,000 at final completion. Total interest paid during the 11-month project was roughly $3,400, versus approximately $6,200 she would have paid if she'd taken a lump-sum home equity loan and carried the full balance from day one. The HELOC structure saved her nearly $2,800 just in interest carry during the build.
+For example, imagine a homeowner with $85,000 in available equity wanting a full kitchen remodel plus a primary bath update. Contractor quotes came in at $67,000 combined. She could draw the money in stages with a HELOC, paying interest only on the amount drawn so far, rather than carrying the full balance from day one.
 
 ---
 
-Another one that shows where borrowers hurt themselves:
+Another hypothetical case that shows where borrowers can hurt themselves:
 
-For example, consider a homeowner who pulls $110,000 via cash-out refinance to fund a whole-home renovation. He had a 3.25% mortgage with 22 years left. The new loan came in at 6.9% on the full balance. His monthly payment went from $1,640 to $2,410. The renovation added real value to the home, probably $70,000 to $80,000 in appraised value. But the carrying cost of that decision will cost him over $190,000 in additional interest over the new loan term. He got the renovation he wanted. He paid a steep price for the funding method.
+For example, consider a homeowner who pulls cash out through a refinance to fund a whole-home renovation. He had a low fixed rate on his existing mortgage, and the new loan resets the balance at a higher rate over a full new term. The monthly payment rises, and the added interest over that term can exceed the value the renovation added to the home. He could get the renovation he wanted, but pay a steep price for the funding method.
 
 ## How to Prepare Before You Apply
 
@@ -98,7 +98,7 @@ Get your appraisal read first. Then check your DTI. Then look at your credit. In
 
 ---
 
-One more worked example worth walking through:
+One more hypothetical example worth walking through:
 
 For example, a couple planning a $95,000 addition might apply for a HELOC before getting a proper appraisal. Their Zillow estimate might suggest $140,000 in equity. The actual appraisal could come in $38,000 lower than expected due to recent comparable sales in the neighborhood. The CLTV ceiling would mean they could access only $62,000, not the $95,000 they planned around. The project would need to be redesigned. Not a disaster, but avoidable with a $500 appraisal conversation before they'd already committed to a contractor.
 

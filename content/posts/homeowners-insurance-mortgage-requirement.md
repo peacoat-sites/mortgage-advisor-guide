@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You close on your dream home in three days. The lender calls to confirm your homeowners insurance is in place. You give them the policy number, feeling prepared. Then they come back with a problem: your dwelling coverage limit is $180,000 but your loan balance is $340,000. The policy you bought doesn't meet their requirements, and closing is now in jeopardy. This situation is entirely avoidable once you understand what lenders actually require and why.
+For example, suppose you're three days from closing and the lender finds that the dwelling coverage limit on your new policy is $180,000, while the loan is $340,000 and the lender's requirements call for more coverage than you bought. Closing could be in jeopardy until the policy is fixed. This situation is entirely avoidable once you understand what lenders actually require and why.
 
 ## Why Lenders Require Homeowners Insurance (and What They're Really Protecting)
 

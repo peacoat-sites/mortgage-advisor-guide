@@ -80,8 +80,6 @@ This takes longer than people expect. Plan for 90 to 180 days in most cases, som
 
 **Step 5: Title work and closing.** The lender orders a title search. If there are clean title issues (junior liens being the big one), this is where things can stall or fall apart. If the title is clean, you sign a deed transferring ownership and, if the agreement was negotiated properly, receive a release.
 
-Worked example: A borrower in Phoenix owns a home she purchased for $420,000. By the time she's two years into hardship, she owes $398,000 and the home is worth $340,000. No second mortgage, clean title. She contacts loss mitigation, documents the hardship, lists the home for 90 days with no qualifying offers, and applies for deed in lieu. The servicer agrees, provides $3,000 in relocation assistance, and issues a full deficiency waiver in writing. She vacates within 30 days of the agreement. Credit hit: significant, similar to foreclosure, but she avoids a multi-year foreclosure timeline and gets a defined end date. Taxes: she works with a CPA and qualifies for the insolvency exclusion, so no taxable income event. Total time from first call to servicer to closing: 142 days.
-
 ---
 
 ## The Fine Print Most People Miss

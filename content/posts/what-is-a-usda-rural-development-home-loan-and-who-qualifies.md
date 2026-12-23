@@ -46,8 +46,6 @@ USDA eligibility maps are based on census population data, and they're updated p
 
 The only way to know for sure is to plug the address into the USDA's official Property Eligibility tool at [eligibility.sc.egov.usda.gov](https://eligibility.sc.egov.usda.gov/eligibility/). Do this before you fall in love with a house and before you pay for an appraisal.
 
-One concrete example: A reader from central Ohio reached out after her loan officer told her the town she was buying in "probably doesn't qualify." Population 9,200, 28 miles from Columbus. She ran the address herself. Eligible. Closed with zero down, saving roughly $18,000 she would have needed for an FHA 3.5% down payment on her purchase price.
-
 The USDA property eligibility maps were updated in 2023, and as of July 2026, some suburban fringe areas that previously qualified have been reclassified. Check the current map. Don't rely on what was true two years ago.
 
 ## Who Actually Qualifies: Income Limits Are the Real Filter
@@ -68,8 +66,6 @@ You must also be a U.S. citizen, a qualified noncitizen, or a U.S. national. And
 | FHA | 1.75% upfront MIP | 0.55%-1.05% annually | Varies by term and LTV; removable at 20% equity |
 | Conventional PMI | Varies | Varies | Cancels at 80% LTV |
 
-Here is where a careful review would slow down on a file like this.
-
 USDA loans have two fees: an upfront guarantee fee and an annual fee. As of 2026, the upfront fee is 1% of the loan amount, typically rolled into the loan. The annual fee is 0.35% of the outstanding loan balance, paid monthly.
 
 Compare that to FHA, which charges a 1.75% upfront mortgage insurance premium and an annual MIP of 0.55% to 1.05% depending on loan term and LTV. On a $250,000 loan, USDA's annual cost is roughly $875 per year versus FHA's annual cost potentially running $1,375 to $2,625. That's a meaningful gap over 30 years.
@@ -78,7 +74,7 @@ Scenario: First-time buyer, $240,000 purchase price, zero down.
 USDA: Upfront fee of $2,400 rolled into the loan, annual fee of $840/year ($70/month).
 FHA at 3.5% down: $8,400 needed at closing, plus MIP of roughly $1,320/year ($110/month) at the lower end.
 
-The USDA buyer saved $8,400 upfront and $40/month, every month, for the life of the loan. That's $14,400 over 30 years, before accounting for the time value of that $8,400.
+In this scenario, the USDA buyer would save $8,400 upfront and $40/month, every month, for the life of the loan. That would be $14,400 over 30 years, before accounting for the time value of that $8,400.
 
 The catch: unlike FHA MIP (which can now be removed once you reach 20% equity under certain conditions) and conventional PMI (which cancels at 80% LTV), USDA's annual fee technically stays for the life of the loan unless you refinance. In practice, once you've built equity and your credit profile improves, refinancing into a conventional loan without PMI is a logical exit. The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) tracks conforming loan limits and refinance data that can help you think through that timing.
 

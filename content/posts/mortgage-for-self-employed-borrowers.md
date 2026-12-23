@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You run your own business, your accountant is brilliant at minimizing your taxable income, and you just got turned down for a mortgage. Sound familiar? This trap catches self-employed borrowers every single time. The same tax strategy that saves you thousands in April becomes the thing that kills your loan application in June. Experienced underwriters consistently find that self-employed borrowers aren't riskier than W-2 employees. They just need to understand a completely different rulebook before walking into a lender's office.
+Suppose you run your own business, your accountant is brilliant at minimizing your taxable income, and you just got turned down for a mortgage. This trap catches many self-employed borrowers. The same tax strategy that saves you money in April can sink your loan application in June. Being self-employed doesn't have to rule you out. You just need to understand a different rulebook from the one W-2 employees face before walking into a lender's office.
 
 ## Why Lenders Look at Self-Employment Income Differently
 

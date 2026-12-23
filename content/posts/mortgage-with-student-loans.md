@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You sat down with a loan officer last spring, excited about finally buying a house, and walked out confused and deflated. Your income looked fine. Your credit score was decent. But those student loans kept coming up. The loan officer mentioned something about your "[debt-to-income ratio](/what-debt-to-income-ratio-do-you-need-for-a-home-loan/)" being too high, threw out a few numbers, and suddenly the house you'd been picturing felt a lot further away. If that sounds familiar, you're not alone. The situation is almost never as hopeless as it feels in that moment. But you do need to understand what's actually happening under the hood.
+Student loans can be a real sticking point in a mortgage application, even with decent income and credit. They feed into your "[debt-to-income ratio](/what-debt-to-income-ratio-do-you-need-for-a-home-loan/)", and if that ratio is too high, buying a house can start to feel a lot further away. The situation is often less hopeless than it first seems. But you do need to understand what's actually happening under the hood.
 
 ## Why Student Loans Hit Your Mortgage Application So Hard
 

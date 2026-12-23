@@ -74,8 +74,6 @@ Here's the math that trips people up. Say your gross monthly income is $6,000. Y
 
 The fix: pay off the credit card before applying. For example, three credit cards with minimum payments totaling $380/month might not seem significant until you calculate DTI. Paying off one $8,000 balance could drop DTI from 47% to 42%, the difference between denial and approval.
 
-Scenario: Borrower with 720 credit, $6,200 gross income, $380/month in credit card minimums, $550/month car payment → DTI too high for target loan → paid off $8,000 card balance, eliminating $250/month minimum → DTI dropped below 44% → approved 90 days after original denial.
-
 The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) publishes data on the characteristics of approved and denied loans if you want to see where your numbers land relative to the broader market.
 
 ## What Happens Right After Denial (The Order Matters)
@@ -88,8 +86,6 @@ Get the denial letter and read every word of the stated reason. Then pull your a
 
 If the issue is your DTI, make a plan to reduce it before the next application. If it's the property condition, find a different property or get a conventional loan instead of FHA. If it's your employment history, wait it out, use the time to save a larger down payment.
 
-Scenario: First-time buyer denied for FHA loan because home had unpermitted garage conversion flagged during appraisal → switched to conventional loan (which has less restrictive property condition requirements) with a different lender → approved at same purchase price → closed 45 days after original denial with no changes to personal finances.
-
 Don't assume getting pre-approved means you're safe. Borrowers get pre-approved and then denied during underwriting because their financial situation changed between pre-approval and closing: a new car loan, a job change, or a large cash deposit they couldn't source. Pre-approval is conditional. The underwriter has the final word. Until closing, avoid new debt, keep your job situation stable if you can, and keep records of the source of any large deposit.
 
 ## When to Try Again and When to Wait
@@ -101,8 +97,6 @@ If your credit score is between 580 and 620, six months of paying every bill on 
 If you had a bankruptcy 2.5 years ago and want an FHA loan, wait six months rather than applying now and getting denied, which starts a paper trail lenders can see.
 
 If the problem is income documentation (common for freelancers and the self-employed), some lenders offer bank statement loans or asset depletion programs that use a different income calculation. These aren't conventional loans, they typically come with higher rates, but they exist and they're legitimate.
-
-Scenario: Self-employed borrower denied twice for conventional loan due to income verification issues → found lender offering 24-month bank statement loan program → approved at 0.75% higher rate than conventional → refinanced to conventional loan two years later once tax returns showed sufficient documented income.
 
 ## Sources
 

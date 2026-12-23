@@ -53,11 +53,7 @@ Here's what a standard refinance looks like broken into its real phases, not the
 
 ---
 
-Straightforward rate-and-term refi, salaried W-2 borrower, good credit, appraisal waiver granted → clean file, responsive borrower, no conditions issued → closed in 27 days.
-
-Cash-out refinance, self-employed borrower, lender ordered full appraisal, busy Q1 rate market → underwriting backlog of 12 business days, appraisal took 18 days, two rounds of conditions on business tax returns → closed in 63 days.
-
-FHA Streamline refinance (existing FHA loan, no new appraisal required, reduced documentation) → borrower pre-organized all documents, lender had 7-day underwriting turns → closed in 22 days.
+For example, suppose a salaried W-2 borrower with good credit applies for a rate-and-term refi, receives an appraisal waiver, and answers any conditions quickly. That file would likely move faster than a self-employed borrower's cash-out refinance that needs a full appraisal and several rounds of conditions during a busy market.
 
 ## What You Can Actually Control
 

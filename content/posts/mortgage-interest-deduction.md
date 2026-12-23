@@ -52,9 +52,9 @@ For tax year 2025 the amounts were $15,750 (single) and $31,500 (married filing 
 
 ![A house sitting on a balance scale opposite a stack of papers](/img/heroes/z2-mortgage-interest-deduction.jpg)
 
-**Example 1: no benefit.** A married couple filing jointly pays $18,000 in mortgage interest and $5,000 in state and local taxes. Their itemized total is $23,000, which is $9,200 below the $32,200 standard deduction. They take the standard deduction, and the $18,000 of interest changes their tax bill by $0.
+**Example 1: no benefit.** For example, suppose a married couple filing jointly pays $18,000 in mortgage interest and $5,000 in state and local taxes. Their itemized total is $23,000, which is $9,200 below the $32,200 standard deduction. They take the standard deduction, and the $18,000 of interest changes their tax bill by $0.
 
-**Example 2: a real but smaller benefit than expected.** A married couple filing jointly has a $600,000 loan at 7%. First-year interest is about $41,800. Add $10,000 of state and local taxes and the itemized total is $51,800. Subtract the $32,200 standard deduction and $19,600 is the extra deduction itemizing provides. At a 24% marginal rate, that saves about $4,700 ($19,600 x 0.24 = $4,704). Multiplying the full $41,800 of interest by 24% would suggest roughly $10,000, which overstates the benefit by more than double.
+**Example 2: a smaller benefit than expected.** For example, suppose a married couple filing jointly has a $600,000 loan at 7%. First-year interest is about $41,800. Add $10,000 of state and local taxes and the itemized total is $51,800. Subtract the $32,200 standard deduction and $19,600 is the extra deduction itemizing provides. At a 24% marginal rate, that saves about $4,700 ($19,600 x 0.24 = $4,704). Multiplying the full $41,800 of interest by 24% would suggest roughly $10,000, which overstates the benefit by more than double.
 
 The examples use 7% on a 30-year fixed loan for round numbers. The Freddie Mac average for a 30-year fixed rate was 7.15% on December 17, 2026, so actual interest for a new loan would be slightly higher. First-year interest runs just under the rate times the starting balance, because a small amount of principal is paid down during the year. A mid-year closing means fewer months of interest in the first tax year.
 

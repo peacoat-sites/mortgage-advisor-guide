@@ -76,13 +76,13 @@ The CFPB's [owning a home resources](https://www.consumerfinance.gov/owning-a-ho
 
 Most servicers will not volunteer all of these options upfront. Borrowers sometimes accept a repayment plan when they qualify for deferral, simply because they don't know deferral exists. Ask specifically: "What are all the repayment options available to me when forbearance ends?"
 
-## Real Numbers: What This Looks Like in Practice
+## Example Numbers: How the Exit Options Compare
 
-**Scenario 1:** A borrower in Phoenix has a $1,847/month payment on a conventional loan. They lose their job in March and enter a 3-month forbearance. At the end, they're re-employed. They owe $5,541 in skipped payments. Their servicer offers a 6-month repayment plan. Their new payment for those 6 months: $1,847 + $923.50 = $2,770.50 per month. That's tight, but manageable on a new salary.
+**Scenario 1:** For example, suppose a borrower with a $1,847 monthly payment on a conventional loan takes a 3-month forbearance and is working again when it ends. The skipped payments would total $5,541. If the servicer offered a 6-month repayment plan, the borrower would pay $1,847 + $923.50 = $2,770.50 per month during those months, so the new income would need to cover that.
 
-**Scenario 2:** A borrower in Atlanta has an FHA loan with a $1,612/month payment. They entered forbearance for 6 months during a medical leave. The servicer offers a partial claim. The 6 skipped payments ($9,672) become a subordinate lien with no interest, due when they sell or refinance. Monthly payment returns to $1,612 immediately. Much easier, and an option many FHA borrowers don't know they have.
+**Scenario 2:** Suppose a borrower with a $1,612 monthly FHA payment takes a 6-month forbearance and qualifies for a partial claim. The 6 skipped payments ($9,672) would become a subordinate lien with no interest, due when the home is sold or refinanced, and the monthly payment would return to $1,612.
 
-**Scenario 3:** A self-employed borrower in Chicago enters forbearance for 6 months hoping business recovers. It doesn't. At exit, they can't afford the lump sum or repayment plan. They apply for a loan modification instead. The process takes 3 to 4 months, credit takes additional hits during that time, and the loan's term extends from 23 years remaining to 30 years. Not ideal, but it kept the house.
+**Scenario 3:** Suppose a self-employed borrower's business has not recovered when forbearance ends, and neither a lump sum nor a repayment plan is affordable. The borrower could apply for a loan modification. That process can take months, credit could suffer further in the meantime, and the loan term might be extended, such as from 23 years remaining to 30. That is not ideal, but it could keep the borrower in the house.
 
 ## Credit and Taxes: The Two Questions People Forget to Ask
 

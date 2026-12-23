@@ -42,7 +42,7 @@ The Fed does buy and sell these mortgage-backed securities as part of their broa
 
 | Scenario | Fed Action | Market Signal | Mortgage Rate Movement | Borrower Outcome |
 | --- | --- | --- | --- | --- |
-| Late 2023 | Fed holds rates steady | Investors expect future rate cuts | 10-year Treasury yield falls | Rates decline 7.2% → 6.8% (~$200-250/month savings on $400k loan) |
+| Late 2023 | Fed holds rates steady | Investors expect future rate cuts | 10-year Treasury yield falls | Rates decline 7.2% → 6.8% |
 | Rate hike announcement | Fed raises rates | Inflation concerns, higher yields demanded | Mortgage rates rise quickly | Same loan product rises 6.10% → 6.35% within 24 hours |
 | Strong jobs report | Fed policy unchanged | Economic strength signals, rates stay higher longer | Mortgage rates rise | Rates move up despite no Fed action |
 | Weak jobs data | Fed policy unchanged | Economic softening signals | Mortgage rates fall | Rates move down despite no Fed action |
@@ -61,9 +61,9 @@ The reason? The mortgage market is looking ahead. It's not reacting to what the 
 
 The Fed controls short-term rates. Mortgage rates are tied to longer-term yields, specifically the 10-year Treasury yield. That yield is set by the market, not the Fed directly.
 
-Here's a worked example to show you why this distinction matters:
+Here's an example that shows why this distinction matters:
 
-**Scenario**: In late 2023, the Fed had just finished raising rates and signaled they'd hold steady. Many borrowers thought "great, rates are done climbing." But the 10-year Treasury yield actually fell because investors believed the Fed would eventually cut rates in 2024 to support the economy. Mortgage rates declined from 7.2 percent to 6.8 percent even though Fed policy hadn't budged. Borrowers who waited instead of locking in at 7.2 percent saved about 40 basis points ($200 to $250 per month on a $400,000 loan), but only because they understood that Fed pause didn't mean rates were stuck.
+**Scenario**: In late 2023, the Fed had paused its rate increases and signaled it would hold steady. Many borrowers might reasonably have concluded that rates were simply done moving. But the 10-year Treasury yield fell because investors believed the Fed would eventually cut rates in 2024. Mortgage rates declined from 7.2 percent to 6.8 percent even though Fed policy hadn't budged. A Fed pause doesn't mean mortgage rates are stuck.
 
 The Federal Housing Finance Agency (FHFA) publishes historical data on mortgage rates and can show you this relationship in real time. If you pull up their weekly data alongside the Fed's policy announcements, you'll see moments where they diverge.
 
@@ -96,8 +96,6 @@ The practical recommendation is to watch the mortgage market directly, not just 
 Yes. The Fed cycles between rate-hiking phases and rate-cutting phases. How often that happens depends on the economy. As of July 2026, you should assume the Fed will eventually cut rates again when inflation is controlled and economic growth slows or employment weakens. When that happens, mortgage rates will eventually move lower. When is impossible to predict. But it will happen.
 
 The trap is thinking that Fed rate cuts mean you can refinance cheaply soon. Fed cuts take weeks or months to flow through to mortgage rates, and by then, the mortgage market has often already moved. If you refinance right after the Fed cuts, you've usually missed the biggest move. The earliest adopters who locked in during the period of uncertainty before the cuts were announced often get better rates than those who wait for the "official" signal.
-
-For example, a borrower who waited until 2021 for the Fed to formally adjust its tone before applying encountered exactly this problem. Waiting three months for the Fed to formally adjust its tone meant the window had already closed. By then, mortgage rates had already climbed 0.75 percent. A borrower who had refinanced the month before, based on reading the bond market rather than waiting for the Fed, could have secured a rate 0.5 percent better. The lesson is straightforward: the mortgage market does not wait for the Fed; it moves ahead of it.
 
 ## Sources
 

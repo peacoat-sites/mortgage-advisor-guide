@@ -33,9 +33,9 @@ This article does not rank or recommend specific lenders. The right choice depen
 
 ## Why Lender Choice Matters Right Now
 
-Borrowing costs are elevated. Freddie Mac's Primary Mortgage Market Survey put the average 30-year fixed rate at 7.15% on December 17, 2026. The Federal Reserve raised the federal funds target range by 0.25 point to 4.00%-4.25% on December 9, 2026, by a 12-0 vote. It was the Fed's second hike of 2026, after September, and the median FOMC projection points to further increases in 2027 (a median end-2027 rate of about 4.6%).
+Borrowing costs can weigh heavily on a home purchase, and mortgage rates can change over a short period.
 
-Mortgage rates do not move one-for-one with the federal funds rate, but the direction of policy is a reminder that small differences in rate and fees matter. On a loan this size, a modest gap between two offers can add up to thousands of dollars over the time you hold the mortgage.
+Mortgage rates do not move one-for-one with the federal funds rate, so compare current offers, where small differences in rate and fees matter. On a loan as large as a mortgage, a modest gap between two offers can add up to thousands of dollars over the time you hold it.
 
 ## What Makes a Lender a Good Fit for a First-Time Buyer
 

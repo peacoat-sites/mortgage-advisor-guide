@@ -100,7 +100,7 @@ That last strategy is worth knowing about. If you have an installment loan with 
 
 ## The Compensating Factors That Can Save a High-DTI Application
 
-Lenders don't analyze DTI in isolation. They're running a layered risk calculation. A borrower with 47% DTI, 12 months of cash reserves, a 780 credit score, and 20% down is a completely different risk profile than someone with 41% DTI, no reserves, a 660 score, and 3.5% down. The first gets approved. The second often doesn't.
+Lenders don't analyze DTI in isolation. They're running a layered risk calculation. For example, suppose one borrower has a 47% DTI, 12 months of cash reserves, a 780 credit score, and 20% down, while another has a 41% DTI, no reserves, a 660 score, and 3.5% down. These would be completely different risk profiles, and the first could be more likely to win approval despite the higher DTI.
 
 Specific compensating factors that help a high-DTI file:
 

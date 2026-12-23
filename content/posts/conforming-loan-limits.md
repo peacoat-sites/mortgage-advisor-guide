@@ -56,7 +56,7 @@ The ceiling is 150% of the baseline in each column. Alaska, Hawaii, Guam and the
 
 Since 2022 the baseline has risen $208,200, or about 32%. Each yearly increase has been smaller than the one before because home price growth has slowed. By law the baseline moves by the same percentage as FHFA's House Price Index between the third quarter of one year and the third quarter of the next. For 2027 that change was 2.72%.
 
-Some lenders started offering early 2027 limits of $845,000 to $850,000 before FHFA announced, according to National Mortgage Professional and The Mortgage Reports. The official figure came in higher, at $855,400.
+Some lenders offered early 2027 limits of $845,000 to $850,000 before FHFA announced, according to The Mortgage Reports. The official figure came in higher, at $855,400.
 
 ## High-cost counties: who gets a higher limit
 

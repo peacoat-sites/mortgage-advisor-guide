@@ -64,7 +64,7 @@ Most borrowers don't dig deep here because most loan officers only mention one o
 
 ## The Variables Lenders Weight Alongside Your Score
 
-The research on which compensating factors matter most is mixed, and it varies by loan type and lender. But after years of reading guidelines and watching underwriting decisions, a few things consistently move the needle.
+Which compensating factors matter most varies by loan type and lender. Still, a few things consistently move the needle.
 
 **[Debt-to-income ratio (DTI)](/what-debt-to-income-ratio-do-you-need-for-a-home-loan/)** might matter as much as your score. DTI is the percentage of your gross monthly income that goes toward debt payments, including the proposed mortgage. FHA generally allows up to 43% DTI, sometimes higher with strong compensating factors. If your score is low but your income is solid and your existing debts are minimal, that combination carries real weight. Underwriters may work with a 580 score if the DTI is solid, like 32%.
 
@@ -82,7 +82,7 @@ Don't just apply and hope. Work the variables first.
 
 **Step 1: Get your actual scores.** All three bureaus. Not the "educational" scores from free apps. Pull your official FICO scores, because that's what mortgage lenders use. AnnualCreditReport.com is the legitimate source for free reports. The scores themselves usually cost a small fee, but they're worth it.
 
-**Step 2: Dispute errors.** About 25% of credit reports contain errors significant enough to affect a score, according to Federal Trade Commission research. Medical collections with wrong amounts, accounts that aren't yours, duplicate derogatory items. Dispute them. It's free and documented in the Fair Credit Reporting Act. A single successful dispute can move your score meaningfully.
+**Step 2: Dispute errors.** In a Federal Trade Commission study, about one in four consumers found errors on their credit reports that might affect their scores. Look for medical collections with wrong amounts, accounts that aren't yours, and duplicate derogatory items. Dispute them. It's free and documented in the Fair Credit Reporting Act. A single successful dispute can move your score meaningfully.
 
 **Step 3: Reduce credit card utilization.** This is the fastest lever most people have. If you're carrying balances close to your credit limits, paying those down before you apply can raise your score within one to two billing cycles. Target below 30% utilization per card. Below 10% is better.
 

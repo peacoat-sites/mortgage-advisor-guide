@@ -60,8 +60,6 @@ The second is your new monthly payment amount. If your escrow is recalculated at
 
 Third, and this is the one that deserves the most concern: autopay doesn't transfer. Whatever you had set up with your old servicer is gone. You have to establish new autopay with the new servicer from scratch. This often catches borrowers who had used the same account for years and assumed it would carry over. It never does.
 
-A second worked example: a borrower in Atlanta had his servicing transferred in early spring. He assumed his auto-draft was active with the new company. It wasn't. He missed a payment, didn't catch it until the next statement arrived, and had already crossed the 30-day mark. That single 30-day late hit dropped his credit score by about 60 points at the time of his application for a home equity line. We had to write a letter of explanation and the underwriter scrutinized every account he owned. Preventable.
-
 ## If Something Seems Off, Here's How to Push Back
 
 Servicers make mistakes. Records get lost in transitions. Occasionally the new servicer doesn't have your full payment history, which can create issues if you ever need to prove on-time payment for a refinance or modification.

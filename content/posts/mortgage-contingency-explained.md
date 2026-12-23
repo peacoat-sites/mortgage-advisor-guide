@@ -47,7 +47,7 @@ Many buyers sign contracts without reading that rate ceiling closely. Some had w
 | Scenario | Contingency Deadline | Risk Level | Key Consideration |
 | --- | --- | --- | --- |
 | Standard market | 21-45 days | Moderate | Varies by region and market competition |
-| High-demand metros (as of July 2026) | 14-17 days | High | Very tight window; requires immediate action |
+| High-demand metros | Often shorter than standard | High | Very tight window; requires immediate action |
 | After pre-underwriting approval | Waived | High | Property-specific risks remain (appraisal, title, inspection) |
 | Missing contingency deadline | N/A | Critical | Earnest money forfeited; no exit protection |
 
@@ -71,9 +71,7 @@ Some buyers do this after getting pre-underwritten (which is more thorough than 
 
 That said, even a fully pre-underwritten buyer faces risk if the appraisal comes in low and the seller won't renegotiate. The property itself has to support the loan. No amount of personal creditworthiness fixes a property problem.
 
-For example, a buyer in a Phoenix suburb in early 2025 might waive her mortgage contingency after receiving a thorough pre-underwriting letter from her lender. Her offer is accepted. The appraisal comes in $22,000 below the purchase price. The seller refuses to reduce the price. She had two options: bring an extra $22,000 in cash to closing (which she had saved) or walk and lose her $8,000 earnest deposit. She closed. But that outcome required a significant cash reserve she'd planned as a buffer. Not everyone has that cushion.
-
-This won't work for everyone. And skepticism is warranted toward any agent who says waiving is "no big deal" without walking through exactly what the buyer is exposed to.
+Waiving won't work for everyone. And skepticism is warranted toward any agent who says waiving is "no big deal" without walking through exactly what the buyer is exposed to.
 
 ## How to Use the Contingency Strategically
 
@@ -84,8 +82,6 @@ You can shorten the contingency window rather than eliminating it entirely. Movi
 If you're working with a [HUD-approved housing counselor](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor) as part of a first-time buyer program, they can often help you think through contingency negotiation in the context of your specific loan type. It's a free resource that most buyers ignore.
 
 One more thing that gets glossed over: some state-specific contract forms have very different default language around contingencies. What's standard in Massachusetts may be materially different from what's standard in Texas. The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) doesn't regulate contingency language, so this really does come down to local contract norms and what your agent puts in front of you. Ask specifically what the default language says and what it means if you do nothing.
-
-Worked example: A first-time buyer in Denver shortened his contingency window from 30 to 20 days (he had a strong pre-approval and a stable W-2 income) and increased his earnest money from $5,000 to $12,000. His offer was chosen over two others that were $3,000 higher. The sellers told the listing agent the terms felt more serious. He closed without incident in 28 days total.
 
 ## Sources
 

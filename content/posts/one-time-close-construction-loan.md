@@ -75,15 +75,9 @@ What surprises borrowers: your builder has to be approved too. Not just licensed
 
 The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) sets the conforming loan limits that affect whether your construction loan qualifies as conventional or jumbo, so if you're building in a high-cost area like coastal California or metro Seattle, check the current limits for your county before you assume what product applies to you.
 
-## Three Real Scenarios
+## Why the Locked Rate Matters During Delays
 
-**Couple building in rural Tennessee, $275,000 total project cost, using USDA one-time close** → Zero down payment, single closing, build took 11 months → Converted to 30-year fixed at the rate locked before groundbreaking, avoided a second closing and the uncertainty of where rates would be a year out.
-
-**Veteran in Texas, $420,000 build, VA one-time close** → No down payment, no PMI, one closing → Saved approximately $6,200 in duplicate closing costs vs. the two-loan route; rate held steady while conventional 30-year rates moved during the build period.
-
-**First-time buyer in suburban Ohio, $310,000 build, FHA one-time close, 620 credit score** → 3.5% down ($10,850), single qualification → Project finished 6 weeks late due to supply delays; because the loan was already closed and the rate was locked, the delay was inconvenient but not financially catastrophic the way it might have been with an expiring rate lock on a second loan.
-
-That last scenario deserves emphasis. Build delays are normal. Supply chains are still inconsistent in many regions. A one-time close loan's locked rate doesn't expire the way a standard mortgage rate lock does during construction. That's not marketing language. It's a structural advantage.
+Build delays are normal. Supply chains are still inconsistent in many regions. A one-time close loan's locked rate doesn't expire the way a standard mortgage rate lock does during construction. That's not marketing language. It's a structural advantage.
 
 ## Things to Watch Out For
 
