@@ -2,7 +2,7 @@
 title: "Lower Your Monthly Payment: Mortgage Modification Options Explained"
 date: 2026-05-18T23:56:09.365714+00:00
 draft: false
-description: "Explore mortgage loan modification options to lower your monthly payments, reduce interest rates, and avoid foreclosure. Find the right solution to keep your ho"
+description: "Explore mortgage loan modification options to lower your monthly payments, reduce interest rates, and avoid foreclosure."
 image: "/img/heroes/7841424.jpg"
 categories: ["Hardship Options"]
 tags: ["foreclosure", "mortgage rates", "refinancing"]

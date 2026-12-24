@@ -2,7 +2,7 @@
 title: "High-Balance Conforming Loans: The Borrower's Complete Guide"
 date: 2026-06-16T19:25:18.347667+00:00
 draft: false
-description: "Learn how high-balance conforming loans let borrowers in high-cost areas finance more with lower rates than jumbo loans while meeting Fannie Mae and Freddie Mac"
+description: "Learn how high-balance conforming loans let borrowers in high-cost areas finance more at lower rates than jumbo loans."
 image: "/img/heroes/8293750.jpg"
 categories: ["Loan Types"]
 tags: ["jumbo loans", "conventional loans"]

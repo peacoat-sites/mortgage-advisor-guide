@@ -2,7 +2,7 @@
 title: "The ROAD to Housing Act Just Passed: What It Means for Buyers"
 date: 2026-06-24T17:36:42.947384+00:00
 draft: false
-description: "Discover what the ROAD to Housing Act means for homebuyers. Learn how this new legislation could impact affordability, availability, and your path to owning a h"
+description: "Discover what the ROAD to Housing Act means for homebuyers and how it could affect affordability and availability."
 image: "/img/heroes/7579201.jpg"
 categories: ["trending"]
 tags: ["federal regulations", "first-time buyers"]

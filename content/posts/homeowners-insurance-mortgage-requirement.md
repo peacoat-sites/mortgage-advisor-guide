@@ -2,7 +2,7 @@
 title: "Why Your Lender Requires Homeowners Insurance"
 date: 2026-05-29T04:19:04.596931+00:00
 draft: false
-description: "Discover why lenders require homeowners insurance as a mortgage condition, what coverage you need, and how to meet this requirement to protect your home and loa"
+description: "Discover why lenders require homeowners insurance as a mortgage condition and what coverage you need to protect your home and loan."
 image: "/img/heroes/7579046.jpg"
 categories: ["Cost Factors"]
 tags: ["mortgage insurance", "escrow"]

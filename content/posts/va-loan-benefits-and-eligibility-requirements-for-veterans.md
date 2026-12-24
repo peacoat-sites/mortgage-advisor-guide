@@ -2,7 +2,7 @@
 title: "VA Loan Benefits: What Veterans Need to Know"
 date: 2026-06-04T12:20:52.775829+00:00
 draft: false
-description: "Discover VA loan benefits including no down payment, competitive rates, and no PMI. Learn eligibility requirements for veterans, active duty, and surviving spou"
+description: "Discover VA loan benefits including no down payment, competitive rates, and no PMI."
 image: "/img/heroes/8112198.jpg"
 categories: ["Loan Types"]
 tags: ["va loans", "down payment", "mortgage insurance"]

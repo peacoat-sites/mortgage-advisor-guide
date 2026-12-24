@@ -2,7 +2,7 @@
 title: "Builder Rate Buydowns: How New-Home Buyers Are Beating 7% Rates"
 date: 2026-11-24T02:38:56.655768+00:00
 draft: false
-description: "Builder Rate Buydowns: How New-Home Buyers Are Beating 7% Rates. Learn strategies to lower your mortgage interest rate and save thousands on your new home purch"
+description: "Learn how new-home buyers use builder rate buydowns to beat 7% mortgage rates and lower their monthly payments."
 image: "/img/heroes/33404353.jpg"
 categories: ["trending"]
 tags: ["mortgage rates", "closing costs"]

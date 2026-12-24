@@ -2,7 +2,7 @@
 title: "Why the Typical First-Time Buyer Is Now 40, Not 30"
 date: 2026-11-16T23:54:30.767139+00:00
 draft: false
-description: "First-time homebuyers are getting older. Discover why the average age has shifted from 30 to 40, exploring affordability challenges, student debt, and market tr"
+description: "First-time homebuyers are getting older. Discover why the average age has shifted from 30 to 40 today."
 image: "/img/heroes/4246012.jpg"
 categories: ["trending"]
 tags: ["first-time buyers", "down payment"]

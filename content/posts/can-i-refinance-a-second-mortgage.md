@@ -55,7 +55,7 @@ If your first mortgage rate is close to or above current rates, a cash-out refin
 - Current annual interest: $250,000 × 3.0% = $7,500, plus $50,000 × 9.0% = $4,500, total $12,000 (a blended rate of 4.0%).
 - Cash-out refinance: $300,000 × 6.75% = $20,250 in first-year interest.
 
-That's roughly $8,250 more per year in interest, before [closing costs](/mortgage-closing-costs-explained/), even though the HELOC rate dropped. Here, refinancing the HELOC alone, or just paying it down, is the better move. The rates in this example are assumptions for the math, not predictions or quotes.
+That's roughly $8,250 more per year in interest, before [closing costs](/what-are-typical-closing-costs-for-a-home-buyer/), even though the HELOC rate dropped. Here, refinancing the HELOC alone, or just paying it down, is the better move. The rates in this example are assumptions for the math, not predictions or quotes.
 
 Flip the situation: a first mortgage at 7.5% and a second at 10% would favor consolidating if you can get a lower rate on the combined balance.
 

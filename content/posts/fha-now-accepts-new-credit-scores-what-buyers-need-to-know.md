@@ -2,7 +2,7 @@
 title: "FHA Now Accepts New Credit Scores: What Buyers Need to Know"
 date: 2026-06-21T17:14:40.239633+00:00
 draft: false
-description: "FHA now accepts new credit scoring models, expanding homebuying opportunities. Learn how these changes affect your mortgage eligibility and what buyers should d"
+description: "FHA now accepts new credit scoring models, expanding homebuying opportunities."
 image: "/img/heroes/8293764.jpg"
 categories: ["trending"]
 tags: ["fha loans", "credit score"]

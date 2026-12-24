@@ -2,7 +2,7 @@
 title: "HUD Just Changed 14 FHA Mortgage Rules. Here Is What It Means for Buyers"
 date: 2026-06-29T18:02:17.008920+00:00
 draft: false
-description: "HUD has updated 14 FHA mortgage rules, impacting homebuyers nationwide. Learn what these changes mean for your loan eligibility, down payments, and approval pro"
+description: "HUD has updated 14 FHA mortgage rules, impacting homebuyers nationwide."
 image: "/img/heroes/7734569.jpg"
 categories: ["trending"]
 tags: ["fha loans", "federal regulations"]
