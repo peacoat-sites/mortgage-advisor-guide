@@ -31,7 +31,7 @@ Your HELOC rate is almost always variable, and it's built from two pieces: a ben
 That's the whole mechanism. Everything else is detail, and the details are where people get burned.
 
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>HELOC rate = benchmark (usually prime) + your margin; only the margin is negotiable.</li><li>Most lenders cap combined borrowing (first mortgage plus HELOC) at roughly 80% to 90% of home value.</li><li>Teaser rates often expire after a few months; compare the margin, not the headline.</li><li>Interest-only draw periods mean payments can jump sharply when repayment starts.</li><li>Interest is deductible only if the money buys, builds, or substantially improves the home.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>HELOC rate = benchmark (usually prime) + your margin; only the margin is negotiable.</li><li>Lenders usually cap combined borrowing (first mortgage plus HELOC) at 80% of home value, though some allow 85% or 90%.</li><li>Teaser rates often expire after a few months; compare the margin, not the headline.</li><li>Interest-only draw periods mean payments can jump sharply when repayment starts.</li><li>Interest is deductible only if the money buys, builds, or substantially improves the home.</li></ul></div>
 
 
 ## How the rate gets built
@@ -46,7 +46,7 @@ Ask for the margin in writing, plus the index, how often the rate adjusts, the l
 
 Underwriters aren't guessing. They run a few checks.
 
-**Combined loan-to-value.** Add your current mortgage balance to the full HELOC credit limit (not just what you draw), divide by the appraised value. Many lenders stop somewhere around 80% to 90%. Limits vary by lender, state, and property type.
+**Combined loan-to-value.** Add your current mortgage balance to the full HELOC credit limit (not just what you draw), divide by the appraised value. Borrowers can usually go up to 80% of the home's value, and some lenders allow 85% or 90%, [according to Bankrate](https://www.bankrate.com/home-equity/what-is-a-heloc/). Limits vary by lender, state, and property type.
 
 **Debt-to-income.** Your existing housing payment plus the new HELOC payment plus other debts, compared to gross monthly income. Lenders often qualify you on a payment calculated at a higher rate or on the fully drawn line, not just the minimum on day one. You can estimate where you stand with our [Debt-to-Income Calculator](/debt-to-income-calculator/).
 
@@ -107,6 +107,7 @@ Skip a HELOC if your income is unstable and you couldn't absorb a higher payment
 
 - [Consumer Financial Protection Bureau: What Is a HELOC?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-line-of-credit-heloc-en-100/): plain-language overview of how lines work and their risks.
 - [Federal Reserve Board: What You Should Know About Home Equity Lines of Credit](https://www.federalreserve.gov/pubs/heloc/): the federal consumer brochure covering variable rates, caps, and terms.
+- [Bankrate: What Is a HELOC?](https://www.bankrate.com/home-equity/what-is-a-heloc/): typical borrowing limits and how draw and repayment periods work.
 - [IRS Publication 936, Home Mortgage Interest Deduction](https://www.irs.gov/publications/p936): rules for deducting home equity interest.
 - [HUD Housing Counseling](https://www.hud.gov/i_want_to/talk_to_a_housing_counselor): find an approved counselor.
 
