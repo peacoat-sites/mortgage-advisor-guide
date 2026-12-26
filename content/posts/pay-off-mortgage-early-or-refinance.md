@@ -55,7 +55,7 @@ So the order matters:
 3. Capture any employer retirement match.
 4. Then consider extra mortgage principal.
 
-**Example:** Suppose you owe $300,000 at 6.5% on a 30-year fixed loan with 28 years left, and the payment (principal and interest) is about $1,896. You add $200 a month. Under these assumptions, the loan ends roughly 5 years early and saves roughly $60,000 in interest. Run your own numbers in the [Mortgage Payment Calculator](/mortgage-payment-calculator/) before trusting any rough figure.
+**Example:** Suppose you owe $300,000 at 6.5% on a 30-year fixed loan with 28 years left, and the payment (principal and interest) is about $1,941. You add $200 a month. Under these assumptions, the loan ends about 6 years early and saves roughly $88,000 in interest. Run your own numbers in the [Mortgage Payment Calculator](/mortgage-payment-calculator/) before trusting any rough figure.
 
 ## How refinance pricing works
 
