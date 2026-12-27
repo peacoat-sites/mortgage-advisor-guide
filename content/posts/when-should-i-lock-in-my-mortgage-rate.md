@@ -74,7 +74,7 @@ Rate lock strategy isn't identical for everyone. If you're refinancing, you have
 
 Purchase borrowers are in a different position. A rate lock gamble that goes wrong doesn't just cost money. It can complicate your closing, strain your relationship with the seller, and in worst-case scenarios, trigger a contract default if you can't close on time because your financing got complicated.
 
-My general rule for purchase borrowers: lock as soon as you're in contract and you've confirmed your loan program with your lender. Don't wait to see if rates improve. The expected gain from waiting is speculative. The cost of a rate spike while you're floating is real and immediate.
+A general rule for purchase borrowers: lock as soon as you're in contract and you've confirmed your loan program with your lender. Don't wait to see if rates improve. The expected gain from waiting is speculative. The cost of a rate spike while you're floating is real and immediate.
 
 ## What Nobody Tells You About the Lock Confirmation
 
