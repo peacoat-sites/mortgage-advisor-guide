@@ -23,7 +23,7 @@ author: "Mortgage Advisor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Mortgage Advisor Guide Editorial Team is the single byline for every article on Mortgage Advisor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:48:53+00:00
 ---
 A job loss, medical crisis, or major change in household income can leave you unable to make your mortgage payment. When that happens, the fear is real. Lenders have far more tools to help than they voluntarily advertise. Loan modification is a formal process with rules, timelines, and outcomes. Understanding how it works before you call your servicer can mean the difference between keeping your home and losing it.
 
@@ -43,7 +43,16 @@ Not all modifications work the same way, and the type you can access depends lar
 
 **Government-Backed Loans (FHA, VA, USDA)**
 
-If your loan is FHA-insured, you have access to specific options including FHA-HAMP equivalents, the FHA Disaster Standalone Partial Claim, and the Payment Supplement program. VA loans have their own framework through the VA's Loss Mitigation program. USDA loans have servicer guidance from the Rural Housing Service. These programs have standardized documentation requirements and defined eligibility criteria, which is actually good news for borrowers because there's less room for servicers to improvise.
+If your loan is FHA-insured, your servicer works through a set list of options from [HUD's current rules](https://www.hud.gov/sites/dfiles/OCHCO/documents/2025-12hsgml.pdf):
+
+- **Standalone Partial Claim:** your missed payments go into a second, interest-free lien that you repay later.
+- **Standalone Loan Modification:** the past-due amount is added to the loan, and the rate and term are reset over 30 or 40 years.
+- **Combination Loan Modification and Partial Claim:** both of the above together.
+- **Payment Supplement:** partial claim money lowers your monthly principal payment for 36 months, then the payment goes back up.
+
+The older FHA-HAMP and COVID-19 options have ended. You can generally get only one of these permanent options every 24 months, and you must complete a trial payment plan first. Separate rules apply after a declared disaster.
+
+VA loans have their own framework through the VA's Loss Mitigation program. USDA loans have servicer guidance from the Rural Housing Service. These programs have standardized documentation requirements and defined eligibility criteria, which is actually good news for borrowers because there's less room for servicers to improvise.
 
 **Conventional Loans Backed by Fannie Mae or Freddie Mac**
 
@@ -59,7 +68,7 @@ Here's where most people get blindsided. Servicers don't grant modifications jus
 
 **Financial hardship that is documentable and explainable.** This is your hardship letter. It should be factual, specific, and unemotional. "I lost my job on March 15th and my unemployment income is $1,800 per month, compared to my prior income of $4,200 per month" is what they want. A paragraph about how stressed you are is not.
 
-**Income sufficient to support the modified payment.** This one surprises a lot of people. You have to be too broke to afford your current payment but not so broke that you can't afford a modified one. Servicers use a target debt-to-income ratio, often 31% of gross monthly income for the housing payment under programs like Flex Modification. If your income is zero, modification is likely off the table.
+**Income sufficient to support the modified payment.** This one surprises a lot of people. You have to be too broke to afford your current payment but not so broke that you can't afford a modified one. Each program has its own test for what counts as affordable, so ask your servicer which one applies to you. If your income is zero, modification is likely off the table.
 
 **You're behind or at imminent risk of default.** Some programs require you to be delinquent. Others accept imminent default, meaning you can document that default is coming. Either way, "I'm fine right now but I'm worried" typically isn't enough.
 
@@ -120,6 +129,7 @@ You don't have to navigate this alone. What you do need is to move quickly, docu
 ## Sources & References
 
 - [CFPB, Mortgage modification options](https://www.consumerfinance.gov/housing/housing-insecurity/help-for-homeowners/), Explains modification vs forbearance and homeowner assistance options
+- [HUD Mortgagee Letter 2025-12](https://www.hud.gov/sites/dfiles/OCHCO/documents/2025-12hsgml.pdf), FHA's current permanent loss mitigation options
 - [HUD, Avoiding foreclosure](https://www.hud.gov/topics/avoiding_foreclosure), Federal guidance on loss mitigation and contacting servicers
 - [Fannie Mae, Mortgage help for homeowners](https://www.fanniemae.com/here-help-homeowners), Details loan modification types for conforming mortgages
 

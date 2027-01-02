@@ -43,4 +43,4 @@ If you find an error, please report it through the [contact page](/contact/). Re
 
 ## How the site makes money
 
-Mortgage Advisor Guide may earn money from display advertising and from affiliate links, including Amazon links (as an Amazon Associate, the site earns from qualifying purchases). Advertisers and affiliate partners do not see or approve articles before they are published.
+Mortgage Advisor Guide may earn money from display advertising. It does not currently carry affiliate links. Advertisers do not see or approve articles before they are published.

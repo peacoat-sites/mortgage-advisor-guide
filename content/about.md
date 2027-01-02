@@ -31,7 +31,7 @@ Rates, loan limits and program rules change often, and every lender adds its own
 
 ## Affiliate disclosure
 
-Some links on this site are affiliate links, including Amazon links. If you buy through them we may earn a commission at no extra cost to you.
+This site does not currently carry affiliate links. If that changes, we will say so here and next to the links.
 
 ## Contact
 

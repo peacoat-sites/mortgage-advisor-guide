@@ -25,7 +25,7 @@ faqs:
    a: "Only if the funds were used to buy, build or substantially improve the home that secures the loan. Interest on a HELOC used for debt consolidation or other spending is not deductible, and qualifying debt counts toward the $750,000 limit."
  - q: "How does the home sale capital gains exclusion work?"
    a: "If you owned and lived in the home as your main residence for at least two of the five years before selling, you can generally exclude up to $250,000 of gain ($500,000 for married couples filing jointly). A partial exclusion may apply if you sell early due to a job change, health issue or other unforeseen circumstance."
-lastmod: 2026-12-20T12:00:00Z
+lastmod: 2027-01-01T23:48:53+00:00
 ---
 The mortgage interest deduction lets homeowners who itemize subtract interest on up to $750,000 of home loan debt from federal taxable income. That limit applies to loans taken out after December 15, 2017, and the One Big Beautiful Bill Act (2025) made it permanent, so it is not scheduled to change. The limit matters less than a different threshold: whether your itemized deductions add up to more than the standard deduction. For many homeowners they do not, and the deduction saves nothing.
 
@@ -113,7 +113,7 @@ When a refinanced loan is later paid off or refinanced again, any remaining unam
 
 Interest on a home equity loan or HELOC is deductible only if the money was used to buy, build or substantially improve the home that secures the loan. Using a HELOC to pay off credit cards or buy a car does not qualify, even if the lender sends a Form 1098 showing interest paid. Qualifying home equity debt also counts toward the $750,000 limit.
 
-The deduction for mortgage insurance premiums (PMI or MIP) has a history of expiring and being reinstated. Check Publication 936 or a tax professional for its status in the year you file rather than assuming it applies.
+Mortgage insurance premiums (PMI or FHA MIP) are deductible again starting with tax year 2026, after several years without the deduction. [Federal law](https://www.law.cornell.edu/uscode/text/26/163) now treats them as mortgage interest, with no end date. You must itemize, and the insurance contract must date from 2007 or later. The deduction shrinks once adjusted gross income passes $100,000 ($50,000 if married filing separately) and is gone above $109,000 ($54,500), according to the [IRS draft of the 2026 Publication 936](https://www.irs.gov/pub/irs-dft/p936--dft.pdf). Premiums paid in 2025 do not qualify.
 
 ## The Capital Gains Exclusion
 

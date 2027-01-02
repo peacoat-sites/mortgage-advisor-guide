@@ -51,8 +51,8 @@
 # 2026-12-10: removed URLs that search engines still send visitors to
 /categories/payments /mortgage-payment-calculator/ 301
 /categories/payments/ /mortgage-payment-calculator/ 301
-/tags/behind/ / 301
-/tags/behind / 301
+/tags/behind/ /categories/hardship-options/ 301
+/tags/behind /categories/hardship-options/ 301
 /tags/hard/ / 301
 /tags/hard / 301
 /tags/payments/ /mortgage-payment-calculator/ 301
@@ -100,8 +100,8 @@
 # 2026-12-10: old URLs still requested (GA4 404 report)
 /cash-out-refinance-explained/ /bad-credit-mortgage-refinance/ 301
 /cash-out-refinance-explained /bad-credit-mortgage-refinance/ 301
-/categories/cost-factors/page/2/ / 301
-/categories/cost-factors/page/2 / 301
+/categories/cost-factors/page/2/ /categories/cost-factors/ 301
+/categories/cost-factors/page/2 /categories/cost-factors/ 301
 /dti-ratio-calculator/ /debt-to-income-calculator/ 301
 /dti-ratio-calculator /debt-to-income-calculator/ 301
 /early-mortgage-payoff-benefits/ /mortgage-interest-deduction/ 301
@@ -140,22 +140,22 @@
 /tags/calculator / 301
 /tags/changing/ / 301
 /tags/changing / 301
-/tags/employed/ / 301
-/tags/employed / 301
-/tags/fees/ / 301
-/tags/fees / 301
+/tags/employed/ /mortgage-for-self-employed-borrowers/ 301
+/tags/employed /mortgage-for-self-employed-borrowers/ 301
+/tags/fees/ /closing-cost-estimator/ 301
+/tags/fees /closing-cost-estimator/ 301
 /tags/good/ / 301
 /tags/good / 301
 /tags/higher/ / 301
 /tags/higher / 301
 /tags/homebuyer/ / 301
 /tags/homebuyer / 301
-/tags/huds/ / 301
-/tags/huds / 301
+/tags/huds/ /hud-just-changed-14-fha-mortgage-rules-here-is-what-it-means-for-buyer/ 301
+/tags/huds /hud-just-changed-14-fha-mortgage-rules-here-is-what-it-means-for-buyer/ 301
 /tags/july/ / 301
 /tags/july / 301
-/tags/limits/ / 301
-/tags/limits / 301
+/tags/limits/ /conforming-loan-limits/ 301
+/tags/limits /conforming-loan-limits/ 301
 /tags/market/ / 301
 /tags/market / 301
 /tags/mean/ / 301
@@ -339,3 +339,29 @@
 # 2026-12-25: old addresses still requested
 /heloc-repayment-explained/ /heloc-draw-period-explained/ 301
 /heloc-repayment-explained /heloc-draw-period-explained/ 301
+
+# 2027-01-01 closest live page for removed addresses
+/tags/deed /deed-in-lieu-mortgage/ 301
+/tags/deed/ /deed-in-lieu-mortgage/ 301
+/tags/lieu /deed-in-lieu-mortgage/ 301
+/tags/lieu/ /deed-in-lieu-mortgage/ 301
+/tags/refinance /categories/refinancing/ 301
+/tags/refinance/ /categories/refinancing/ 301
+/tags/hike /a-december-fed-hike-looks-likely-what-buyers-should-do-now/ 301
+/tags/hike/ /a-december-fed-hike-looks-likely-what-buyers-should-do-now/ 301
+/break-even-point-calculator-for-refinancing-a-home-loan /refinance-break-even-calculator/ 301
+/break-even-point-calculator-for-refinancing-a-home-loan/ /refinance-break-even-calculator/ 301
+/home-equity-loan-rates /home-equity-line-credit-rates/ 301
+/home-equity-loan-rates/ /home-equity-line-credit-rates/ 301
+/how-to-calculate-how-much-home-equity-you-have /how-much-can-i-borrow-for-a-heloc/ 301
+/how-to-calculate-how-much-home-equity-you-have/ /how-much-can-i-borrow-for-a-heloc/ 301
+/mortgage-approval-timeline /how-long-does-mortgage-underwriting-take/ 301
+/mortgage-approval-timeline/ /how-long-does-mortgage-underwriting-take/ 301
+/mortgage-closing-costs-explained /what-are-typical-closing-costs-for-a-home-buyer/ 301
+/mortgage-closing-costs-explained/ /what-are-typical-closing-costs-for-a-home-buyer/ 301
+/mortgage-income-documentation /mortgage-document-checklist/ 301
+/mortgage-income-documentation/ /mortgage-document-checklist/ 301
+/streamline-refinance-options /can-i-refinance-an-fha-loan/ 301
+/streamline-refinance-options/ /can-i-refinance-an-fha-loan/ 301
+/how-to-buy-your-first-home-with-no-down-payment-in /mortgage-down-payment-options/ 301
+/how-to-buy-your-first-home-with-no-down-payment-in/ /mortgage-down-payment-options/ 301

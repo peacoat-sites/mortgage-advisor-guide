@@ -27,11 +27,12 @@
       <label class="calc-label">Homeowner Insurance ($/yr)
         <input class="calc-input" id="ac-ins" type="number" min="0" value="1200">
       </label>
+      <label class="calc-label">Mortgage Insurance (% of loan/yr)
+        <input class="calc-input" id="ac-pmi" type="number" min="0" step="0.05" value="0.6">
+      </label>
     </div>
-    <label style="display:flex;align-items:center;gap:8px;margin-top:14px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;">
-      <input type="checkbox" id="ac-pmi" style="width:auto;accent-color:var(--accent)">
-      Add PMI (down payment &lt; 20% of home price)
-    </label>
+    <p class="calc-note">Mortgage insurance is added only when your down payment is under 20% of the price. The 0.6% default is the middle of Freddie Mac's range of <a href="https://myhome.freddiemac.com/buying/breaking-down-pmi" target="_blank" rel="noopener">$30 to $70 a month per $100,000 borrowed</a> for conventional loans. Change it if a lender quotes you a rate. FHA, VA and USDA loans charge different fees.</p>
+    <p class="calc-note" id="ac-msg" role="status" style="font-size:14px;color:var(--text)"></p>
     <div class="calc-results" id="ac-results" style="display:none">
       <div class="results-grid">
         <div class="calc-card">
@@ -51,6 +52,7 @@
           <span class="card-value" id="ac-dpct">—</span>
         </div>
       </div>
+      <p class="calc-note" id="ac-pmi-note" style="font-size:14px;color:var(--text)"></p>
       <div class="calc-callout" id="ac-callout">
         Lenders may approve up to 43% DTI, but staying under 36% keeps your budget healthy.
       </div>
@@ -67,42 +69,43 @@ function fmt(n){return n<0?'-$'+Math.round(-n).toLocaleString():'$'+Math.round(n
 function fmtPct(n){return n.toFixed(1)+'%'}
 function num(id,d){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?d:Math.max(0,v);}
 function calc(){
-  var income=parseFloat(document.getElementById('ac-income').value)||0;
-  var debts=parseFloat(document.getElementById('ac-debts').value)||0;
-  var down=parseFloat(document.getElementById('ac-down').value)||0;
+  var income=num('ac-income',0);
+  var debts=num('ac-debts',0);
+  var down=num('ac-down',0);
   var rate=num('ac-rate',7);
   var term=parseInt(document.getElementById('ac-term').value)||30;
   var taxRate=num('ac-tax',1.2);
   var ins=num('ac-ins',1200);
-  var pmi=document.getElementById('ac-pmi').checked;
+  var pmiRate=num('ac-pmi',0.6)/100/12;
+  var msg=document.getElementById('ac-msg');
+  msg.textContent='';
   if(!income){document.getElementById('ac-results').style.display='none';return;}
 
   var r=rate/12/100;
   var n=term*12;
-  var monthlyIncome=income/12;
-  var taxMonthly=0; // placeholder, iterative solve
+  var payFactor=r>0?r/(1-Math.pow(1+r,-n)):1/n;
+  var tax=taxRate/100/12;
   var insMonthly=ins/12;
-
-  // Iterative solve: home price affects tax & PMI
-  // Start with rough guess
-  var maxHome=down+Math.max(0,Math.min(monthlyIncome*0.28-insMonthly,monthlyIncome*0.36-debts-insMonthly))*(r>0?(1-Math.pow(1+r,-n))/r:n);
-  for(var i=0;i<10;i++){
-    taxMonthly=maxHome*taxRate/100/12;
-    var pmiMonthly=pmi?(maxHome-down)*0.005/12:0;
-    var availFront=monthlyIncome*0.28-taxMonthly-insMonthly-pmiMonthly;
-    var availBack=monthlyIncome*0.36-debts-taxMonthly-insMonthly-pmiMonthly;
-    var piPmt=Math.min(availFront,availBack);
-    if(piPmt<=0){maxHome=0;break;}
-    var maxLoan=r>0?piPmt*(1-Math.pow(1+r,-n))/r:piPmt*n;
-    maxHome=maxLoan+down;
+  var room=Math.min(income/12*0.28,income/12*0.36-debts)-insMonthly;
+  if(room<=0||(!tax&&!payFactor)){
+    document.getElementById('ac-results').style.display='none';
+    msg.textContent='With these debts and insurance costs, the 28% and 36% limits leave no room for a mortgage payment.';
+    return;
   }
-  if(maxHome<=0){document.getElementById('ac-results').style.display='none';return;}
-  var maxLoan=maxHome-down;
-  taxMonthly=maxHome*taxRate/100/12;
-  var pmiMonthly=pmi?maxLoan*0.005/12:0;
-  var piPmt=r>0?maxLoan*r/(1-Math.pow(1+r,-n)):maxLoan/n;
-  var totalMonthly=piPmt+taxMonthly+insMonthly+pmiMonthly;
-  var dpPct=maxHome>0?down/maxHome*100:0;
+
+  function solve(ins20){return (room+down*(payFactor+ins20))/(payFactor+ins20+tax);}
+  var cutoff=down*5;
+  var maxHome=solve(0);
+  if(maxHome>cutoff)maxHome=Math.max(cutoff,solve(pmiRate));
+  if(maxHome<down)maxHome=room/tax;
+  var maxLoan=Math.max(0,maxHome-down);
+  var pmiMonthly=maxHome>cutoff?maxLoan*pmiRate:0;
+  var totalMonthly=maxLoan*payFactor+maxHome*tax+insMonthly+pmiMonthly;
+  var dpPct=Math.min(100,down/maxHome*100);
+  document.getElementById('ac-pmi-note').textContent=pmiMonthly>0
+    ?'The payment includes about '+fmt(pmiMonthly)+' a month for mortgage insurance, because the down payment is under 20% of the price.'
+    :maxHome>cutoff?'No mortgage insurance is included, because the rate is set to 0%.'
+    :'No mortgage insurance is included, because the down payment is at least 20% of the price.';
 
   document.getElementById('ac-price').textContent=fmt(maxHome);
   document.getElementById('ac-loan').textContent=fmt(maxLoan);

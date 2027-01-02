@@ -1,9 +1,9 @@
 ---
 title: "How Long Does Mortgage Underwriting Take by Loan Type?"
 date: 2026-07-17T16:51:47.518944+00:00
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2027-01-01T23:48:53+00:00
 draft: false
-description: "Mortgage underwriting usually takes 3 to 10 business days. Jumbo and USDA loans can run 3+ weeks. See timelines by loan type and what causes delays."
+description: "Mortgage underwriting can take a few days to several weeks. See what each loan type adds to the review, what causes delays and how to speed it up."
 image: "/img/heroes/7731402.jpg"
 categories: ["Underwriting"]
 tags: ["underwriting", "mortgage approval"]
@@ -15,35 +15,26 @@ slug: "how-long-does-mortgage-underwriting-take"
 affiliate_disclosure: true
 faqs:
   - q: "How long does underwriting take for a conventional loan?"
-    a: "For a conventional purchase loan with a clean file, underwriting typically runs 5–10 business days. Complicated income situations or appraisal issues can push that to 2–3 weeks."
+    a: "It can take anywhere from a few days to several weeks, according to Experian, and usually more than a week. A clean conventional file is often among the simpler ones to review. Complicated income or appraisal issues add time."
   - q: "Can underwriting be done in 24 hours?"
     a: "In rare cases with automated underwriting (like Fannie Mae's Desktop Underwriter system) and an extremely clean file, initial approval can come back same-day. But that's an automated finding, not full manual underwriting. A human still reviews it, and conditions still need to be cleared."
   - q: "What does it mean if my loan is 'suspended' in underwriting?"
     a: "Suspended means the underwriter can't approve or deny yet because something is missing or unclear. It's not a denial. It usually means you need to supply specific documents before the review can continue. Get those documents in fast."
   - q: "Does underwriting take longer for FHA or VA loans?"
-    a: "Yes, consistently. FHA loans add HUD-specific property and eligibility requirements. VA loans require a Certificate of Eligibility verification and a VA-specific appraisal process. Both typically add 3–6 business days compared to a conventional loan."
+    a: "They can, because there is more to check. FHA loans add HUD-specific property and eligibility requirements. VA loans require a Certificate of Eligibility and a VA appraisal. Ask your lender for its current turn time on each loan type."
   - q: "What's the difference between pre-approval and final underwriting?"
     a: "Pre-approval is a lender's early assessment based on a credit pull and self-reported information. Final underwriting happens after you're in contract, with full documentation, a completed appraisal, and title work. Pre-approval is a reasonable guess; final underwriting is the real decision."
   - q: "How long does underwriting take for a refinance?"
-    a: "A conventional refinance typically takes 4 to 8 business days, and an FHA streamline refinance about 5 to 10. Refinances tend to move faster than purchases because there is no purchase contract and often fewer moving parts."
+    a: "It depends on the lender and the file. A refinance can move faster than a purchase because there is no purchase contract and there are often fewer moving parts. Ask for the lender's current refinance turn time."
 ---
 
-**Mortgage underwriting typically takes about 3 to 10 business days, but the real figure depends on the loan type and how complete the file is when it arrives.** A conventional purchase loan usually runs 5 to 10 business days, while VA, jumbo and USDA loans often take longer, and repeated rounds of conditions can push any file past three weeks.
+**Mortgage underwriting can take anywhere from a few days to several weeks, and it usually takes more than a week, according to [Experian](https://www.experian.com/blogs/ask-experian/how-long-does-mortgage-underwriting-take).** The loan type matters because some programs add their own checks. How complete your file is often matters more.
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Underwriting alone typically takes 3–10 business days, but can stretch to 3+ weeks.</li><li>"Suspended" or "conditional" approvals (not outright denials) are the most common delay trigger.</li><li>Purchase loans take longer on average than refinances due to added complexity.</li><li>A complete, organized application package at submission cuts underwriting time significantly.</li><li>Conventional loans currently process faster than FHA/VA loans on average.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Underwriting can take a few days to several weeks, and usually takes more than a week.</li><li>A "suspended" or "conditional" decision is not a denial, but it does add time.</li><li>Purchase loans involve more steps than refinances.</li><li>A complete, organized application package at submission cuts down on rounds of questions.</li><li>FHA, VA, USDA and jumbo loans add checks that a standard conventional loan does not have.</li></ul></div>
 
 ## How long does mortgage underwriting take?
 
-Mortgage underwriting typically takes about 3 to 10 business days. A conventional purchase loan usually falls at 5 to 10 business days, and a clean file can finish faster. Back-and-forth requests for documents can stretch any loan past three weeks.
-
-Quick reference by loan type:
-
-- **Conventional refinance:** 4 to 8 business days
-- **Conventional purchase:** 5 to 10 business days
-- **FHA purchase:** 8 to 14 business days
-- **VA purchase:** 10 to 16 business days
-- **Jumbo purchase:** 12 to 21 business days
-- **USDA:** 14 to 21+ business days, because the agency adds a second approval
+Experian puts it at [a few days to several weeks](https://www.experian.com/blogs/ask-experian/how-long-does-mortgage-underwriting-take), and says it usually takes more than a week. The whole process, from application to closing, averages 45 to 60 days by the same account. We could not find a current public source that reports underwriting days by loan type, so this article does not give one figure per loan. Your lender's own turn time is the better guide.
 
 The total depends less on the underwriter's speed than on how many rounds of conditions the file goes through.
 
@@ -57,29 +48,27 @@ Underwriting is the part where a human being (or an automated system that a huma
 
 The part most borrowers don't realize: underwriting isn't a single decision. It's often a back-and-forth. You get a conditional approval (which means "yes, but we need these 14 things first"), you gather the documents, your loan officer resubmits, the underwriter reviews again, issues maybe four more conditions, rinse, repeat. A loan that technically could close in a week can easily take three because of one small document that nobody flagged upfront. Ask your loan officer for the full list of likely conditions on day one, and check each one against your file before anything is submitted.
 
-## The timeline, by loan type
+## What each loan type adds
 
-As of July 2026, here's a realistic breakdown of how long underwriting takes across different loan scenarios, based on industry data:
+Every loan gets the same core review of income, assets, credit and the property. This is what each type adds:
 
-<div class="stat-chart"><div class="sc-title">Average underwriting time (business days) by loan type</div><div class="sc-row"><span class="sc-label">Conventional Purchase</span><span class="sc-track"><span class="sc-bar" style="width:53%"></span></span><span class="sc-val">8 days</span></div><div class="sc-row"><span class="sc-label">FHA Purchase</span><span class="sc-track"><span class="sc-bar" style="width:73%"></span></span><span class="sc-val">11 days</span></div><div class="sc-row"><span class="sc-label">VA Purchase</span><span class="sc-track"><span class="sc-bar" style="width:87%"></span></span><span class="sc-val">13 days</span></div><div class="sc-row"><span class="sc-label">Conventional Refi</span><span class="sc-track"><span class="sc-bar" style="width:40%"></span></span><span class="sc-val">6 days</span></div><div class="sc-row"><span class="sc-label">FHA Streamline Refi</span><span class="sc-track"><span class="sc-bar" style="width:47%"></span></span><span class="sc-val">7 days</span></div><div class="sc-row"><span class="sc-label">Jumbo Purchase</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">15 days</span></div><div class="sc-src">Source: ICE Mortgage Technology Origination Insight Report 2026</div></div>
+| Loan Type | What the Review Adds |
+|---|---|
+| Conventional Purchase | Fannie/Freddie guidelines, appraisal review |
+| FHA Purchase | HUD requirements, FHA case number setup, stricter property standards |
+| VA Purchase | COE verification, VA appraisal (called a "Notice of Value"), specific eligibility checks |
+| Conventional Refi | No purchase contract needed, often fewer moving parts |
+| FHA Streamline Refi | Reduced documentation, but still requires FHA-specific review |
+| Jumbo Purchase | Non-agency guidelines, higher scrutiny, manual underwriting |
+| USDA Rural Development | Two-stage approval: lender UW plus USDA agency approval |
 
-| Loan Type | Typical Underwriting Time | Why It Takes That Long |
-|---|---|---|
-| Conventional Purchase | 5–10 business days | Fannie/Freddie guidelines, appraisal review |
-| FHA Purchase | 8–14 business days | HUD overlays, FHA case number setup, stricter property standards |
-| VA Purchase | 10–16 business days | COE verification, VA appraisal (called a "Notice of Value"), specific eligibility checks |
-| Conventional Refi | 4–8 business days | No purchase contract needed, often fewer moving parts |
-| FHA Streamline Refi | 5–10 business days | Reduced documentation, but still requires FHA-specific review |
-| Jumbo Purchase | 12–21 business days | Non-agency guidelines, higher scrutiny, manual underwriting |
-| USDA Rural Development | 14–21+ business days | Two-stage approval: lender UW plus USDA agency approval |
-
-That USDA number is not a typo. There's a second approval layer from the agency itself that most people don't know about until they're already in contract.
+USDA loans have a second approval layer from the agency itself that most people don't know about until they're already in contract.
 
 ## The real reasons files get stuck
 
 A common source of delay is what the industry calls a "stacked condition." An underwriter issues a conditional approval, the borrower responds to those conditions, and then the underwriter reviews and issues additional conditions based on the new documents. Each document answered one question and raised two more.
 
-Here's what actually delays underwriting, ranked roughly by how often it comes up:
+Here's what commonly delays underwriting:
 
 **1. Gaps in income documentation.** Self-employed borrowers especially. If you're a freelancer or own a business, you're going to need two years of tax returns, a year-to-date P&L, sometimes 12 months of business bank statements, and potentially a CPA letter. Missing any piece means a new round of conditions.
 
@@ -111,7 +100,7 @@ If you want to dig deeper into how lenders evaluate risk and what you can do to 
 
 ## Sources
 
-- [ICE Mortgage Technology Origination Insight Report](https://www.icemortgagetechnology.com/): Monthly industry data on loan closing times and origination metrics, used for average timelines cited throughout.
+- [Experian: How Long Does Mortgage Underwriting Take?](https://www.experian.com/blogs/ask-experian/how-long-does-mortgage-underwriting-take): Typical underwriting and closing times.
 - [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/): Regulatory body overseeing Fannie Mae and Freddie Mac guidelines that govern conventional loan underwriting standards.
 - [U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/): FHA loan guidelines, property standards, and housing counselor resources.
 - [U.S. Department of Veterans Affairs: VA Home Loans](https://www.benefits.va.gov/homeloans/): VA loan eligibility requirements, appraisal (Notice of Value) process, and COE documentation.
